@@ -1,0 +1,939 @@
+<!doctype html><html lang="en" data-style="rolled"><head><title>Features · Paktum</title><meta name="description" content="Ten modules, one platform: CRM, contracts, rights, invoicing, hospitality, reporting and AI for sports sponsorship teams."><meta name="robots" content="noindex, nofollow"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+/* hero: microcopia, cuarta línea */
+
+.stage .trust a{color:var(--fg);pointer-events:auto}
+.stage h1+.lede{margin-top:10px}
+.stage h1 .lock{display:inline-flex;flex-direction:column;align-items:flex-end;vertical-align:top}
+.stage h1 .l4{font-size:.6em;letter-spacing:-.035em;margin:-.02em .02em 0 0;line-height:.9}
+.stage .micro{opacity:0}.stage.ready .micro{animation:fadeup .7s 1.02s both}
+@media (prefers-reduced-motion:reduce){.stage .micro{opacity:1!important;animation:none!important}}
+/* secciones alineadas con paktum.ch */
+.refs-cap{text-align:center;font-size:15px;font-weight:600;color:var(--fg-2)}
+.sec-eyebrow-unused{font-family:var(--f-mono);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.sec-links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.more{color:var(--fg);font-weight:800;font-size:15px;text-decoration:none;border-bottom:2px solid var(--accent)}
+.more:hover{color:var(--accent)}
+.num-tag{font-family:var(--f-mono);font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--accent)}
+.refs{padding-block:24px 8px}
+.logos{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:center}
+.logos li{font-weight:900;font-size:21px;letter-spacing:-.03em;color:var(--fg-2);white-space:nowrap}
+.refs-foot{display:flex;justify-content:center;gap:24px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.swiss{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--fg-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.swiss svg{width:16px;height:16px}
+.modules{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.mod{position:relative;display:grid;gap:8px;align-content:start;padding:20px;min-height:168px;color:var(--fg);text-decoration:none;transition:transform .15s,border-color .15s;overflow:hidden}
+.mod:hover{transform:translateY(-3px);border-color:var(--rollo-light)}
+.mod .n{font-family:var(--f-mono);font-size:12px;font-weight:600;color:var(--accent)}
+.mod b{font-size:19px;font-weight:900;letter-spacing:-.02em}
+.mod span:last-of-type{font-size:14.5px;color:var(--fg-2);line-height:1.45}
+.mod-ai{background:var(--grad-rollo);border-color:transparent}
+.mod-ai .n{color:var(--accent)} .mod-ai span:last-of-type{color:#EADCFF}
+.mod-ai img{position:absolute;right:-8px;bottom:-10px;width:72px}
+.mod-ai span:last-of-type{padding-right:44px}
+@media (prefers-reduced-motion:reduce){.mod{transition:none}.mod:hover{transform:none}}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.voice{margin:0;padding:26px;display:grid;gap:18px;align-content:space-between}
+.voice .org{font-family:var(--f-mono);font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.voice blockquote{margin:0;font-size:20px;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.voice figcaption{display:grid;gap:2px;font-size:14px;color:var(--fg-2)}
+.voice figcaption b{color:var(--fg);font-size:16px}
+.voice figcaption .more{justify-self:start;margin-top:8px;font-size:14px}
+.fine{margin-top:16px;font-size:13px;color:var(--fg-3)}
+.stat .team{font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5F5870}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.post{display:grid;gap:10px;align-content:start;padding:16px 16px 22px;color:var(--fg);text-decoration:none;transition:transform .15s}
+.post:hover{transform:translateY(-3px)}
+.post .cover{display:flex;align-items:center;justify-content:center;gap:10px;height:150px;border-radius:14px;border:2px solid var(--ink);font-weight:900;font-size:28px;letter-spacing:-.03em;margin-bottom:6px}
+.post .cover i{font-style:normal;opacity:.6}
+.post .cover img{width:84px}
+.post .kind{font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.post b{font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.post > span:not(.cover):not(.kind):not(.more){color:var(--fg-2);font-size:15px}
+.post .more{justify-self:start;font-size:14px;margin-top:4px}
+@media (prefers-reduced-motion:reduce){.post{transition:none}.post:hover{transform:none}}
+.faq details .more{display:inline-block;margin-top:12px;font-size:14px}
+.foot{display:grid!important;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;align-items:start!important}
+.foot nav{display:grid;gap:8px;font-size:14.5px}
+.foot nav b{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3);font-weight:600;margin-bottom:4px}
+.foot-brand{display:grid;gap:12px;max-width:34ch}
+.foot-brand .logo{font-size:20px}.foot-brand .logo svg{width:24px;height:24px}
+.copy{padding-top:24px;font-size:13px;color:var(--fg-3)}
+[data-style="rolled"] .post .cover{border:0;box-shadow:inset 0 -6px 0 rgba(0,0,0,.18)}
+@media (max-width:1100px){.modules{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:960px){.voices,.posts{grid-template-columns:1fr}.foot{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.modules{grid-template-columns:1fr 1fr}.mod{min-height:0}.logos li{font-size:17px}.foot{grid-template-columns:1fr}}
+
+/* referencias destacadas: panel propio, más aire entre texto y escudos */
+.refs{padding-block:72px 40px!important}
+.refs .wrap>.refs-panel{background:linear-gradient(180deg,#1B1326 0%,#130D1C 100%);border:2px solid #2E2240;border-radius:24px;box-shadow:0 8px 0 #0B0711;padding:40px 44px 44px}
+.refs-top .refs-cap{font-size:clamp(18px,1.6vw,22px)!important;font-weight:800!important;color:var(--fg)!important;letter-spacing:-.01em}
+.refs .logos{margin-top:44px!important;gap:28px 24px!important}
+.refs .logos li{background:#F4F2EE;border-radius:16px;box-shadow:0 4px 0 #B9B2C2;height:104px;display:grid;place-items:center;padding:12px}
+.refs .logos img{height:64px!important;max-width:100%!important}
+@media (max-width:900px){.refs .wrap>.refs-panel{padding:28px 20px 32px}.refs .logos{margin-top:32px!important;gap:16px!important}.refs .logos li{height:88px}.refs .logos img{height:52px!important}}
+
+/* ===== fondos: solo tonos y gradientes del morado ===== */
+#value,#features,#voices,#blog{padding-block:88px;margin-block:0}
+#value{background:radial-gradient(ellipse 60% 55% at 85% 30%,rgba(152,16,250,.22),transparent 70%),linear-gradient(180deg,#0B0710 0%,#170A2B 30%,#1A0B30 70%,#160A29 100%)}
+#value .panel{background:#26123F;border-color:rgba(182,71,255,.24)}
+#features{background:radial-gradient(ellipse 55% 45% at 10% 20%,rgba(152,16,250,.16),transparent 70%),linear-gradient(180deg,#160A29 0%,#1B0B34 50%,#1C0B36 80%,#1A0B30 100%)}
+#features .panel{background:#28114A;border-color:rgba(182,71,255,.22)}
+#voices{background:radial-gradient(ellipse 50% 50% at 90% 70%,rgba(152,16,250,.14),transparent 70%),linear-gradient(180deg,#1A0B30 0%,#120822 45%,#0F0819 100%)}
+#voices .panel{background:#1C0F2E;border-color:rgba(182,71,255,.2)}
+#blog{background:linear-gradient(180deg,#1C0C33 0%,#160A29 45%,#0B0710 100%)}
+#blog .panel{background:#2C1550;border-color:rgba(182,71,255,.24)}
+.band{margin-block:0!important}
+#faq{padding-top:88px}
+</style></head><body>
+<link rel="preload" href="/dark/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/dark/fonts/figtree-italic-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 900;font-display:swap;src:url(/dark/fonts/figtree-latin.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-style:italic;font-weight:900;font-display:swap;src:url(/dark/fonts/figtree-italic-900-latin.woff2) format("woff2")}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:where(img[width][height]){height:auto}
+</style>
+<style>
+/* Layout: landing oscura al estilo Gumroad. Base casi negra con sesgo morado, paneles grandes de 24px,
+   pantallas de Paktum dibujadas como ilustración con tinta y sombra dura morada, stickers rotados.
+   El hero es la pieza de impacto: estadio 3D con intro en giro que aterriza en tu asiento.
+   Single dark theme a propósito: es la prueba de landing oscura. */
+:root{
+  color-scheme: dark;
+  --bg:#0B0710; --panel:#16101E; --panel-2:#1E1629; --line:rgba(244,242,238,.16); --line-soft:rgba(244,242,238,.09);
+  --fg:#F4F2EE; --fg-2:#B9AFC6; --fg-3:#8A809A;
+  --ink:#141414; --paper:#F4F2EE; --white:#FFFFFF;
+  --rollo:#9810FA; --rollo-edge:#790ED8; --rollo-light:#B647FF; --rollo-tint:#E9D3FF;
+  --accent:#FFD23F; --accent-edge:#D9A600;
+  --ok:#1F9D55; --ok-bg:#DDF5E6; --warn:#B7791F; --warn-bg:#FDF0D5; --info-bg:#ECE3FA;
+  --night:linear-gradient(180deg,#1F0F3D 0%,#0A0612 100%);
+  --grad-rollo:linear-gradient(160deg,#B647FF 0%,#9810FA 55%,#790ED8 100%);
+  --f-display:"Figtree","Forma DJR Display","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"Figtree",system-ui,sans-serif;
+  --r-panel:24px;
+}
+:root[data-accent="mint"]{--accent:#3DE0C0;--accent-edge:#17A88B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-display);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img{display:block}
+
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(11,7,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.03em;color:var(--fg);text-decoration:none}
+.logo svg{width:30px;height:30px;color:var(--fg)}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600;color:var(--fg-2)}
+.links a{color:inherit;text-decoration:none}
+.links a:hover{color:var(--fg)}
+
+/* botones */
+.btn{appearance:none;font:inherit;font-weight:800;font-size:16px;line-height:1;display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .08s,box-shadow .08s}
+/* botones: la sombra dura es siempre un tono más oscuro del mismo color del relleno, nunca otro color */
+.btn-pri{background:var(--rollo);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 #5A0CAD}
+.btn-pri:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #5A0CAD}
+.btn-pri:active{transform:translate(4px,4px);box-shadow:0 0 0 #5A0CAD}
+.btn-ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--fg-2)}
+.btn-ink{background:var(--ink);color:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 #000}
+.btn-sm{font-size:14px;padding:10px 16px}
+.btn-lg{font-size:18px;padding:18px 28px}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* hero (versión clara, sin uso en esta prueba) */
+.hero{position:relative;padding-block:84px 40px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.trust{margin-top:22px;font-size:14px;color:var(--fg-3)}
+
+/* extruido: SIEMPRE de un solo color. Morado (frente #9810FA, morados más oscuros atrás) o acento (frente acento, tonos más oscuros del acento atrás) */
+:root{--acc-1:#5E4403;--acc-2:#8F6806;--acc-3:#B98A0A;--acc-4:#E0AE14}
+:root[data-accent="mint"]{--acc-1:#08463A;--acc-2:#0F6A58;--acc-3:#178F78;--acc-4:#22B89A}
+.stepped{display:inline-grid;font-weight:900;font-style:italic;letter-spacing:-.04em;margin-top:.2em;margin-right:.24em;vertical-align:baseline}
+/* borde del extruido: 0.025em en el tono más oscuro del mismo color */
+.stepped{--st-w:.025em;--st-line:#2E0657}
+.stepped.acc{--st-line:var(--acc-1)}
+.stepped > span{grid-area:1/1;white-space:nowrap;-webkit-text-stroke:var(--st-w) var(--st-line);paint-order:stroke fill}
+.stepped .s1{color:#2E0657}
+.stepped .s2{color:#45097D;transform:translate(.05em,-.05em)}
+.stepped .s3{color:#5E0BA6;transform:translate(.1em,-.1em)}
+.stepped .s4{color:#7A0DD0;transform:translate(.15em,-.15em)}
+.stepped .s5{color:var(--rollo);transform:translate(.2em,-.2em)}
+.stepped.acc .s1{color:var(--acc-1)}
+.stepped.acc .s2{color:var(--acc-2)}
+.stepped.acc .s3{color:var(--acc-3)}
+.stepped.acc .s4{color:var(--acc-4)}
+.stepped.acc .s5{color:var(--accent)}
+
+/* ===== HERO 3D: giro alrededor del estadio y aterrizaje en tu asiento ===== */
+.stage{position:relative;height:clamp(640px,calc(100svh - 64px),1040px);overflow:hidden;border-bottom:2px solid var(--ink);background:var(--night);isolation:isolate}
+.stadium-3d{position:absolute;inset:0;touch-action:pan-y;cursor:grab}
+.stadium-3d:active{cursor:grabbing}
+.stadium-3d canvas{display:block;width:100%;height:100%}
+.stadium-3d.nogl{background:radial-gradient(ellipse at 50% 70%,rgba(43,182,115,.35),transparent 60%),var(--night)}
+.stage-scrim{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.4s ease;
+  background:
+    radial-gradient(ellipse 58% 46% at 50% 50%,rgba(11,7,16,.66) 0%,rgba(11,7,16,.32) 50%,rgba(11,7,16,0) 78%),
+    linear-gradient(0deg,var(--bg) 0%,rgba(11,7,16,0) 20%),
+    linear-gradient(180deg,rgba(11,7,16,.6) 0%,rgba(11,7,16,0) 16%)}
+.stage.ready .stage-scrim{opacity:1}
+.stage-copy{position:absolute;inset:0;display:grid;place-items:center;text-align:center;pointer-events:none;perspective:1100px;padding:40px 16px 56px}
+.tilt{display:grid;justify-items:center;gap:22px;transform-style:preserve-3d;opacity:var(--so,1);
+  transform:translateY(var(--sy,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:rgba(11,7,16,.55);border:1px solid rgba(255,210,63,.35);border-radius:999px;padding:7px 14px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.stage h1{font-size:clamp(40px,7.6vw,128px);font-weight:900;line-height:.84;letter-spacing:-.055em;text-transform:uppercase;max-width:none;text-wrap:balance;text-shadow:0 10px 44px rgba(0,0,0,.6),0 2px 0 rgba(0,0,0,.35)}
+.stage h1 .w{display:inline-block;transform-style:preserve-3d;will-change:transform}
+.stage h1 .stepped{font-size:1.14em;margin:.14em 0 0 -.1em;text-shadow:none;filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}
+.stage h1 .stepped > span{text-shadow:none}
+.stage .lede{font-size:clamp(17px,1.5vw,21px);color:#E6DEF0;max-width:54ch;font-weight:500;text-shadow:0 2px 18px rgba(0,0,0,.75)}
+.stage .ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;pointer-events:auto}
+.stage .ctas .btn-ghost{background:rgba(11,7,16,.55);backdrop-filter:blur(6px)}
+.stage .trust{margin:0;font-size:14px;color:var(--fg-2);text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.live{position:absolute;top:22px;right:max(16px,env(safe-area-inset-right,0px));display:inline-flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(11,7,16,.7);border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--fg);z-index:2}
+.live i{width:8px;height:8px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 0 3px rgba(255,77,77,.25)}
+@media (prefers-reduced-motion:no-preference){.live i{animation:blink 1.4s steps(2) infinite}@keyframes blink{50%{opacity:.25}}}
+.hint{position:absolute;right:max(16px,env(safe-area-inset-right,0px));bottom:58px;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font-size:13.5px;font-weight:800;padding:9px 14px;border:2px solid var(--ink);border-radius:18px 18px 4px 18px;box-shadow:3px 3px 0 var(--rollo);pointer-events:none;z-index:2}
+.hint svg{width:34px;height:14px}
+.skip{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);z-index:3;appearance:none;font:inherit;font-size:13px;font-weight:800;letter-spacing:.04em;color:var(--fg);background:rgba(11,7,16,.6);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;backdrop-filter:blur(6px);transition:opacity .4s}
+.skip:hover{border-color:var(--fg-2)}
+.intro-cap{position:absolute;left:0;right:0;top:44%;text-align:center;font-family:var(--f-mono);font-size:13px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,242,238,.82);text-shadow:0 2px 14px rgba(0,0,0,.8);pointer-events:none;transition:opacity .5s}
+.stage.ready .skip,.stage.ready .intro-cap{opacity:0;pointer-events:none}
+.scroll-cue{position:absolute;left:50%;bottom:20px;width:24px;height:38px;margin-left:-12px;border:2px solid rgba(244,242,238,.5);border-radius:14px;pointer-events:none;opacity:0}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--accent)}
+/* entrada del texto: palabras que caen desde la cámara */
+.stage .w,.stage .kicker,.stage .lede,.stage .ctas,.stage .trust,.stage .live,.stage .hint{opacity:0}
+.stage.ready .w{animation:slam 1s cubic-bezier(.2,1.2,.3,1) both;animation-delay:calc(.1s + var(--i)*90ms)}
+@keyframes slam{0%{opacity:0;transform:translate3d(0,60px,560px) rotateX(-40deg) scale(1.6);filter:blur(18px)}50%{opacity:1;filter:blur(0)}100%{opacity:1;transform:none;filter:none}}
+.stage.ready .kicker{animation:fadeup .6s both}
+.stage.ready .lede{animation:fadeup .7s .8s both}
+.stage.ready .ctas{animation:fadeup .7s .95s both}
+.stage.ready .trust{animation:fadeup .7s 1.1s both}
+.stage.ready .live{animation:fadeup .6s .4s both}
+.stage.ready .hint{animation:fadeup .6s 1.6s both}
+.stage.ready .scroll-cue{animation:fadeup .6s 1.8s both}
+@media (prefers-reduced-motion:no-preference){.stage.ready .scroll-cue::after{animation:cue 1.6s 2.4s ease-in-out infinite}@keyframes cue{50%{transform:translateY(12px);opacity:.2}}}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .stage .w,.stage .kicker,.stage .lede,.stage .ctas,.stage .trust,.stage .live,.stage .hint,.stage .scroll-cue{opacity:1!important;animation:none!important}
+  .tilt{transition:none}.skip,.intro-cap{display:none}
+}
+/* ===== Estilo B · borde enrollado, sin bordes negros (switch "Enrollado") =====
+   Todo pierde la línea de tinta. El volumen lo da un canto debajo, siempre en un tono más oscuro del mismo color. */
+:root{--edge-white:#D3C9DF}
+[data-style="rolled"] .btn-pri{border:0;border-radius:12px;padding:16px 24px;box-shadow:0 4px 0 #5A0CAD}
+[data-style="rolled"] .btn-pri.btn-sm{padding:12px 18px}
+[data-style="rolled"] .btn-pri.btn-lg{padding:20px 30px}
+[data-style="rolled"] .btn-pri:hover{transform:translateY(-1px);box-shadow:0 5px 0 #5A0CAD;background:#A52BFB}
+[data-style="rolled"] .btn-pri:active{transform:translateY(3px);box-shadow:0 1px 0 #5A0CAD}
+[data-style="rolled"] .btn-ghost{border-radius:12px}
+[data-style="rolled"] .mini-btn{border:0;border-radius:10px;box-shadow:0 3px 0 #5A0CAD}
+[data-style="rolled"] .win,[data-style="rolled"] .mini-card{border:0;border-radius:16px;box-shadow:0 8px 0 var(--edge-white)}
+[data-style="rolled"] .win-bar{border-bottom:1px solid rgba(20,20,20,.1)}
+[data-style="rolled"] .win-bar i{border:0;background:#D9D2E2}
+[data-style="rolled"] .win-bar i:first-child{background:var(--rollo)}
+[data-style="rolled"] .pill{border:0}
+[data-style="rolled"] .legend b{border:0;box-shadow:inset 0 -2px 0 rgba(0,0,0,.22)}
+[data-style="rolled"] .q-bar{border:0;background:#EEE9F4}
+[data-style="rolled"] .q-bar span{border-right:0;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+[data-style="rolled"] .inv-row{border-bottom:1px solid rgba(20,20,20,.1)}
+[data-style="rolled"] .tag{border:0;border-radius:8px 20px 20px 8px;box-shadow:0 4px 0 var(--acc-3)}
+[data-style="rolled"] .tag::before{border:0;background:var(--acc-4)}
+[data-style="rolled"] .bubble,[data-style="rolled"] .hint{border:0;box-shadow:0 4px 0 var(--edge-white)}
+[data-style="rolled"] .burst use{stroke:none}
+[data-style="rolled"] .burst.b-p{filter:drop-shadow(0 4px 0 #5A0CAD)}
+[data-style="rolled"] .burst.b-y{filter:drop-shadow(0 4px 0 var(--acc-3))}
+[data-style="rolled"] .prob .art{border:0;box-shadow:inset 0 -6px 0 rgba(0,0,0,.2)}
+[data-style="rolled"] .stat{border:0;box-shadow:0 6px 0 var(--acc-3)}
+[data-style="rolled"] .stat .n{-webkit-text-stroke:0;text-shadow:0 4px 0 #5A0CAD}
+[data-style="rolled"] .band{border-block:0}
+[data-style="rolled"] .cta{border:0}
+[data-style="rolled"] .stage{border-bottom:0}
+[data-style="rolled"] .checks li::before{border:0;box-shadow:inset 0 -2px 0 var(--acc-3)}
+/* ilustraciones: las formas pierden la tinta y ganan su canto oscuro; las líneas pasan a un lila suave */
+[data-style="rolled"] .ill rect[stroke="#141414"],[data-style="rolled"] .ill circle[stroke="#141414"],[data-style="rolled"] .ill use[stroke="#141414"],
+[data-style="rolled"] .ill g[stroke="#141414"] > rect:not([stroke-dasharray]),[data-style="rolled"] .ill g[stroke="#141414"] > circle{stroke:none;filter:url(#roll)}
+[data-style="rolled"] .ill.s rect[stroke="#141414"],[data-style="rolled"] .ill.s g[stroke="#141414"] > rect:not([stroke-dasharray]){filter:url(#roll-s)}
+[data-style="rolled"] .ill [stroke-dasharray]{stroke:#C9BFD6;filter:none}
+[data-style="rolled"] .ill line:not([stroke="#fff"]),[data-style="rolled"] .ill g[stroke="#141414"] > line{stroke:#CFC6DB}
+@media (hover:none){.hint{display:none}}
+@media (max-width:640px){
+  .live{top:14px;font-size:11px}
+  .stage h1{line-height:.9}
+  .stage h1 .stepped{font-size:1em}
+  .kicker{font-size:11px;letter-spacing:.12em}
+  .tilt{gap:18px}
+  .stage-copy{padding-bottom:64px}
+}
+.scene-sec{padding-block:24px 40px}
+.scene-sec .scene{margin-top:0}
+
+/* panel genérico */
+.panel{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r-panel)}
+section{padding-block:40px}
+.stage{padding-block:0}
+.sec-title{font-size:clamp(34px,5vw,60px);font-weight:900;max-width:none}
+.sec-sub{font-size:18px;color:var(--fg-2);max-width:58ch;margin-top:16px}
+
+/* escena de producto */
+.scene{position:relative;margin-top:56px;padding:48px 40px 56px;overflow:hidden;text-align:left}
+.scene-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.win{position:relative;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--rollo);overflow:hidden}
+.win-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:2px solid var(--ink);background:var(--paper);font-family:var(--f-mono);font-size:11.5px;font-weight:600;color:#5F5870}
+.win-bar i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink);background:#fff}
+.win-bar i:first-child{background:var(--rollo)}
+.win-bar span{margin-left:8px}
+.win-body{padding:16px 18px;display:grid;gap:12px}
+.stadium svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;font-weight:700;color:#5F5870}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{width:12px;height:12px;border-radius:3px;border:1.5px solid var(--ink)}
+.side-stack{display:grid;gap:22px}
+.mini-card{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:6px 6px 0 var(--rollo);display:grid;gap:6px}
+.mini-card .t{font-weight:900;font-size:17px;letter-spacing:-.02em}
+.mini-card .s{font-size:13px;color:#5F5870}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;border:1.5px solid var(--ink)}
+.p-ok{background:var(--ok-bg);color:#16683A}.p-warn{background:var(--warn-bg);color:#7A4F0F}.p-info{background:var(--info-bg);color:#5A0CAD}
+.tag{position:absolute;background:var(--accent);color:var(--ink);border:2px solid var(--ink);border-radius:8px 20px 20px 8px;padding:8px 16px 8px 24px;font-weight:900;font-size:15px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;z-index:3}
+.tag::before{content:"";position:absolute;left:9px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;border:1.5px solid var(--ink);background:#fff}
+.burst{position:absolute;width:96px;height:96px;z-index:3}
+.burst text{font-family:var(--f-display);font-weight:900}
+.bubble{position:absolute;background:#fff;color:var(--ink);font-weight:800;font-size:14px;padding:9px 14px;border:2px solid var(--ink);border-radius:18px 18px 4px 18px;white-space:nowrap;z-index:3}
+.scene .rollo{position:absolute;right:26px;bottom:0;width:120px;z-index:2}
+
+/* problema */
+.problems{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.prob{padding:26px;display:grid;gap:14px;align-content:start}
+.prob .art{height:150px;border-radius:16px;display:grid;place-items:center;position:relative;overflow:hidden;border:2px solid var(--ink)}
+.prob h3{font-size:24px;font-weight:900}
+.prob p{color:var(--fg-2);font-size:16px}
+.prob .art svg{width:70%;height:auto}
+
+/* features */
+.feature{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:44px}
+.feature + .feature{margin-top:18px}
+.feature.rev{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.feature.rev .f-copy{order:2}
+.f-copy{display:grid;gap:16px}
+.f-copy h3{font-size:clamp(28px,3.4vw,42px);font-weight:900}
+.f-copy h3 em{font-style:normal;color:var(--rollo-light)}
+.f-copy p{color:var(--fg-2)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checks li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;font-weight:600}
+.checks li::before{content:"";width:20px;height:20px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23141414' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;border:1.5px solid var(--ink)}
+.f-art{position:relative;padding:18px 18px 18px 0}
+.quota{display:grid;gap:12px}
+.q-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;font-size:13.5px;font-weight:700}
+.q-row .v{font-family:var(--f-mono);font-size:12.5px;color:#5F5870}
+.q-bar{grid-column:1/-1;height:12px;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff}
+.q-bar span{display:block;height:100%;background:var(--grad-rollo);border-right:1.5px solid var(--ink)}
+.q-bar span.hot{background:var(--accent)}
+.inv{display:grid}
+.inv-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:11px 2px;border-bottom:1.5px dashed rgba(20,20,20,.18);font-size:14px}
+.inv-row:last-child{border-bottom:0}
+.inv-row b{font-weight:800}
+.inv-row .amt{font-weight:900}
+.inv-row .who{font-size:12.5px;color:#5F5870;display:block;font-weight:500}
+.mini-btn{appearance:none;font:inherit;font-size:13px;font-weight:800;background:var(--rollo);color:#fff;border:2px solid var(--ink);border-radius:999px;padding:7px 12px;box-shadow:2px 2px 0 #5A0CAD;justify-self:start}
+
+/* números: banda en acento, como la banda amarilla de Gumroad */
+.band{background:var(--accent);color:var(--ink);border-block:2px solid var(--ink);margin-block:56px;position:relative;overflow:hidden}
+.band .wrap{padding-block:64px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end}
+.band h2{font-size:clamp(34px,5vw,60px);font-weight:900}
+.band p{max-width:56ch;margin-top:14px;font-size:17px;font-weight:500}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.stat{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:22px;box-shadow:5px 5px 0 var(--ink);display:grid;gap:4px}
+.stat .n{font-size:clamp(48px,6vw,76px);font-weight:900;letter-spacing:-.05em;line-height:.95;color:var(--rollo);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill}
+.stat .l{font-weight:800;font-size:17px}
+.band .rollo{width:150px}
+
+/* FAQ */
+.faq{display:grid;gap:12px;margin-top:32px}
+.faq details{padding:20px 24px}
+.faq summary{cursor:pointer;font-weight:800;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--accent)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--fg-2);margin-top:12px;max-width:70ch}
+
+/* CTA final con gradiente Noche */
+.cta{position:relative;background:var(--night);border:2px solid var(--ink);border-radius:32px;padding:64px 48px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 0%,rgba(152,16,250,.5),transparent 60%);pointer-events:none}
+.cta > *{position:relative}
+.cta h2{font-size:clamp(36px,5.4vw,68px);font-weight:900;max-width:15ch}
+.cta p{color:var(--fg-2);margin-top:18px;max-width:52ch}
+.cta .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.cta .rollo{width:190px;margin-bottom:-64px}
+
+footer{padding-block:56px 40px;color:var(--fg-3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line-soft);padding-top:28px}
+footer nav{display:flex;gap:20px}
+footer a{color:var(--fg-2);text-decoration:none}
+
+@media (max-width:960px){
+  .links{display:none}
+  .scene-grid,.feature,.feature.rev,.band .wrap,.cta{grid-template-columns:1fr}
+  .feature.rev .f-copy{order:0}
+  .problems,.stats{grid-template-columns:1fr}
+  .feature{padding:28px}
+  .scene{padding:32px 22px 120px}
+  .cta{padding:40px 24px}
+  .cta .rollo{width:140px;margin-bottom:-40px;justify-self:end}
+  .band .rollo{display:none}
+}
+@media (max-width:520px){
+  .nav .btn{padding:10px 14px;font-size:14px}
+  .f-art{padding:14px 10px 14px 0}
+}
+
+.logos{gap:22px 34px!important}
+.logos li{display:grid;justify-items:center;gap:8px;width:104px;text-align:center;font-size:12.5px!important;font-weight:700!important;letter-spacing:0!important;white-space:normal!important;color:var(--fg-3)!important;line-height:1.25}
+.logos img{height:64px;width:auto;max-width:104px;object-fit:contain;transition:transform .2s}
+.logos li:hover img{transform:translateY(-3px)}
+.refs-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.refs-top .refs-cap{text-align:left;margin:0}
+.copy{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.copy img{width:54px;height:46px}
+footer{padding-bottom:28px!important}
+.copy-band{margin-top:40px;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.copy-band .copy{max-width:1148px;background:#F4F2EE;border:2px solid #DED9E3!important;border-radius:16px;box-shadow:0 4px 0 #B9B2C2;padding:14px 20px!important;color:#635A6F;font-size:12px}
+.logos{display:grid!important;grid-template-columns:repeat(8,1fr);align-items:center}
+.logos li{width:auto!important}
+@media (max-width:900px){.logos{grid-template-columns:repeat(4,1fr)}}
+.logos img{height:58px!important;max-width:120px!important}
+.voice figcaption{grid-template-columns:auto 1fr;column-gap:12px;align-items:center}
+.voice figcaption .ava{grid-row:span 2;width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.voice figcaption .crest-ava{object-fit:contain;background:#fff;padding:3px}
+.voice figcaption .more{grid-column:1/-1}
+.mod .ico{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(152,16,250,.18);border:1px solid rgba(182,71,255,.45);color:var(--accent);margin-bottom:6px}
+.mod .ico svg{width:24px;height:24px}
+.mod{grid-template-columns:1fr auto}
+.mod .ico{grid-column:1;grid-row:1}
+.mod .n{grid-column:2;grid-row:1;align-self:start}
+.mod b,.mod span:last-of-type{grid-column:1/-1}
+.mod-ai .ico{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
+@media (prefers-reduced-motion:reduce){.logos img{transition:none}.logos li:hover img{transform:none}}
+
+/* globo de Rollo sale de su mano estirada; las tarjetas suben para dejarle sitio */
+.scene .side-stack{align-self:start;padding-bottom:110px}
+.scene .bubble-hand{right:132px;bottom:84px}
+@media (max-width:900px){.scene .side-stack{padding-bottom:40px}}
+
+/* stickers (etiquetas, estallidos y globos) aparecen al hacer scroll */
+.js .sticker{opacity:0;scale:.3;translate:0 14px}
+.js .sticker.pop{opacity:1;scale:1;translate:0 0;transition:opacity .25s ease-out,scale .55s cubic-bezier(.34,1.7,.5,1),translate .55s cubic-bezier(.34,1.7,.5,1);transition-delay:var(--d,0s)}
+@media (prefers-reduced-motion:reduce){.js .sticker{opacity:1;scale:1;translate:none;transition:none}}
+
+/* hero: el texto sale al instante; el estadio aparece en fundido cuando su primer cuadro está listo */
+.stadium-3d canvas{opacity:0;transition:opacity .9s ease-out}
+.stadium-3d.gl-on canvas{opacity:1}
+.stage .skip,.stage .intro-cap{display:none}
+.stage-scrim::after{content:"";position:absolute;inset:0;background:rgba(11,7,16,.5);transition:opacity 1.2s ease}
+.stage.landed .stage-scrim::after,.stadium-3d.nogl~.stage-scrim::after{opacity:0}
+
+/* ===== cambios del Excel de la web ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* logos: Ulm × Infront y botón de referencias */
+.refs .logos li.duo .duo-logos{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;height:100%}
+.refs .logos li.duo img{height:46px!important;max-width:44%!important;object-fit:contain}
+.duo-x{font-weight:800;color:#8A8296;font-size:14px}
+.refs-btn{white-space:nowrap}
+/* nav: desplegable de features, idioma y LinkedIn */
+.links{align-items:center}
+.dd{position:relative}
+.dd>a{display:inline-flex;align-items:center;gap:4px}
+.chev{width:15px;height:15px}
+.dd-panel{position:absolute;left:50%;top:100%;translate:-50% 0;margin-top:14px;width:min(680px,90vw);background:#1A0B30;border:1px solid rgba(182,71,255,.28);border-radius:18px;box-shadow:0 8px 0 #0B0711,0 24px 60px rgba(0,0,0,.45);padding:14px;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}
+.dd-panel::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd:hover .dd-panel,.dd:focus-within .dd-panel{opacity:1;visibility:visible}
+.dd-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.dd-item{display:flex;gap:12px;padding:10px 12px;border-radius:12px;color:var(--fg)!important}
+.dd-item:hover{background:rgba(182,71,255,.14)}
+.dd-n{font-family:var(--f-mono);font-size:12px;color:var(--accent);padding-top:2px}
+.dd-item b{display:block;font-size:14.5px}
+.dd-item small{display:block;font-size:12.5px;font-weight:500;color:var(--fg-3);line-height:1.35}
+.dd-all{display:inline-block;margin:8px 12px 2px}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang{position:relative}
+.lang summary{list-style:none;display:flex;align-items:center;gap:5px;cursor:pointer;font-size:14px;font-weight:700;color:var(--fg-2);padding:8px 6px;border-radius:10px}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary svg{width:17px;height:17px}
+.lang summary .chev{width:13px;height:13px}
+.lang-list{position:absolute;right:0;top:calc(100% + 8px);background:#1A0B30;border:1px solid rgba(182,71,255,.28);border-radius:14px;padding:6px;display:grid;min-width:150px;box-shadow:0 6px 0 #0B0711}
+.lang-list a{padding:9px 12px;border-radius:10px;color:var(--fg);text-decoration:none;font-size:14px;font-weight:600}
+.lang-list a:hover{background:rgba(182,71,255,.14)}
+.social{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;color:var(--fg-2)}
+.social:hover,.lang summary:hover{color:var(--fg);background:rgba(244,242,238,.08)}
+.social svg{width:18px;height:18px}
+@media (max-width:760px){.lang summary span,.lang summary .chev{display:none}.social{display:none}}
+/* hero: buscador con IA junto a Book a demo */
+.ask{position:relative;display:flex;align-items:center;gap:8px;width:460px;max-width:100%;background:#fff;border-radius:14px;padding:6px 6px 6px 8px;box-shadow:0 4px 0 #CFC6DB}
+.ask-rollo{width:34px;height:34px;flex:none}
+.ask input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:600 16px var(--f-display);color:var(--ink);padding:10px 4px}
+.ask input::placeholder{color:#6E6680}
+.ask:focus-within{box-shadow:0 4px 0 #CFC6DB,0 0 0 3px var(--accent)}
+.ask-go{flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:10px;background:#9810FA;color:#fff;cursor:pointer;box-shadow:0 3px 0 #5A0CAD}
+.ask-go svg{width:20px;height:20px}
+.stage .ctas{align-items:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:920px;pointer-events:auto}
+.chip{border:1px solid rgba(244,242,238,.28);background:rgba(11,7,16,.55);backdrop-filter:blur(6px);color:var(--fg);font:600 13.5px var(--f-display);padding:8px 14px;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--accent);color:#fff}
+.ask-answer{display:flex;gap:12px;align-items:flex-start;max-width:560px;text-align:left;background:#fff;color:var(--ink);border-radius:18px 18px 18px 4px;padding:14px 16px;box-shadow:0 4px 0 #CFC6DB;pointer-events:auto;font-size:15px;line-height:1.45}
+.ask-answer[hidden]{display:none}
+.ask-answer img{width:40px;height:40px;flex:none}
+.ask-answer b{display:block;margin-bottom:2px}
+.ask-answer a{color:#7910C5;font-weight:800}
+.stage .chips,.stage .ask-answer{opacity:0}
+.stage.ready .chips{animation:fadeup .7s 1.05s both}
+.stage .ask-answer:not([hidden]){opacity:1}
+.micro a{color:var(--fg);font-weight:700}
+.chips[hidden]{display:none}
+.stage.asked .hint,.stage.asked .scroll-cue{opacity:0!important;visibility:hidden;transition:opacity .2s}
+.stage .tilt{gap:16px}
+.stage h1{font-size:clamp(40px,6.8vw,112px)!important}
+.stage .lede{margin-top:-4px}
+@media (max-height:860px) and (min-width:761px){.stage h1{font-size:clamp(40px,6vw,96px)!important}}
+@media (prefers-reduced-motion:reduce){.stage .chips{opacity:1!important;animation:none!important}}
+@media (max-width:760px){.stage .ctas{flex-direction:column;width:100%}.ask{width:100%}.chips{gap:6px}.chip{font-size:12.5px;padding:7px 12px}.chips .chip:nth-child(n+3){display:none}}
+
+/* menú hamburguesa en móvil y tablet */
+.burger{display:none;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--fg);cursor:pointer}
+.burger svg{width:22px;height:22px}
+.burger .b-close,.burger[aria-expanded="true"] .b-open{display:none}
+.burger[aria-expanded="true"] .b-close{display:block}
+.mmenu{border-top:1px solid var(--line-soft);background:#120720;max-height:calc(100svh - 64px);overflow:auto}
+.mmenu .wrap{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;align-items:stretch;gap:0;padding-block:12px 20px}
+.m-link,.m-feat summary{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line-soft);color:var(--fg);text-decoration:none;font-size:18px;font-weight:800;cursor:pointer;list-style:none}
+.m-feat summary::-webkit-details-marker{display:none}
+.m-feat summary::after{content:"+";color:var(--accent);font-size:22px}
+.m-feat[open] summary::after{content:"–"}
+.m-feat ul{list-style:none;margin:6px 0 4px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.m-feat li a{display:flex;gap:8px;padding:9px 4px;color:var(--fg-2);text-decoration:none;font-size:15px;font-weight:600}
+.m-feat li span{font-family:var(--f-mono);font-size:12px;color:var(--accent);padding-top:2px}
+.m-feat .more{display:inline-block;margin:4px 4px 12px}
+.m-row{display:flex;justify-content:space-between;align-items:center;padding:16px 4px}
+.m-langs{display:flex;gap:6px}
+.m-langs a{padding:7px 11px;border-radius:10px;border:1px solid var(--line);color:var(--fg-2);text-decoration:none;font-weight:700;font-size:14px}
+.m-langs a[aria-current]{border-color:var(--accent);color:var(--fg)}
+.m-li{color:var(--fg-2);font-weight:700;text-decoration:none}
+.m-cta{justify-content:center;width:100%;margin-top:4px;padding:16px 20px!important;font-size:17px}
+@media (max-width:960px){.burger{display:grid}.nav-actions .lang,.nav-actions .social{display:none}}
+@media (min-width:961px){.mmenu{display:none!important}}
+@media (max-width:420px){.nav-actions>.btn{display:none}}
+/* tarjetas de módulos: todas del mismo alto */
+.modules{grid-auto-rows:1fr}
+.modules>li{display:flex}
+.modules .mod{flex:1;height:100%}
+
+/* respuestas de Rollo */
+.ask-answer{max-width:620px!important;max-height:min(46svh,360px);overflow:auto}
+.ask-answer p{margin:0 0 8px}
+.ask-answer .src{font-size:13px;color:#5F5870;margin-bottom:10px}
+.ask-answer .more-q{display:flex;gap:6px;flex-wrap:wrap}
+.chip-s{background:#F1ECF7!important;border:0!important;color:#3B2A55!important;backdrop-filter:none!important;font-size:12.5px!important;padding:7px 12px!important}
+.chip-s:hover{background:#E6DCF2!important}
+.typing{display:inline-flex;gap:4px;padding:8px 0}
+.typing i{width:7px;height:7px;border-radius:50%;background:#B9AFC6;animation:typ 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes typ{50%{opacity:.25;transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.typing i{animation:none}}
+/* ===== Features page ===== */
+.fpage section{padding-block:0}
+.fhero{padding:120px 0 56px!important;text-align:center;background:radial-gradient(70% 90% at 50% 0%,rgba(152,16,250,.24),transparent 70%),linear-gradient(180deg,#0B0710 0%,#140926 100%)}
+.fhero h1{font-size:clamp(44px,7.4vw,108px);font-weight:900;line-height:.9;letter-spacing:-.05em;text-transform:uppercase;margin:0 auto;max-width:none}
+.fhero h1 .stepped{margin:.08em 0 0 -.12em;filter:drop-shadow(0 12px 26px rgba(0,0,0,.5))}
+.fhero .lede{max-width:600px;margin:26px auto 0;font-size:clamp(17px,1.6vw,20px);color:var(--fg-2)}
+.fhero .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+.fnav{position:sticky;top:var(--nav-h,66px);z-index:40;background:rgba(20,9,38,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-block:1px solid var(--line-soft)}
+.fnav-in{display:flex;gap:2px;justify-content:space-between;overflow-x:auto;padding:10px 0;scrollbar-width:none;scroll-snap-type:x proximity}
+.fnav-in::-webkit-scrollbar{display:none}
+.fnav a{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border-radius:999px;color:var(--fg-2);font-weight:700;font-size:13.5px;text-decoration:none;scroll-snap-align:start;transition:background .15s,color .15s}
+.fnav a .n{font-size:12px;color:var(--fg-3,#8E84A0);font-weight:800}
+.fnav a:hover{color:var(--fg);background:rgba(244,242,238,.06)}
+.fnav a[aria-current="true"]{background:var(--accent);color:var(--ink)}
+.fnav a[aria-current="true"] .n{color:var(--ink)}
+.fnav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.fmods{padding:56px 0 24px!important;background:linear-gradient(180deg,#140926 0%,#1A0B30 18%,#1C0B36 40%,#170A2B 62%,#1A0B30 82%,#0B0710 100%)}
+.fmod{scroll-margin-top:calc(var(--nav-h,66px) + 74px);background:#26123F;border-color:rgba(244,242,238,.08)}
+.fmod + .fmod,.fvoice + .fmod,.fmod + .fvoice{margin-top:22px}
+.fm-name{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px}
+.fm-name .ico{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--accent);color:var(--ink);box-shadow:0 3px 0 var(--accent-edge)}
+.fm-name .ico svg{width:24px;height:24px}
+.fm-name b{display:block;font-size:18px;font-weight:800}
+.fm-name small{display:block;font-size:14px;color:var(--fg-2);font-weight:600}
+.fm-name .n{font-size:14px;font-weight:800;color:var(--fg-2)}
+.fmod h2{font-size:clamp(30px,3.6vw,46px);font-weight:900;line-height:1.02;letter-spacing:-.035em;margin:6px 0 0}
+.fmod h2 em{font-style:normal;color:var(--accent)}
+.fmod .f-copy p{font-size:17px;line-height:1.6}
+.win-body.vid{position:relative;padding:0;background:#F4F2EE;aspect-ratio:16/9}
+.win-body.vid video{display:block;width:100%;height:100%;object-fit:cover}
+.vplay{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:0;background:rgba(20,20,20,.72);color:#fff;cursor:pointer;opacity:0;transition:opacity .15s}
+.win-body.vid:hover .vplay,.vplay:focus-visible,.vplay.paused{opacity:1}
+.vplay:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vplay svg{width:18px;height:18px}
+.vplay .i-play{display:none}.vplay.paused .i-play{display:block}.vplay.paused .i-pause{display:none}
+.rchat{display:grid;gap:14px;padding:20px}
+.rmsg{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.rmsg img{width:44px;height:auto}
+.rmsg b{font-size:14px}.rmsg p{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--ink)}
+.rlist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rlist li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:#F4F2EE;font-size:14px;color:var(--ink)}
+.rollo-peek{position:absolute;right:-10px;bottom:-26px;width:120px;height:auto;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4))}
+
+.fvoice{margin:0;position:relative;display:grid;gap:22px;padding:44px;background:linear-gradient(160deg,#2C1550,#1C0F2E);border-color:rgba(244,242,238,.08)}
+.fvoice .fv-logo{width:56px;height:auto}
+.fvoice blockquote{margin:0;font-size:clamp(19px,2vw,24px);line-height:1.5;font-weight:600;max-width:900px}
+.fvoice mark{background:none;color:var(--accent)}
+.fvoice figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.fvoice figcaption .ava{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.fvoice figcaption b{display:block}.fvoice figcaption span span{display:block;color:var(--fg-2);font-size:14px}
+.fvoice figcaption .more{margin-left:auto}
+.fpage #demo{padding:48px 0 80px!important}
+@media (max-width:900px){
+  .fhero{padding:96px 0 40px!important}
+  .fvoice{padding:28px}
+  .fvoice figcaption .more{margin-left:0;flex-basis:100%}
+  .rollo-peek{width:90px;right:-4px;bottom:-18px}
+}
+@media (max-width:640px){
+  .fm-name .ico{width:40px;height:40px}
+  .fmod h2{font-size:30px}
+  .fnav a{padding:8px 12px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.fnav a,.vplay{transition:none}}
+
+@media (max-width:1180px){.fnav-in{justify-content:flex-start}}
+
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 169 173"><path d="M157.94,140.91l-5.47-1.18V11.92c0-6.51-5.22-11.790-11.7-11.91,0,0,.02,0,.03,0-.04,0-.1,0-.18,0-.02,0-.05,0-.07,0H16.15C7.23,0,0,7.23,0,16.15h0c0,6.96,4.46,13.14,11.06,15.33l5.16,1.11v127.88c0,6.59,5.34,11.92,11.92,11.92h124.71c8.92,0,16.15-7.23,16.15-16.15h0c0-6.96-4.46-13.14-11.06-15.33ZM31.75,35.94l80,17.26s-1.97-39.74,16.96-39.74c5.74,0,11.83,6.61,11.830,17.19v102.82c0,1.9-1.75,3.31-3.61,2.91l-79.69-17.19s4.35,39.830-16.92,39.83c-5.83,0-12.18-6.53-12.18-17.28V38.85c0-1.9,1.75-3.31,3.61-2.91Z" fill="currentColor"/></symbol>
+    <symbol id="burst" viewBox="0 0 100 100"><polygon points="50,2 60,22 82,12 76,35 98,42 79,56 92,76 69,76 66,98 50,84 34,98 31,76 8,76 21,56 2,42 24,35 18,12 40,22"/></symbol>
+    <!-- canto enrollado para ilustraciones: copia del propio color oscurecida y corrida hacia abajo -->
+    <filter id="roll" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="3" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="roll-s" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="1.6" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/dark"><svg aria-hidden="true"><use href="#mark"/></svg>Paktum</a>
+    <nav class="links" aria-label="Main"><div class="dd"><a href="/dark/features" aria-haspopup="true">Features<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a><div class="dd-panel"><div class="dd-grid"><a class="dd-item" href="/dark/features#home"><span class="dd-n">01</span><span><b>Home</b><small>Key figures, contracts and tasks at a glance.</small></span></a><a class="dd-item" href="/dark/features#product-catalog"><span class="dd-n">02</span><span><b>Product catalog</b><small>Manage rights, products and quotas in one place.</small></span></a><a class="dd-item" href="/dark/features#position-editor"><span class="dd-n">03</span><span><b>Position Editor</b><small>Allocate advertising spaces on your stadium plan.</small></span></a><a class="dd-item" href="/dark/features#partner-crm"><span class="dd-n">04</span><span><b>Partner CRM</b><small>Bring contacts, pipeline and conversations together.</small></span></a><a class="dd-item" href="/dark/features#contracts"><span class="dd-n">05</span><span><b>Contracts</b><small>Create documents from your own templates.</small></span></a><a class="dd-item" href="/dark/features#activation"><span class="dd-n">06</span><span><b>Activation</b><small>Keep track of agreed deliverables and deadlines.</small></span></a><a class="dd-item" href="/dark/features#led-planner"><span class="dd-n">07</span><span><b>LED planning</b><small>Turn booked sequences into ready-to-use playlists.</small></span></a><a class="dd-item" href="/dark/features#invoicing"><span class="dd-n">08</span><span><b>Invoicing</b><small>Create invoices from the data in your contracts.</small></span></a><a class="dd-item" href="/dark/features#analytics"><span class="dd-n">09</span><span><b>Analytics</b><small>Understand revenue, cash flow and inventory utilisation.</small></span></a><a class="dd-item" href="/dark/features#ai"><span class="dd-n">10</span><span><b>AI &amp; Rollo</b><small>Check data quality, find gaps and get suggestions.</small></span></a></div><a class="more dd-all" href="/dark/features">Explore all features ↗</a></div></div><a href="#references">References</a><a href="/dark/pricing">Pricing</a><a href="#blog">Blog</a><a href="/dark/about">About us</a></nav>
+    <div class="nav-actions">
+      <details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg><span>EN</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="lang-list"><a href="https://www.paktum.ch/" hreflang="de" lang="de">Deutsch</a><a href="https://www.paktum.ch/en" hreflang="en" lang="en" aria-current="true">English ✓</a><a href="https://www.paktum.ch/es" hreflang="es" lang="es">Español</a></div></details>
+      <a class="social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a class="btn btn-pri btn-sm" href="#demo">Book a demo</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><svg class="b-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="b-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </div>
+  <div class="mmenu" id="mmenu" hidden>
+    <div class="wrap">
+      <details class="m-feat"><summary>Features</summary><ul><li><a href="/dark/features#home"><span>01</span>Home</a></li><li><a href="/dark/features#product-catalog"><span>02</span>Product catalog</a></li><li><a href="/dark/features#position-editor"><span>03</span>Position Editor</a></li><li><a href="/dark/features#partner-crm"><span>04</span>Partner CRM</a></li><li><a href="/dark/features#contracts"><span>05</span>Contracts</a></li><li><a href="/dark/features#activation"><span>06</span>Activation</a></li><li><a href="/dark/features#led-planner"><span>07</span>LED planning</a></li><li><a href="/dark/features#invoicing"><span>08</span>Invoicing</a></li><li><a href="/dark/features#analytics"><span>09</span>Analytics</a></li><li><a href="/dark/features#ai"><span>10</span>AI &amp; Rollo</a></li></ul><a class="more" href="/dark/features">Explore all features ↗</a></details>
+      <a class="m-link" href="#references">References</a>
+      <a class="m-link" href="/dark/pricing">Pricing</a>
+      <a class="m-link" href="#blog">Blog</a>
+      <a class="m-link" href="/dark/about">About us</a>
+      <div class="m-row"><span class="m-langs"><a href="https://www.paktum.ch/" lang="de">DE</a><a href="https://www.paktum.ch/en" lang="en" aria-current="true">EN</a><a href="https://www.paktum.ch/es" lang="es">ES</a></span><a class="m-li" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      <a class="btn btn-pri m-cta" href="#demo">Book a demo</a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="fpage">
+  <section class="fhero">
+    <div class="wrap">
+      <h1>Ten modules.<br><span class="stepped acc"><span class="sr">One platform.</span><span class="s1" aria-hidden="true">One platform.</span><span class="s2" aria-hidden="true">One platform.</span><span class="s3" aria-hidden="true">One platform.</span><span class="s4" aria-hidden="true">One platform.</span><span class="s5" aria-hidden="true">One platform.</span></span></h1>
+      <p class="lede">From the first partnership to the final invoice: every tool your sponsoring team needs, connected in one place.</p>
+      <div class="ctas"><a class="btn btn-pri btn-lg" href="https://www.paktum.ch/en/book-a-demo">Book a demo</a><a class="btn btn-ghost" href="#home">Explore the modules ↓</a></div>
+    </div>
+  </section>
+
+  <div class="fwrap">
+  <nav class="fnav" aria-label="Modules"><div class="wrap"><div class="fnav-in"><a href="#home" data-k="home"><span class="n num">01</span>Home</a><a href="#product-catalog" data-k="product-catalog"><span class="n num">02</span>Product Catalog</a><a href="#position-editor" data-k="position-editor"><span class="n num">03</span>Position Editor</a><a href="#partner-crm" data-k="partner-crm"><span class="n num">04</span>Partner CRM</a><a href="#contracts" data-k="contracts"><span class="n num">05</span>Contracts</a><a href="#activation" data-k="activation"><span class="n num">06</span>Activation</a><a href="#led-planner" data-k="led-planner"><span class="n num">07</span>LED Planning</a><a href="#invoicing" data-k="invoicing"><span class="n num">08</span>Invoicing</a><a href="#analytics" data-k="analytics"><span class="n num">09</span>Analytics</a><a href="#ai" data-k="ai"><span class="n num">10</span>AI &amp; Rollo</a></div></div></nav>
+
+  <section class="fmods">
+    <div class="wrap">
+      <article class="panel feature fmod" id="home" aria-labelledby="h-home">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span><b>Home</b><small>Home &amp; AI Assistant Rollo</small></span></div>
+            <h2 id="h-home">Everything that matters.<br>At a <em>glance</em>.</h2>
+            <p>The home view shows you right away where your sponsoring stands: total sponsoring, deal forecast, partners and booked-out inventory. New contracts appear right below – with price, invoice progress and end date. And Rollo, your AI assistant, checks data quality in the background and shows you exactly what's missing.</p>
+            <ul class="checks"><li>Season KPIs for sponsoring, forecast and inventory</li><li>New contracts with invoice progress and end date</li><li>Rollo spots data gaps and suggests the fix</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Home</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/01-home-en.mp4" poster="/dark/videos/features/01-home-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Home"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="product-catalog" aria-labelledby="h-product-catalog">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.6"/></svg></span><span><b>Product Catalog</b><small>Rights &amp; Inventory Management</small></span></div>
+            <h2 id="h-product-catalog">Every space,<br>one <em>product</em>.</h2>
+            <p>Every marketable right lives in one central product catalog – from the single-sided board to the naming-rights space. Instead of spreadsheets and scattered plans, you see at a glance what's free, reserved or sold. Product groups bundle similar rights, and game day quotas are tied straight to the fixture list.</p>
+            <ul class="checks"><li>Season and call-off quotas with quantity, unit and price</li><li>Product groups with utilization per season and game day</li><li>Game day quotas tied to the fixture list</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Product Catalog</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/02-catalog-en.mp4" poster="/dark/videos/features/02-catalog-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Product Catalog"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="position-editor" aria-labelledby="h-position-editor">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><rect x="6.5" y="8.5" width="11" height="7" rx="1"/><path d="M12 8.5v7"/><path d="M5 3v2M9 3v2M15 3v2M19 3v2"/></svg></span><span><b>Position Editor</b><small>Position Editor</small></span></div>
+            <h2 id="h-position-editor">Every position.<br>Right on the <em>stadium plan</em>.</h2>
+            <p>The stadium plan shows every advertising position – by product or by booking status, for any booking date and game day. New spaces are created right in the editor: stadium plan, jersey or hospitality area – drawn, assigned to a product and ready to sell instantly.</p>
+            <ul class="checks"><li>Stadium plan by product or booking status</li><li>Visual editors for stadium, jersey and hospitality</li><li>Draw new positions and assign them to a product</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Position Editor</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/03-editor-en.mp4" poster="/dark/videos/features/03-editor-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Position Editor"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="partner-crm" aria-labelledby="h-partner-crm">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.4M18 14.3c1.8.8 3 2.8 3 5.7"/></svg></span><span><b>Partner CRM</b><small>Partner CRM</small></span></div>
+            <h2 id="h-partner-crm">Every partner.<br>One <em>history</em>.</h2>
+            <p>Partners live in the built-in CRM – or are pulled in via an interface from your existing system. Contact persons, communication and documents are linked directly to the partner account. So everyone on the team sees the full history instantly, with no need to dig through a colleague's inbox.</p>
+            <ul class="checks"><li>Native CRM or a connection to your existing system</li><li>Contact persons with a linked mail account</li><li>Document archive per partner</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Partner CRM</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/04-partners-en.mp4" poster="/dark/videos/features/04-partners-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Partner CRM"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="contracts" aria-labelledby="h-contracts">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7M8.5 16.5h4"/></svg></span><span><b>Contracts</b><small>Contract &amp; Document Management</small></span></div>
+            <h2 id="h-contracts">Contracts and documents<br>in <em>seconds</em>.</h2>
+            <p>A contract bundles league conditions, activation tasks and the booked rights, including stadium positions. Based on your own templates, Paktum generates the finished contract document automatically – barter deals and in-kind benefits included, the things that usually slip through the cracks.</p>
+            <ul class="checks"><li>Automatic document generation from your templates</li><li>League conditions and forecasts per contract</li><li>Direct link to activation tasks</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Contracts</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/05-contracts-en.mp4" poster="/dark/videos/features/05-contracts-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Contracts"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <figure class="panel fvoice">
+          <img class="fv-logo" src="/dark/crest/ulm.webp" alt="SSV Ulm 1846" loading="lazy" width="110" height="160">
+          <blockquote>“With Paktum, we have a central, transparent foundation for managing our marketing activities and partnerships. We reduce manual processes, avoid duplicate work and take the load off our administration through automated invoicing with a direct interface to our accounting. At the same time, we improve coordination with our external marketing agency, create clear responsibilities and gain <mark>more efficiency, transparency and control</mark> over our marketing revenue.”</blockquote>
+          <figcaption><img class="ava" src="/dark/crest/rohmer.webp" alt="" loading="lazy" width="240" height="240"><span><b>Thomas Rohmer</b><span>Head of Club Administration, SSV Ulm 1846</span></span><a class="more" href="/dark/references#voices">More customer stories ↗</a></figcaption>
+        </figure>
+      <article class="panel feature fmod rev" id="activation" aria-labelledby="h-activation">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2.5v3M16 2.5v3"/><path d="M8.5 14.5l2.3 2.3 4.7-4.6"/></svg></span><span><b>Activation</b><small>Activation &amp; Calendar</small></span></div>
+            <h2 id="h-activation">Every task.<br>One <em>deadline</em>.</h2>
+            <p>Every activation task has a due date, an owner and a clear reference – to a contract, a partner or a matchday. Nothing gets lost in a spreadsheet anymore, and nobody has to ask twice who's responsible for what.</p>
+            <ul class="checks"><li>Tasks with deadline, owner and reference</li><li>List and calendar view side by side</li><li>Calendar subscription for Outlook, Google and Apple</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Activation</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/06-activation-en.mp4" poster="/dark/videos/features/06-activation-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Activation"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="led-planner" aria-labelledby="h-led-planner">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12" rx="2"/><path d="M10 7.8v4.4l3.8-2.2z"/><path d="M8 20h8M12 16v4"/></svg></span><span><b>LED Planning</b><small>LED Planning · Venue Setup</small></span></div>
+            <h2 id="h-led-planner">Every LED surface,<br>perfectly <em>timed</em>.</h2>
+            <p>Configure LED surfaces, sections and game phases once – Paktum assembles precise, conflict-free playlists for every matchday from that. Full rotation or single sequences, double bookings simply can't happen.</p>
+            <ul class="checks"><li>Custom LED surfaces and layouts per venue</li><li>Second-accurate playlists for every game phase</li><li>Assign booked sponsoring partners directly</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · LED Planning</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/07-led-en.mp4" poster="/dark/videos/features/07-led-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: LED Planning"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="invoicing" aria-labelledby="h-invoicing">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.8h12v18.4l-2.4-1.6-2.4 1.6-2.4-1.6-2.4 1.6L6 21.2z"/><path d="M9 7.5h6M9 11h6M9 14.5h3.5"/></svg></span><span><b>Invoicing</b><small>Invoicing &amp; Controlling Module</small></span></div>
+            <h2 id="h-invoicing">Invoicing,<br>all by <em>itself</em>.</h2>
+            <p>Invoices are generated automatically on their due date – directly from Paktum or via an interface to your accounting software. Controlling and forecasts run in real time alongside, with nobody doing the math by hand.</p>
+            <ul class="checks"><li>Automatic invoicing on the due date</li><li>Interface to common accounting software</li><li>Real-time controlling and forecasts</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Invoicing</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/08-invoices-en.mp4" poster="/dark/videos/features/08-invoices-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Invoicing"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="analytics" aria-labelledby="h-analytics">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><rect x="5" y="12" width="3" height="6" rx=".8"/><rect x="10.5" y="7" width="3" height="11" rx=".8"/><rect x="16" y="3.5" width="3" height="14.5" rx=".8"/></svg></span><span><b>Analytics</b><small>Analytics &amp; Reporting</small></span></div>
+            <h2 id="h-analytics">Numbers that<br>speak for <em>themselves</em>.</h2>
+            <p>An overview of finances, cash flow and product utilization – for the board just as much as for matchday operations. Every role sees exactly the data that matters to them, instead of an export nobody actually reads.</p>
+            <ul class="checks"><li>Revenue forecasts and cash-flow overview</li><li>Utilization per product and season</li><li>Role-based access to key figures</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Analytics</span></div>
+              <div class="win-body vid"><video data-src="/dark/videos/features/09-analytics-en.mp4" poster="/dark/videos/features/09-analytics-en-ui.webp" muted loop playsinline preload="none" aria-label="Product video: Analytics"></video>
+                <button class="vplay" type="button" aria-label="Pause video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="ai" aria-labelledby="h-ai">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18.5 15.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg></span><span><b>AI &amp; Rollo</b><small>AI assistant</small></span></div>
+            <h2 id="h-ai">Your data,<br>always <em>complete</em>.</h2>
+            <p>Rollo is Paktum's AI assistant. Rollo spots inconsistencies in your data, such as missing billing cycles, unsigned contracts or benefits not yet delivered, and suggests the fix. Rollo also answers questions about how Paktum works and shows where unsold inventory and revenue potential are.</p>
+            <ul class="checks"><li>Finds gaps and inconsistencies in your data</li><li>Suggests the fix, right where you work</li><li>Helped extract a customer’s contract data from PDFs</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Rollo · Data check</span></div>
+              <div class="win-body rchat">
+                <div class="rmsg"><img src="/dark/rollo/happy.webp" alt="" width="200" height="200"><div><b>Rollo</b><p>I checked 148 contracts for season 26/27. 3 things need your attention:</p></div></div>
+                <ul class="rlist">
+                  <li><span class="pill p-warn">Missing</span>Billing cycle for <b>Muster Energie AG</b></li>
+                  <li><span class="pill p-info">Unsigned</span>Contract <b>#4712</b> since 14 days</li>
+                  <li><span class="pill p-warn">Open</span>2 benefits not yet delivered</li>
+                </ul>
+                <button class="mini-btn" type="button">Fix with Rollo</button>
+              </div>
+            </div>
+            <img class="rollo-peek" src="/dark/rollo/show.webp" alt="" aria-hidden="true" width="200" height="200">
+          </div>
+        </article>
+    </div>
+  </section>
+  </div>
+
+  <section id="demo">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>More time for what partnerships <span class="stepped"><span class="sr">are about.</span><span class="s1" aria-hidden="true">are about.</span><span class="s2" aria-hidden="true">are about.</span><span class="s3" aria-hidden="true">are about.</span><span class="s4" aria-hidden="true">are about.</span><span class="s5" aria-hidden="true">are about.</span></span></h2>
+          <p>See how Paktum could simplify your team’s sponsorship workflow in a 30-minute demo.</p>
+          <div class="ctas"><a class="btn btn-pri" href="https://www.paktum.ch/en/book-a-demo">Book a demo ↗</a><a class="btn btn-ghost" href="/dark/about">Get in touch ↗</a></div>
+        </div>
+        <img class="rollo" src="/dark/rollo/welcome.webp" alt="Rollo waving" width="200" height="200">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg>Paktum</a>
+      <p>The Swiss Knife for your sponsorship management. A product of KLTechnologies GmbH in Luzern, Switzerland.</p>
+    </div>
+    <nav aria-label="Product"><b>Product</b><a href="/dark/features">Features</a><a href="/dark/references">References</a><a href="/dark/pricing">Pricing</a></nav>
+    <nav aria-label="Resources and contact"><b>Resources &amp; contact</b><a href="/dark#faq">Common questions</a><a href="https://www.paktum.ch/blog/en">Blog</a><a href="/dark/about">About us</a><a href="https://www.paktum.ch/en/book-a-demo">Book a demo</a></nav>
+    <nav aria-label="Legal"><b>Legal</b><a href="https://www.paktum.ch/en/impressum">Imprint</a><a href="https://app.paktum.ch/datenschutz">Privacy policy</a><a href="https://www.linkedin.com/company/paktum-software/">LinkedIn ↗</a></nav>
+  </div>
+  <div class="copy-band"><div class="wrap copy"><span>© 2026 KLTechnologies GmbH</span><img src="/dark/crest/swiss.svg" width="54" height="46" alt="Swiss made software" loading="lazy"></div></div>
+</footer>
+
+<script>
+(function(){var b=document.getElementById("burger"),m=document.getElementById("mmenu");if(!b||!m)return;
+function set(o){b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Close menu":"Open menu");m.hidden=!o;document.body.style.overflow=o?"hidden":"";}
+b.addEventListener("click",function(){set(m.hidden);});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){set(false);b.focus();}});
+matchMedia("(min-width:961px)").addEventListener("change",function(e){if(e.matches)set(false);});})();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('header.nav');
+  function navH(){if(nav)document.documentElement.style.setProperty('--nav-h',nav.offsetHeight+'px');}
+  navH();addEventListener('resize',navH);
+
+  /* barra de módulos: marca el módulo visible */
+  var links=[].slice.call(document.querySelectorAll('.fnav a')),bar=document.querySelector('.fnav-in');
+  var arts=links.map(function(a){return document.getElementById(a.dataset.k);});
+  var cur=null;
+  function setCur(k){
+    if(k===cur)return;cur=k;
+    links.forEach(function(a){
+      if(a.dataset.k===k){a.setAttribute('aria-current','true');
+        var l=a.offsetLeft-bar.offsetLeft, r=l+a.offsetWidth;
+        if(l<bar.scrollLeft||r>bar.scrollLeft+bar.clientWidth)bar.scrollTo({left:l-16,behavior:'smooth'});
+      }else a.removeAttribute('aria-current');
+    });
+  }
+  function spy(){
+    var y=innerHeight*0.4,k=null;
+    arts.forEach(function(el){if(el&&el.getBoundingClientRect().top<y)k=el.id;});
+    setCur(k);
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+
+  /* videos: cargan y se reproducen sólo cuando se ven */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var vids=[].slice.call(document.querySelectorAll('video[data-src]'));
+  function load(v){if(!v.src){v.src=v.dataset.src;}}
+  function btn(v){return v.parentNode.querySelector('.vplay');}
+  function mark(v){var b=btn(v);if(!b)return;var p=v.paused;b.classList.toggle('paused',p);b.setAttribute('aria-label',p?'Play video':'Pause video');}
+  vids.forEach(function(v){
+    v.addEventListener('play',function(){mark(v);});v.addEventListener('pause',function(){mark(v);});
+    var b=btn(v);
+    if(b)b.addEventListener('click',function(){
+      load(v);
+      if(v.paused){v.__user=0;v.play().catch(function(){});}else{v.__user=1;v.pause();}
+    });
+    if(reduce)mark(v);
+  });
+  if(reduce||!('IntersectionObserver' in window)){vids.forEach(function(v){v.preload='metadata';load(v);mark(v);});return;}
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(x){var v=x.target;
+      if(x.isIntersecting){load(v);if(!v.__user)v.play().catch(function(){mark(v);});}
+      else if(!v.paused)v.pause();
+    });
+  },{threshold:.35,rootMargin:'200px 0px 0px 0px'});
+  vids.forEach(function(v){io.observe(v);});
+})();
+
+</script>
+</body>
+</html>
