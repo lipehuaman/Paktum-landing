@@ -85,6 +85,16 @@
 #blog .panel{background:#24054A;border-color:rgba(182,71,255,.24)}
 .band{margin-block:0!important}
 #faq{padding-top:88px}
+
+/* Mobile: lighter hero and no stickers sitting on top of text */
+@media (max-width:640px){
+  .stage .chips,.stage .scroll-cue{display:none!important}
+  .scene .burst.b-p{display:none}
+  .scene > .tag{display:none}
+  .stage.stage{height:600px}
+  .scene .side-stack .mini-card:nth-child(2){display:none}
+  .win ~ .tag,.win ~ .bubble{top:-32px!important}
+}
 </style></head><body>
 <link rel="preload" href="/dark/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/dark/fonts/figtree-italic-900-latin.woff2" as="font" type="font/woff2" crossorigin>
