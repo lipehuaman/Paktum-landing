@@ -1,13 +1,84 @@
 # Paktum
-> Die Schweizer Software für die Verwaltung von Sponsoring. Partnerverwaltung, Rechte- und Vertragsverwaltung und Rechnungsstellung in einer Plattform. Ein Produkt der KLTechnologies GmbH, Luzern.
 
-## Core pages
-- [Home](https://www.paktum.ch/): Überblick über Paktum und die Plattform
-- [Features](https://www.paktum.ch/features): Alle Module im Detail – Home mit KI-Assistent Rollo, Produktkatalog, Position Editor, Partner-CRM, Verträge, Umsetzung, LED-Planung, Rechnungen und Analytics
-- [Pricing](https://www.paktum.ch/pricing): Preise nach Sponsoring-Volumen
-- [References](https://www.paktum.ch/references): Vereine, Verbände und Ligen aus der Schweiz, Deutschland und Österreich, die ihr Sponsoring mit Paktum verwalten – mit Kundenstimmen
-- [About](https://www.paktum.ch/about): Team und Unternehmen
-- [Blog](https://www.paktum.ch/blog): Insights rund um Sponsoring-Management
+> Paktum is sponsorship management software for sports clubs, leagues, federations and sports marketing agencies. Partners, rights and inventory, contracts, activation, LED planning, invoicing and analytics run on one platform. Paktum is built in Lucerne, Switzerland, and used by 46 organisations in Switzerland, Germany and Austria.
+
+Paktum is a product of KLTechnologies GmbH, Waldweg 12, 6005 Lucerne, Switzerland. It was founded by Patrick Laux (CEO) and Dr. Jens Kaeske (IT development). Paktum started at SSV Ulm 1846 Fussball.
+
+Paktum replaces the spreadsheets, Word contracts and inboxes that most clubs use to manage sponsorship. The contract data is entered once and reused for contract documents, activation tasks, LED playlists and invoices.
+
+The website is available in German (default at https://www.paktum.ch/), English (https://www.paktum.ch/en) and Spanish (https://www.paktum.ch/es).
+
+## Who uses Paktum
+
+46 organisations across 7 sports and 3 countries (as of December 2026). The sports are football, handball, ice hockey, volleyball, basketball, horse racing and running.
+
+- Leagues: Volleyball Bundesliga, DEL2 (ice hockey)
+- Federations: Bremer, Hamburger, Saarländischer, Sächsischer and Berliner Fussball-Verband
+- Agencies: Infront Germany, JB SportManagement
+- Clubs and events in Switzerland: FC Zürich, BSV Bern, HC Kriens-Luzern, Pfadi Winterthur, Swiss City Marathon
+- Clubs in Austria: Bregenz Handball
+- Clubs in Germany: Hamburger SV e.V., SSV Ulm 1846 Fussball, TVB Stuttgart, SC Verl, SC Fortuna Köln, BSG Chemie Leipzig, SV Wacker Burghausen, SSV Jeddeloh II, Eisbären Bremerhaven, EWE Baskets Oldenburg, UBC Münster, PS Karlsruhe Lions, Düsseldorfer EG, Bietigheim Steelers, EHC Freiburg, VfL Lübeck-Schwartau, Hakro Merlins Crailsheim, TSV Bayer Dormagen, HC Empor Rostock, 1. Göppinger SV, TSB Schwäbisch Gmünd, SV Grün-Weiß Schwerin, TuS 82 Opladen, SVG Lüneburg, VC Gotha, TV Rottenburg, TV Bissendorf-Holte, TSV SCHOTT Mainz, Galopprennbahn München, Dortmunder Rennverein, Stiftung Leistungssport Hamburg
+
+Full list with customer statements: https://www.paktum.ch/en/references
+
+## Modules
+
+1. Home: season KPIs for sponsoring, deal forecast and inventory; new contracts with invoice progress and end date.
+2. Product catalog (rights and inventory): every marketable right in one catalog, from a single board to naming rights. Season and call-off quotas, product groups, game day quotas tied to the fixture list.
+3. Position Editor: every advertising position on the stadium plan, by product or booking status. Visual editors for stadium, jersey and hospitality areas.
+4. Partner CRM: built-in CRM or a connection to an existing CRM. Contact persons, linked mail account and a document archive per partner.
+5. Contracts: contract documents generated from the club's own templates, including barter and in-kind deals and league conditions.
+6. Activation: every deliverable as a task with deadline, owner and reference to a contract, partner or matchday. List and calendar view, calendar subscription for Outlook, Google and Apple.
+7. LED planning: LED surfaces, sections and game phases configured once; second-accurate, conflict-free playlists for every matchday.
+8. Invoicing: invoices created automatically on their due date, in Paktum or through an interface to accounting software. Real-time controlling and forecasts.
+9. Analytics: revenue forecasts, cash flow and utilisation per product and season, with role-based access.
+
+Rollo is Paktum's AI assistant. It checks data quality and points out gaps, creates summaries and lead lists, answers questions about the tool, and has been used to read customers' contract PDFs into structured contract data.
+
+Details: https://www.paktum.ch/en/features
+
+## Pricing
+
+Paktum is not priced per user. The price depends on the organisation's yearly sponsoring volume. Prices are per month and have the same value in EUR and CHF.
+
+- Lite: EUR/CHF 150 a month, up to 200k yearly sponsoring volume. 2 users, 1 stadium plan, support. No AI features and no interfaces.
+- Rookie: EUR/CHF 350 a month, 200k to 1M yearly sponsoring volume.
+- Pro: EUR/CHF 750 a month, 1M to 2.5M yearly sponsoring volume.
+- All-Star: on request, from 2.5M yearly sponsoring volume. Adds a dedicated server.
+
+Rookie, Pro and All-Star include unlimited users, unlimited data, personal support and all functions.
+
+Current prices: https://www.paktum.ch/en/pricing
+
+## Onboarding and integrations
+
+- Paktum's team migrates existing data from Excel and the tools a club uses today. The described onboarding takes up to three to four weeks.
+- Paktum has interfaces to accounting and CRM systems. The data exchange is set up per customer.
+- The software is available in four languages.
+
+## Results
+
+An anonymised case study from a 2. Bundesliga club, season 2023/24: 40 minutes less work per contract, a 30% shorter sales process and 85% less effort on invoicing.
+https://www.paktum.ch/blog/en/rechnungsstellung-automatisieren
+
+## Key pages
+
+- Home: https://www.paktum.ch/en
+- Features: https://www.paktum.ch/en/features
+- Pricing: https://www.paktum.ch/en/pricing
+- References: https://www.paktum.ch/en/references
+- About and team: https://www.paktum.ch/en/about
+- Blog: https://www.paktum.ch/blog/en
+- Book a demo: https://www.paktum.ch/en/book-a-demo
+
+## Guides
+
+- Sponsorship management, the complete guide for clubs and agencies: https://www.paktum.ch/blog/en/sponsoringverwaltung-der-komplette-leitfaden-fuer-vereine-agenturen
+- Moving from Excel in six steps: https://www.paktum.ch/blog/en/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen
+- Mandatory e-invoicing for sports clubs in Germany from 2027: https://www.paktum.ch/blog/en/e-rechnungspflicht-vereine
 
 ## Contact
-- Book a demo: https://www.paktum.ch/book-a-demo
+
+- Email: info@paktum.ch
+- Phone: +41 76 771 66 17
+- Demo: https://www.paktum.ch/en/book-a-demo (30 minutes)
