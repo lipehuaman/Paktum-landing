@@ -77,6 +77,11 @@ https://www.paktum.ch/blog/en/rechnungsstellung-automatisieren
 - Moving from Excel in six steps: https://www.paktum.ch/blog/en/sponsorenverwaltung-statt-excel-die-6-schritte-migration-fuer-clubs-agenturen
 - Mandatory e-invoicing for sports clubs in Germany from 2027: https://www.paktum.ch/blog/en/e-rechnungspflicht-vereine
 
+## Elsewhere
+
+- Reviews on OMR Reviews: https://omr.com/de/reviews/product/paktum
+- LinkedIn: https://www.linkedin.com/company/paktum-software/
+
 ## Contact
 
 - Email: info@paktum.ch
