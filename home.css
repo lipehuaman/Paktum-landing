@@ -68,6 +68,9 @@ summary::-webkit-details-marker { display: none; }
 .logo-grid div { display: flex; align-items: center; justify-content: center; min-height: 58px; }
 .logo-grid img { max-width: 83px; width: auto; height: 49px; object-fit: contain; }
 .logo-grid .wide img { max-width: 108px; height: 48px; }
+.logo-grid .duo { gap: 7px; }
+.logo-grid .duo span { color: var(--muted); font-size: 12px; }
+.logo-grid .duo .duo-wide { width: 64px; max-width: none; height: auto; }
 .problem { padding-block: 64px; }
 .problem-layout { display: grid; grid-template-columns: 1.2fr 2fr; gap: 70px; align-items: start; }
 .problem h2 { font-size: clamp(30px, 3vw, 42px); margin-top: 18px; }
@@ -235,6 +238,10 @@ summary::-webkit-details-marker { display: none; }
   .logo-grid { margin-top: 26px; gap: 22px 20px; }
   .logo-grid img { max-width: 58px; height: 39px; }
   .logo-grid .wide img { max-width: 70px; height: 35px; }
+  .logo-grid .duo { gap: 3px; }
+  .logo-grid .duo img { height: 30px; }
+  .logo-grid .duo span { font-size: 10px; }
+  .logo-grid .duo .duo-wide { width: 34px; height: auto; }
   .problem { padding-block: 44px; }
   .problem-layout { gap: 22px; }
   .problem h2 { font-size: 32px; }

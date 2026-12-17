@@ -1,0 +1,69 @@
+/* Dark mode. Everything below the toggle styles only applies once the visitor turns dark mode on
+   (html[data-theme="dark"]); the light design keeps its own styles untouched.
+   Colours follow the Paktum UI v2 night tokens. */
+
+/* Navbar toggle, styled like the LinkedIn icon next to it */
+.sn-theme { display: flex; align-items: center; justify-content: center; width: 40px; height: 44px; padding: 0; border: 0; background: transparent; color: #d6cfdf; cursor: pointer; transition: color .2s; }
+.sn-theme:hover { color: #fff; }
+.sn-theme svg { width: 18px; height: 18px; }
+.sn-theme .sn-sun, [data-theme="dark"] .sn-theme .sn-moon { display: none; }
+[data-theme="dark"] .sn-theme .sn-sun { display: block; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  /* home.css */
+  --ink: #f4f2ee;
+  --muted: #b9afc6;
+  --paper: #0a0612;
+  --line: #f4f2ee29;
+  /* page styles */
+  --color-primary-soft: rgba(182, 71, 255, 0.16);
+  --color-primary-softer: rgba(182, 71, 255, 0.08);
+  --color-primary-medium: rgba(182, 71, 255, 0.28);
+  --color-bg-base: #0a0612;
+  --color-bg-surface: #16101e;
+  --color-bg-tinted: #1f0f3d;
+  --color-ink: #16101e;
+  --color-text-primary: #f4f2ee;
+  --color-text-secondary: #b9afc6;
+  --color-text-muted: #8a8398;
+  --color-border: rgba(244, 242, 238, 0.14);
+  --color-border-purple: rgba(182, 71, 255, 0.35);
+}
+
+/* Home: the dark panels keep their light-mode colours, a step lighter than the page */
+[data-theme="dark"] :is(.hero, .overview, .final-cta, .tour-dialog) {
+  --ink: #16101e;
+  --muted: #635a6f;
+  --paper: #f4f2ee;
+  --line: #ded9e3;
+}
+[data-theme="dark"] .quote-card:not(:nth-child(2)),
+[data-theme="dark"] .resources { background: #16101e; }
+[data-theme="dark"] .problem-list article { border-left-color: var(--line); }
+/* Club crests are drawn for light backgrounds: give each one a soft paper tile */
+[data-theme="dark"] .logo-grid div { min-height: 74px; border-radius: 16px; background: #f4f2ee; }
+
+/* Wordmark in the footer is drawn in ink */
+[data-theme="dark"] .footer-brand img { filter: brightness(0) invert(.95); }
+
+/* References */
+[data-theme="dark"] .ref-stat b { background-image: linear-gradient(140deg, #f4f2ee 28%, #c67bff); }
+[data-theme="dark"] :is(.ref-cta, .ref-cta h2, .voice-card) { color: var(--color-text-primary); }
+
+/* Cards that are white in the light design */
+[data-theme="dark"] :is(.tier-card, .currency-toggle, .team-card, .legal-container, .form-container, .problem-card:hover) { background: #16101e; }
+[data-theme="dark"] .tier-card.tier-light { background: #120c19; }
+
+/* Product mockups on the features page stay as the light app looks */
+[data-theme="dark"] .mockup-frame {
+  --color-bg-base: #F4F2EE;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-tinted: #FAF7FE;
+  --color-ink: #0A0612;
+  --color-text-primary: #0A0612;
+  --color-text-secondary: #635A6F;
+  --color-text-muted: #908AA0;
+  --color-border: rgba(10, 6, 18, 0.1);
+  color-scheme: light;
+}

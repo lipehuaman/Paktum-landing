@@ -9,7 +9,7 @@
   document.addEventListener('click', function (e) {
     var el = e.target;
     if (!el || typeof el.closest !== 'function') return;
-    var btn = el.closest('.lang-btn[data-lang]');
+    var btn = el.closest('.lang-btn[data-lang], .sn-mlang [data-lang]');
     if (!btn) return;
     document.cookie =
       COOKIE + '=' + btn.getAttribute('data-lang') +
