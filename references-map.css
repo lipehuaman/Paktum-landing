@@ -80,12 +80,13 @@
    ring with the map fills the right. .ref-explorer/.ref-directory dissolve
    (display:contents) so the stage and the controls become grid items. */
 @media(min-width:1001px){
- .map-band{display:grid;grid-template-columns:minmax(300px,35%) minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"head stage" "controls stage";column-gap:clamp(32px,4vw,64px);align-items:start;padding:64px 56px 56px;background:radial-gradient(ellipse at 68% 50%,rgba(151,14,251,.16),transparent 58%),var(--color-ink)}
+ .map-band{display:grid;grid-template-columns:minmax(320px,34%) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;grid-template-areas:". stage" "head stage" "controls stage" ". stage";column-gap:clamp(40px,5vw,80px);align-items:start;padding:64px 56px 56px;background:radial-gradient(ellipse at 68% 50%,rgba(151,14,251,.16),transparent 58%),var(--color-ink)}
  .map-band .band-head{grid-area:head;max-width:none;margin:0;padding:0;text-align:left}
  .ref-network-count::after{content:"";width:44px;height:1px;background:linear-gradient(90deg,rgba(185,140,255,.6),transparent)}
  .map-band h2{font-size:clamp(52px,5.6vw,88px);line-height:.98;letter-spacing:-.025em}
  .map-band .map-sub{max-width:34ch;font-size:15px}
- .ref-info-slot{justify-items:stretch;min-height:178px;margin-top:32px}
+ .ref-info-slot{justify-items:stretch;align-items:start;min-height:132px;margin-top:22px}
+  .map-band .ref-info-slot .map-sub{align-self:start}
  .ref-info{column-gap:clamp(14px,1.5vw,22px);padding:clamp(18px,1.7vw,24px) 56px clamp(18px,1.7vw,24px) clamp(18px,1.7vw,24px);border-radius:24px}
  .ref-info-logo{width:clamp(60px,6vw,88px);height:clamp(60px,6vw,88px);padding:clamp(9px,.9vw,13px)}
  .ref-info-eyebrow{margin-bottom:6px;font-size:11px}
@@ -96,7 +97,7 @@
  .ref-info-close{right:12px;width:40px;height:40px;margin-top:-20px}
  .ref-explorer,.ref-directory{display:contents}
  .ref-stage{grid-area:stage;align-self:center;width:100%;max-width:820px;margin:0 0 0 auto}
- .ref-explorer.is-ready .ref-badge-controls{grid-area:controls;align-self:end;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:28px;padding-top:20px}
+ .ref-explorer.is-ready .ref-badge-controls{grid-area:controls;align-self:start;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:20px;padding-top:18px}
  .ref-badge-actions{order:1;justify-content:flex-start}
  .ref-badge-controls>.ref-reset{order:2;margin-left:auto}
  .ref-badge-hint{display:none}
