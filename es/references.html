@@ -744,7 +744,10 @@ html:has(.voice-modal[open]){overflow:hidden}
   .rhero{padding:96px 0 48px!important}
 }
 @media (max-width:560px){
-  .rstats li{min-width:0;flex:1 1 40%}
+  .rstats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .rstats li{min-width:0;grid-column:span 2;padding:12px 6px;font-size:12.5px;text-align:center}
+  .rstats li:nth-child(n+4){grid-column:span 3}
+  .rstats b{font-size:30px}
 }
 @media (max-width:560px){.rhero h1{font-size:8.3vw;letter-spacing:-.045em}.rhero h1 .stepped{font-size:1.18em}}
 
@@ -800,7 +803,7 @@ html:has(.voice-modal[open]){overflow:hidden}
     <div class="wrap">
       <h1>44 organizaciones.<br><span class="stepped acc"><span class="sr">Una red.</span><span class="s1" aria-hidden="true">Una red.</span><span class="s2" aria-hidden="true">Una red.</span><span class="s3" aria-hidden="true">Una red.</span><span class="s4" aria-hidden="true">Una red.</span><span class="s5" aria-hidden="true">Una red.</span></span></h1>
       <p class="lede">Clubes, ligas, federaciones y agencias de Austria, Alemania y Suiza gestionan su patrocinio con Paktum.</p>
-      <ul class="rstats"><li><b class="num">34</b>Clubes</li><li><b class="num">2</b>Ligas</li><li><b class="num">6</b>Federaciones</li><li><b class="num">3</b>Países</li></ul>
+      <ul class="rstats"><li><b class="num">34</b>Clubes</li><li><b class="num">2</b>Ligas</li><li><b class="num">6</b>Federaciones</li><li><b class="num">7</b>Deportes</li><li><b class="num">3</b>Países</li></ul>
     </div>
   </section>
 
