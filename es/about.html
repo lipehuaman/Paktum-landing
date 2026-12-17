@@ -573,9 +573,10 @@ footer {
 /* ============ RESPONSIVE ============ */
 @media (max-width: 1100px) {
   .container { padding: 0 24px; }
-  .team-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
-  .team-grid.bottom-row { grid-template-columns: repeat(2, 1fr); }
-  .team-grid.ai-row .team-card { width: calc((100% - 24px) / 2); }
+  /* Below desktop the rows merge into one grid, so no card is left alone in a row */
+  .team-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .team-grid, .team-grid.bottom-row, .team-grid.ai-row { display: contents; }
+  .team-grid.ai-row .team-card { width: auto; }
   .team-card { padding: 36px 28px; }
   .about-title { font-size: clamp(36px, 6vw, 72px); }
   .contact-title { font-size: clamp(36px, 6vw, 72px); }
@@ -612,8 +613,7 @@ footer {
   .about-tag { margin-bottom: 18px; font-size: 11px; }
   
   .team-section { padding: 40px 12px 64px; }
-  .team-grid, .team-grid.bottom-row { grid-template-columns: 1fr; gap: 16px; }
-  .team-grid.ai-row .team-card { width: 100%; }
+  .team-container { grid-template-columns: 1fr; gap: 16px; }
   .team-card { padding: 28px 24px; border-radius: 20px; }
   .team-photo { aspect-ratio: 1 / 1; border-radius: 14px; margin-bottom: 20px; }
   .team-name { font-size: 22px; margin-bottom: 4px; }
@@ -1072,7 +1072,7 @@ body.menu-open .lang-floating { display: none; }
 </div>
 </div>
 </div>
-<!-- Fila final: Alexandre + Maxim + Rollo (IA) -->
+<!-- Fila final: Alexandre + Maxim + Elias, Rollo (IA) centrado debajo -->
 <div class="team-grid ai-row">
 <!-- Alexandre De Freitas -->
 <div class="team-card">
@@ -1104,6 +1104,15 @@ body.menu-open .lang-floating { display: none; }
             <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
           </a>
 </div>
+</div>
+<!-- Elias Dubler -->
+<div class="team-card">
+<div class="team-photo">
+<img alt="Elias Dubler" loading="lazy" src="/SVG%20Logos/Elias_Dubler.webp"/>
+</div>
+<div class="team-name">Elias Dubler</div>
+<div class="team-role" data-i18n="team.elias.role">Customer Success &amp; Sales</div>
+<p class="team-bio" data-i18n="team.elias.bio">Elias acompaña a nuestros partners en su trabajo diario con Paktum y apoya al equipo de ventas en la captación de nuevos clubes. Estudia Sport Management en la FH Graubünden. Tras casi cinco años en swisstopo, tiene buen ojo para los datos, algo que nuestros clubes notan sobre todo durante el onboarding.</p>
 </div>
 <!-- Rollo die Rolle (AI) -->
 <div class="team-card ai-card">
