@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-
-<html lang="es">
+<html lang="es" data-style="rolled">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Primary meta tags -->
 <title>Quiénes somos | Paktum, software de gestión de patrocinios</title>
 <meta content="Conoce al equipo detrás de Paktum. Experiencia en deporte, tecnología y gestión de partners para impulsar el patrocinio deportivo. Descubre nuestra experiencia en tecnología y deporte." name="description"/>
@@ -31,850 +30,6 @@
 <!-- Webmetic analytics -->
 <script async="" src="https://t.webmetic.de/iav.js?id=z3f444"></script>
 <link href="https://use.typekit.net/apb2slf.css" rel="stylesheet"/>
-<style>
-:root {
-  --color-primary: #970EFB;
-  --color-primary-soft: rgba(151, 14, 251, 0.1);
-  --color-primary-softer: rgba(151, 14, 251, 0.04);
-  --color-primary-medium: rgba(151, 14, 251, 0.18);
-  --color-primary-deep: #6B0AB8;
-  --color-bg-base: #F4F2EE;
-  --color-bg-surface: #FFFFFF;
-  --color-bg-tinted: #FAF7FE;
-  --color-ink: #0A0612;
-  --color-ink-soft: #1F0F3D;
-  --color-text-primary: #0A0612;
-  --color-text-secondary: #635A6F;
-  --color-text-muted: #908AA0;
-  --color-text-inverse: #F4F2EE;
-  --color-text-inverse-muted: #A89DB8;
-  --color-border: rgba(10, 6, 18, 0.1);
-  --color-border-purple: rgba(151, 14, 251, 0.2);
-  --color-border-dark: rgba(244, 242, 238, 0.12);
-  --font-display: 'forma-djr-text', 'Inter', 'Helvetica Neue', 'Arial', system-ui, sans-serif;
-  --font-mono: 'forma-djr-text', 'Inter', 'Helvetica Neue', 'Arial', system-ui, sans-serif;
-  --container: 1320px;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: var(--font-mono);
-  background: var(--color-bg-base);
-  color: var(--color-text-primary);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  line-height: 1.4;
-  overflow-x: hidden;
-}
-
-.container { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
-
-/* ============ NAVBAR ============ */
-.navbar {
-  position: fixed;
-  top: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% - 48px);
-  max-width: 1400px;
-  z-index: 100;
-  background: rgba(10, 6, 18, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-radius: 100px;
-  padding: 12px 16px 12px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: white;
-  border: 1px solid var(--color-border-dark);
-}
-
-.nav-logo {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-
-.nav-logo img { height: 28px; width: auto; display: block; }
-
-.nav-links {
-  display: flex;
-  gap: 32px;
-  list-style: none;
-}
-
-.nav-links a {
-  color: var(--color-text-inverse);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  opacity: 0.8;
-  transition: opacity 0.2s;
-}
-.nav-links a:hover, .nav-links a.active { opacity: 1; }
-.nav-links a.active { color: var(--color-primary); }
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.nav-social {
-  display: inline-flex;
-  align-items: center;
-  color: rgba(244, 242, 238, 0.7);
-  transition: color 0.2s;
-}
-.nav-social:hover { color: #fff; }
-.nav-social svg { width: 18px; height: 18px; }
-
-.nav-lang {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.nav-lang .lang-btn {
-  color: rgba(244, 242, 238, 0.5);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.nav-lang .lang-btn:hover { color: white; }
-.nav-lang .lang-btn.active { color: var(--color-primary); }
-
-.btn {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 15px;
-  padding: 14px 24px;
-  border-radius: 100px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  letter-spacing: 0.01em;
-  text-decoration: none;
-}
-
-.btn-primary { background: var(--color-primary); color: white; }
-.btn-primary:hover { background: #AD2FFC; }
-.btn-ghost-dark { background: transparent; color: white; border: 1px solid rgba(255,255,255,0.2); }
-.btn-ghost-dark:hover { border-color: white; background: rgba(255,255,255,0.05); }
-.btn-arrow::after { content: '↗'; font-size: 16px; }
-.btn-lg { padding: 18px 32px; font-size: 16px; }
-
-/* ============ HERO ============ */
-.about-hero {
-  padding: 200px 16px 100px;
-  text-align: center;
-  position: relative;
-  background:
-    radial-gradient(ellipse at top, var(--color-primary-medium) 0%, transparent 50%),
-    var(--color-bg-base);
-}
-
-.about-hero-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.about-tag {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-weight: 600;
-  color: var(--color-text-secondary);
-  margin-bottom: 24px;
-  display: inline-flex;
-  align-items: center;
-}
-
-.about-title {
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  margin-bottom: 32px;
-}
-
-.about-title .accent {
-  color: var(--color-primary);
-  font-style: italic;
-}
-
-.about-subtitle {
-  font-size: 19px;
-  color: var(--color-text-secondary);
-  max-width: 720px;
-  margin: 0 auto;
-  line-height: 1.6;
-  letter-spacing: 0.01em;
-}
-
-/* ============ TEAM SECTION ============ */
-.team-section {
-  padding: 80px 16px 120px;
-  background:
-    radial-gradient(ellipse at center top, var(--color-primary-softer) 0%, transparent 60%),
-    var(--color-bg-surface);
-  border-top: 1px solid var(--color-border-purple);
-}
-
-.team-container {
-  max-width: var(--container);
-  margin: 0 auto;
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
-  margin-bottom: 32px;
-}
-
-.team-grid.bottom-row {
-  grid-template-columns: repeat(3, 1fr);
-}
-
-/* Fila final: centrada, tarjetas con el mismo ancho que una columna */
-.team-grid.ai-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin-bottom: 0;
-}
-
-.team-grid.ai-row .team-card {
-  width: calc((100% - 64px) / 3);
-}
-
-.team-card {
-  background: white;
-  border: 1px solid var(--color-border);
-  border-radius: 24px;
-  padding: 40px 32px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-  display: flex;
-  flex-direction: column;
-}
-
-.team-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 24px 48px rgba(151, 14, 251, 0.12);
-  border-color: var(--color-border-purple);
-}
-
-.team-card.ai-card {
-  background: linear-gradient(180deg, #1F0F3D 0%, #0A0612 100%);
-  border: none;
-  color: white;
-  position: relative;
-  overflow: hidden;
-}
-
-.team-card.ai-card::before {
-  content: '';
-  position: absolute;
-  top: -100px; right: -100px;
-  width: 300px; height: 300px;
-  background: radial-gradient(circle, rgba(151, 14, 251, 0.4) 0%, transparent 65%);
-  pointer-events: none;
-}
-
-.team-card.ai-card > * { position: relative; z-index: 1; }
-
-.team-photo {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  border-radius: 16px;
-  overflow: hidden;
-  margin-bottom: 24px;
-  background: #E5E3DF;
-  position: relative;
-}
-
-.team-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  display: block;
-  transition: transform 0.4s ease;
-}
-
-.team-card:hover .team-photo img {
-  transform: scale(1.04);
-}
-
-.team-card.ai-card .team-photo {
-  background: rgba(151, 14, 251, 0.15);
-}
-
-/* Rollo en plano busto - zoom moderado para mostrar cabeza + sudadera */
-.rollo-photo {
-  background: #E5E3DF !important;
-}
-
-.rollo-photo img {
-  object-fit: cover !important;
-  object-position: center 30% !important;
-  transform: scale(1.1);
-  transform-origin: center 35%;
-}
-
-/* Hover de Rollo: incremento +0.04 igual que el resto (1.1 → 1.14) */
-.team-card:hover .rollo-photo img {
-  transform: scale(1.14);
-}
-
-.team-name {
-  font-size: 24px;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1.2;
-  margin-bottom: 6px;
-  color: var(--color-text-primary);
-}
-
-.team-card.ai-card .team-name { color: white; }
-
-.team-role {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-primary);
-  font-weight: 600;
-  margin-bottom: 20px;
-}
-
-.team-bio {
-  font-size: 15px;
-  color: var(--color-text-secondary);
-  line-height: 1.6;
-  letter-spacing: 0.01em;
-  margin-bottom: 24px;
-  flex: 1;
-}
-
-.team-card.ai-card .team-bio { color: var(--color-text-inverse-muted); }
-
-.team-links {
-  display: flex;
-  gap: 12px;
-}
-
-.team-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: var(--color-bg-base);
-  color: var(--color-text-primary);
-  text-decoration: none;
-  transition: all 0.2s;
-  font-size: 14px;
-}
-
-.team-link:hover {
-  background: var(--color-primary);
-  color: white;
-}
-
-.team-link svg { width: 16px; height: 16px; }
-
-/* ============ CONTACT SECTION ============ */
-.contact-section {
-  margin: 16px 16px;
-  background: var(--color-ink);
-  color: white;
-  border-radius: 48px;
-  padding: 120px 64px;
-  position: relative;
-  overflow: hidden;
-}
-
-.contact-section::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at top, rgba(151, 14, 251, 0.3) 0%, transparent 60%);
-  pointer-events: none;
-}
-
-.contact-container {
-  max-width: var(--container);
-  margin: 0 auto;
-  position: relative;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-
-.contact-title {
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1;
-  margin-bottom: 24px;
-}
-
-.contact-title .accent {
-  color: var(--color-primary);
-  font-style: italic;
-}
-
-.contact-intro {
-  font-size: 17px;
-  color: var(--color-text-inverse-muted);
-  line-height: 1.6;
-  letter-spacing: 0.01em;
-  max-width: 480px;
-}
-
-.contact-info {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.contact-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 20px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid rgba(244, 242, 238, 0.1);
-}
-
-.contact-item:last-child { border-bottom: none; }
-
-.contact-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: rgba(151, 14, 251, 0.15);
-  color: var(--color-primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 18px;
-  flex-shrink: 0;
-}
-
-.contact-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-text-inverse-muted);
-  margin-bottom: 6px;
-}
-
-.contact-value {
-  font-size: 17px;
-  font-weight: 500;
-  color: white;
-  text-decoration: none;
-  letter-spacing: 0.01em;
-  line-height: 1.4;
-  display: block;
-}
-
-a.contact-value:hover { color: var(--color-primary); }
-
-/* ============ FOOTER ============ */
-footer {
-  background: var(--color-bg-base);
-  padding: 64px 16px 32px;
-}
-
-.footer-container {
-  max-width: var(--container);
-  margin: 0 auto;
-}
-
-.footer-cols {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 64px;
-  padding-top: 48px;
-  border-top: 1px solid var(--color-border);
-  margin-bottom: 48px;
-}
-
-.footer-col h5 {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  font-weight: 600;
-  color: var(--color-text-muted);
-  margin-bottom: 24px;
-}
-
-.footer-col ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.footer-col a {
-  color: var(--color-text-primary);
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  transition: color 0.2s;
-}
-
-.footer-col a:hover { color: var(--color-primary); }
-
-.footer-brand img { height: 32px; width: auto; margin-bottom: 16px; }
-
-.footer-brand p {
-  font-size: 15px;
-  color: var(--color-text-secondary);
-  line-height: 1.5;
-  letter-spacing: 0.01em;
-  max-width: 320px;
-}
-
-.footer-bottom {
-  padding-top: 32px;
-  border-top: 1px solid var(--color-border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-/* ============ RESPONSIVE ============ */
-@media (max-width: 1100px) {
-  .container { padding: 0 24px; }
-  /* Below desktop the rows merge into one grid, so no card is left alone in a row */
-  .team-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-  .team-grid, .team-grid.bottom-row, .team-grid.ai-row { display: contents; }
-  .team-grid.ai-row .team-card { width: auto; }
-  .team-card { padding: 36px 28px; }
-  .about-title { font-size: clamp(36px, 6vw, 72px); }
-  .contact-title { font-size: clamp(36px, 6vw, 72px); }
-}
-
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .contact-container { grid-template-columns: 1fr; gap: 40px; }
-  .contact-section { padding: 80px 40px; }
-  .team-card { padding: 32px 24px; }
-  .team-name { font-size: 22px; }
-  .team-bio { font-size: 14px; }
-}
-
-@media (max-width: 640px) {
-  .container { padding: 0 12px; }
-  
-  .navbar {
-    top: 12px;
-    width: calc(100% - 24px);
-    padding: 8px 8px 8px 16px;
-  }
-  .navbar .btn-primary {
-    font-size: 12px;
-    padding: 9px 14px;
-  }
-  .nav-logo img { height: 24px; }
-  .nav-actions { gap: 12px; }
-  .nav-lang { font-size: 11px; gap: 4px; }
-  
-  .about-hero { padding: 110px 12px 50px; }
-  .about-title { font-size: clamp(32px, 9vw, 56px); margin-bottom: 24px; }
-  .about-subtitle { font-size: 15px; }
-  .about-tag { margin-bottom: 18px; font-size: 11px; }
-  
-  .team-section { padding: 40px 12px 64px; }
-  .team-container { grid-template-columns: 1fr; gap: 16px; }
-  .team-card { padding: 28px 24px; border-radius: 20px; }
-  .team-photo { aspect-ratio: 1 / 1; border-radius: 14px; margin-bottom: 20px; }
-  .team-name { font-size: 22px; margin-bottom: 4px; }
-  .team-role { font-size: 10px; margin-bottom: 16px; }
-  .team-bio { font-size: 14px; margin-bottom: 20px; }
-  .team-link { width: 32px; height: 32px; }
-  .team-link svg { width: 14px; height: 14px; }
-  
-  .contact-section {
-    margin: 0 12px 12px;
-    padding: 56px 24px;
-    border-radius: 28px;
-  }
-  .contact-title { font-size: clamp(32px, 9vw, 56px); margin-bottom: 16px; }
-  .contact-intro { font-size: 15px; }
-  .contact-item { gap: 16px; padding-bottom: 20px; }
-  .contact-icon { width: 40px; height: 40px; border-radius: 10px; }
-  .contact-icon svg { width: 16px; height: 16px; }
-  .contact-value { font-size: 15px; }
-  .contact-label { font-size: 10px; }
-  
-  footer { padding: 40px 12px 100px; }
-  .footer-cols {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    padding-top: 32px;
-    margin-bottom: 32px;
-  }
-  .footer-brand { grid-column: auto; }
-  .footer-bottom {
-    flex-direction: column;
-    gap: 12px;
-    align-items: flex-start;
-    font-size: 11px;
-  }
-}
-
-/* ============ MOBILE HAMBURGER MENU + FLOATING LANG TOGGLE ============ */
-.hamburger-btn {
-  display: none;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  width: 40px;
-  height: 40px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  margin-left: 4px;
-}
-.hamburger-btn span {
-  width: 22px;
-  height: 2px;
-  background: white;
-  border-radius: 2px;
-  transition: all 0.3s ease;
-  display: block;
-}
-.hamburger-btn.open span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-.hamburger-btn.open span:nth-child(2) {
-  opacity: 0;
-}
-.hamburger-btn.open span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-/* Mobile menu overlay */
-.mobile-menu {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(10, 6, 18, 0.97);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  z-index: 99;
-  padding: 100px 32px 40px;
-  flex-direction: column;
-  overflow-y: auto;
-}
-.mobile-menu.open {
-  display: flex;
-}
-.mobile-menu ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  padding: 0;
-  margin: 0;
-}
-.mobile-menu li {
-  border-bottom: 1px solid rgba(244, 242, 238, 0.1);
-}
-.mobile-menu li:last-child {
-  border-bottom: none;
-}
-.mobile-menu a {
-  display: block;
-  color: white;
-  text-decoration: none;
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  padding: 24px 0;
-  transition: color 0.2s;
-}
-.mobile-menu a:hover,
-.mobile-menu a.active {
-  color: var(--color-primary);
-}
-.mobile-menu-cta {
-  margin-top: 40px;
-}
-.mobile-menu-cta .btn {
-  width: 100%;
-  justify-content: center;
-  padding: 18px 24px;
-  font-size: 16px;
-}
-
-/* Floating lang toggle - mobile only */
-.lang-floating {
-  display: none;
-  position: fixed;
-  bottom: 16px;
-  right: 16px;
-  z-index: 101;
-  background: rgba(10, 6, 18, 0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(244, 242, 238, 0.15);
-  border-radius: 100px;
-  padding: 8px 14px;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  box-shadow: 0 8px 24px rgba(10, 6, 18, 0.25);
-}
-.lang-floating .lang-btn {
-  color: rgba(244, 242, 238, 0.5);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.lang-floating .lang-btn:hover {
-  color: white;
-}
-.lang-floating .lang-btn.active {
-  color: var(--color-primary);
-}
-
-@media (max-width: 900px) {
-  .nav-links {
-    display: none;
-  }
-  .nav-actions .nav-lang {
-    display: none !important;
-  }
-  .nav-actions .btn-primary {
-    display: none;
-  }
-  .hamburger-btn {
-    display: flex;
-  }
-  .lang-floating {
-    display: flex;
-  }
-  /* Cuando el menú está abierto, ocultar el toggle flotante */
-  body.menu-open .lang-floating {
-    display: none;
-  }
-  body.menu-open {
-    overflow: hidden;
-  }
-}
-
-.swiss-made {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.swiss-made img {
-  height: 54px;
-  width: auto;
-  display: block;
-  opacity: 0.85;
-  transition: opacity 0.2s;
-}
-
-.swiss-made:hover img { opacity: 1; }
-
-      /* Hibrido: titulares en Display, cuerpo y navbar en Text */
-      h1, h2, h3, .section-title-xl, .bridge-text, .stat-card .stat-num, .faq-question { font-family: var(--font-display); }
-    </style>
-<style>
-/* ===== Features dropdown (navbar) + features sub-list (mobile menu) ===== */
-.nav-links .nav-dropdown { position: relative; }
-.nav-links .nav-dropdown > a { display: inline-flex; align-items: center; gap: 6px; }
-.nav-caret { width: 10px; height: 10px; opacity: 0.6; transition: transform 0.2s, color 0.2s, opacity 0.2s; }
-.nav-dropdown:hover .nav-caret, .nav-dropdown:focus-within .nav-caret { transform: rotate(180deg); color: var(--color-primary); opacity: 1; }
-/* padding-top bridges the gap between link and panel so hover isn't lost on the way down */
-.nav-dropdown-menu { position: absolute; top: 100%; left: 50%; padding-top: 22px; transform: translate(-50%, 6px); opacity: 0; visibility: hidden; transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s; z-index: 200; }
-.nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
-.nav-dropdown-panel { width: 600px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #15101F; border: 1px solid rgba(244,242,238,0.12); border-radius: 16px; padding: 8px; box-shadow: 0 16px 40px rgba(10,6,18,0.45); }
-.nav-links .nav-dropdown-panel a { opacity: 1; letter-spacing: 0; }
-.nav-dropdown-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; transition: background 0.15s; }
-.nav-dropdown-item:hover, .nav-dropdown-item:focus-visible { background: rgba(255,255,255,0.06); }
-.nav-dropdown-item .num { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--color-primary); padding-top: 2px; }
-.nav-dropdown-item b { display: block; font-size: 14px; font-weight: 600; color: #fff; }
-.nav-dropdown-item small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; line-height: 1.35; color: rgba(244,242,238,0.55); }
-.nav-links .nav-dropdown-all { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; margin-top: 4px; padding: 12px; border-top: 1px solid rgba(244,242,238,0.08); border-radius: 0 0 10px 10px; font-size: 13px; color: var(--color-primary); transition: background 0.15s; }
-.nav-dropdown-all:hover, .nav-dropdown-all:focus-visible { background: rgba(151,14,251,0.12); }
-.mobile-menu .mobile-submenu { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; margin: -12px 0 20px; }
-.mobile-menu .mobile-submenu li { border-bottom: none; }
-.mobile-menu .mobile-submenu a { font-size: 15px; font-weight: 500; padding: 9px 0; color: rgba(244,242,238,0.7); }
-.mobile-menu .mobile-submenu .num { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--color-primary); margin-right: 6px; }
-@media (max-width: 340px) { .mobile-menu .mobile-submenu { grid-template-columns: 1fr; } }
-
-/* ===== Language dropdown selector ===== */
-.nav-lang { position: relative; display: flex; align-items: center; }
-.lang-trigger { display: inline-flex; align-items: center; gap: 6px; background: transparent; border: none; cursor: pointer; color: rgba(244,242,238,0.7); font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 8px; border-radius: 100px; transition: color 0.2s; }
-.lang-trigger:hover { color: #fff; }
-.lang-trigger .lang-globe { width: 15px; height: 15px; opacity: 0.7; flex-shrink: 0; }
-.lang-trigger .lang-caret { width: 9px; height: 9px; opacity: 0.6; flex-shrink: 0; transition: transform 0.2s, color 0.2s; }
-.nav-lang.open .lang-trigger .lang-caret, .lang-floating.open .lang-trigger .lang-caret { transform: rotate(180deg); color: var(--color-primary); opacity: 1; }
-.lang-menu { position: absolute; top: calc(100% + 8px); right: 0; min-width: 140px; background: #15101F; border: 1px solid rgba(244,242,238,0.12); border-radius: 12px; padding: 4px; display: none; flex-direction: column; box-shadow: 0 12px 32px rgba(10,6,18,0.4); z-index: 200; }
-.nav-lang.open .lang-menu, .lang-floating.open .lang-menu { display: flex; }
-.lang-menu .lang-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 8px; color: rgba(244,242,238,0.7); text-decoration: none; font-family: inherit; font-size: 13px; font-weight: 400; letter-spacing: 0; text-transform: none; transition: background 0.15s, color 0.15s; }
-.lang-menu .lang-btn:hover { background: rgba(255,255,255,0.06); color: #fff; }
-.lang-menu .lang-btn.active { color: var(--color-primary); font-weight: 500; background: rgba(151,14,251,0.12); }
-.lang-menu .lang-check { width: 14px; height: 14px; opacity: 0; flex-shrink: 0; }
-.lang-menu .lang-btn.active .lang-check { opacity: 1; }
-.lang-floating { position: fixed; bottom: 16px; right: 16px; z-index: 101; display: none; padding: 0; background: transparent; border: none; box-shadow: none; }
-.lang-floating .lang-trigger { background: rgba(10,6,18,0.92); border: 1px solid rgba(244,242,238,0.15); box-shadow: 0 8px 24px rgba(10,6,18,0.25); padding: 8px 14px; }
-.lang-floating .lang-menu { top: auto; bottom: calc(100% + 8px); right: 0; }
-@media (max-width: 900px) { .lang-floating { display: flex; } }
-body.menu-open .lang-floating { display: none; }
-/* Tablets / small laptops: the full navbar doesn't fit below ~1100px in any
-   language (the CTA wrapped onto 2-3 lines), so switch to the hamburger menu. */
-@media (max-width: 1280px) { .nav-links { gap: 24px; } }
-@media (max-width: 1100px) {
-  .nav-links { display: none; }
-  .nav-actions .nav-lang { display: none !important; }
-  .nav-actions .btn-primary { display: none; }
-  .hamburger-btn { display: flex; }
-  .lang-floating { display: flex; }
-  body.menu-open .lang-floating { display: none; }
-  body.menu-open { overflow: hidden; }
-}
-</style>
 <link rel="alternate" hreflang="de" href="https://www.paktum.ch/about">
 <link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/about">
 <link rel="alternate" hreflang="es" href="https://www.paktum.ch/es/about">
@@ -942,336 +97,152 @@ body.menu-open .lang-floating { display: none; }
   }
 }
 </script>
-<link rel="stylesheet" href="/site-nav.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light')localStorage.setItem('paktum-theme',q);if(localStorage.getItem('paktum-theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
-<link rel="stylesheet" href="/theme.css">
-<script defer src="/theme.js"></script>
+<link rel="stylesheet" href="/site/css/base.css">
+<link rel="stylesheet" href="/site/css/about.css">
+<meta name="theme-color" content="#0A0612">
+<script defer src="/lang-preference.js"></script>
 </head>
 <body>
-<!-- ============ NAVBAR ============ -->
-<!-- site-nav:start -->
-<nav class="site-nav" aria-label="Navegación principal">
-<a class="sn-logo" href="/es/" aria-label="Paktum"><img src="/SVG%20Logos/Recurso%206.svg" width="139" height="30" alt="Paktum"></a>
-<ul class="sn-links"><li class="sn-dropdown"><a href="/es/features">Funciones<svg class="sn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a><div class="sn-panel"><div class="sn-panel-grid"><a class="sn-item" href="/es/features#home"><span class="sn-num">01</span><span><b>Inicio</b><small>Indicadores, contratos y tareas de un vistazo.</small></span></a><a class="sn-item" href="/es/features#product-catalog"><span class="sn-num">02</span><span><b>Catálogo</b><small>Gestiona derechos, productos y cupos en un lugar.</small></span></a><a class="sn-item" href="/es/features#position-editor"><span class="sn-num">03</span><span><b>Editor de posiciones</b><small>Asigna espacios publicitarios en el plano del estadio.</small></span></a><a class="sn-item" href="/es/features#partner-crm"><span class="sn-num">04</span><span><b>CRM de partners</b><small>Conecta contactos, oportunidades y conversaciones.</small></span></a><a class="sn-item" href="/es/features#contracts"><span class="sn-num">05</span><span><b>Contratos</b><small>Crea documentos con tus propias plantillas.</small></span></a><a class="sn-item" href="/es/features#activation"><span class="sn-num">06</span><span><b>Activación</b><small>Controla los compromisos adquiridos y sus plazos.</small></span></a><a class="sn-item" href="/es/features#led-planner"><span class="sn-num">07</span><span><b>Planificación LED</b><small>Convierte las secuencias contratadas en listas de reproducción.</small></span></a><a class="sn-item" href="/es/features#invoicing"><span class="sn-num">08</span><span><b>Facturación</b><small>Genera facturas con los datos de tus contratos.</small></span></a><a class="sn-item" href="/es/features#analytics"><span class="sn-num">09</span><span><b>Analítica</b><small>Comprende los ingresos, la tesorería y la ocupación.</small></span></a></div><a class="sn-all" href="/es/features">Ver todas las funciones<span class="sn-arrow" aria-hidden="true">↗</span></a></div></li><li><a href="/es/references">Referencias</a></li><li><a href="/es/pricing">Precios</a></li><li><a href="https://www.paktum.ch/blog/es">Blog</a></li><li><a href="/es/about" aria-current="page">Nosotros</a></li></ul>
-<div class="sn-actions">
-<div class="sn-tools">
-<details class="sn-lang"><summary aria-label="Elegir idioma"><svg class="sn-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg><span>ES</span><svg class="sn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="sn-lang-list"><a href="/about" class="lang-btn" data-lang="de" hreflang="de" lang="de"><span>Deutsch</span></a><a href="/en/about" class="lang-btn" data-lang="en" hreflang="en" lang="en"><span>English</span></a><a href="/es/about" class="lang-btn" data-lang="es" aria-current=true hreflang="es" lang="es"><span>Español</span>✓</a></div></details>
-<span class="sn-sep" aria-hidden="true"></span>
-<button class="sn-theme" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro"><svg class="sn-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sn-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
-<span class="sn-sep" aria-hidden="true"></span>
-<a class="sn-social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum · LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
-</div>
-<a class="sn-cta" href="/es/book-a-demo">Reserva una demo</a>
-<button class="sn-menu-btn" type="button" data-open-label="Abrir menú" data-close-label="Cerrar menú" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav-menu"><svg class="sn-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="sn-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
-</div>
-</nav>
-<div class="sn-mobile" id="site-nav-menu" hidden>
-<a class="sn-cta" href="/es/book-a-demo">Reserva una demo<span class="sn-arrow" aria-hidden="true">↗</span></a>
-<ul class="sn-mobile-links"><li><a href="/es/features">Funciones</a></li><li><a href="/es/references">Referencias</a></li><li><a href="/es/pricing">Precios</a></li><li><a href="https://www.paktum.ch/blog/es">Blog</a></li><li><a href="/es/about" aria-current=page>Nosotros</a></li></ul>
-<details class="sn-mobile-modules"><summary>Explorar los módulos</summary><ul><li><a href="/es/features#home"><span>01</span>Inicio</a></li><li><a href="/es/features#product-catalog"><span>02</span>Catálogo</a></li><li><a href="/es/features#position-editor"><span>03</span>Editor de posiciones</a></li><li><a href="/es/features#partner-crm"><span>04</span>CRM de partners</a></li><li><a href="/es/features#contracts"><span>05</span>Contratos</a></li><li><a href="/es/features#activation"><span>06</span>Activación</a></li><li><a href="/es/features#led-planner"><span>07</span>Planificación LED</a></li><li><a href="/es/features#invoicing"><span>08</span>Facturación</a></li><li><a href="/es/features#analytics"><span>09</span>Analítica</a></li></ul></details>
-<div class="sn-mobile-tools"><div class="sn-mlang" role="group" aria-label="Idioma"><a href="/about" data-lang="de" hreflang="de" lang="de">DE</a><a href="/en/about" data-lang="en" hreflang="en" lang="en">EN</a><a href="/es/about" data-lang="es" hreflang="es" lang="es" aria-current=true>ES</a></div><a class="sn-social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum · LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><div class="sn-seg" role="group" aria-label="Apariencia"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><span>Claro</span></button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><span>Oscuro</span></button></div></div>
-</div>
-<!-- site-nav:end -->
-<!-- ============ HERO ============ -->
-<section class="about-hero">
-<div class="about-hero-inner">
-<div class="about-tag" data-i18n="about.tag">Nosotros</div>
-<h1 class="about-title" data-i18n-html="about.title">Conoce al equipo de <span class="accent">Paktum</span>.</h1>
-<p class="about-subtitle" data-i18n="about.subtitle">Experiencia en deporte, empresa y tecnología. Un equipo que conoce el patrocinio desde dentro. Somos mucho más que un software de gestión de patrocinios.</p>
-</div>
-</section>
-<!-- ============ TEAM ============ -->
-<section class="team-section">
-<div class="team-container">
-<!-- First row: 3 founders/leads -->
-<div class="team-grid">
-<!-- Patrick Laux -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Patrick Laux" loading="lazy" src="/SVG%20Logos/Patrick_Laux.webp"/>
-</div>
-<div class="team-name">Patrick Laux</div>
-<div class="team-role" data-i18n="team.patrick.role">Fundador y CEO</div>
-<p class="team-bio" data-i18n="team.patrick.bio">Patrick ha participado en diversos proyectos de consultoría en entornos deportivos y de agencias, y es ingeniero de formación. En Paktum combina esa experiencia con lo aprendido en su labor como directivo en finanzas, digitalización y administración en clubes y federaciones locales.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:patrick.laux@kltechnologies.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="tel:+41767716617" title="Phone">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.51l.6 2.4a2 2 0 01-.5 1.92L8.09 10.34a11 11 0 005.57 5.57l1.51-1.23a2 2 0 011.92-.5l2.4.6A2 2 0 0121 16.72V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/laux-patrick/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Jens Kaeske -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Dr. Jens Kaeske" loading="lazy" src="/SVG%20Logos/Jens_Kaeske.webp"/>
-</div>
-<div class="team-name">Dr. Jens Kaeske</div>
-<div class="team-role" data-i18n="team.jens.role">Fundador y Desarrollo IT</div>
-<p class="team-bio" data-i18n="team.jens.bio">Como fundador, ingeniero y miembro del consejo, Jens conecta los mundos de la tecnología y los negocios en Paktum. Tras su doctorado en el CERN, cofundó una empresa de software en el sector inmobiliario suizo y hoy impulsa la innovación digital en nuestro equipo.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:jens.kaeske@kltechnologies.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="tel:+41774505913" title="Phone">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.51l.6 2.4a2 2 0 01-.5 1.92L8.09 10.34a11 11 0 005.57 5.57l1.51-1.23a2 2 0 011.92-.5l2.4.6A2 2 0 0121 16.72V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/jens-kaeske/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Robin Laux -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Robin Laux" loading="lazy" src="/SVG%20Logos/Robin_Laux.webp"/>
-</div>
-<div class="team-name">Robin Laux</div>
-<div class="team-role" data-i18n="team.robin.role">Ventas y Atención a Partners</div>
-<p class="team-bio" data-i18n="team.robin.bio">Robin es el punto de contacto para nuestros usuarios y para quienes quieren serlo. Con su experiencia en atención al cliente y ventas, detecta las necesidades a tiempo y ayuda a convertir el feedback en acciones.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:robin.laux@kltechnologies.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="tel:+494087406714" title="Phone">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.51l.6 2.4a2 2 0 01-.5 1.92L8.09 10.34a11 11 0 005.57 5.57l1.51-1.23a2 2 0 011.92-.5l2.4.6A2 2 0 0121 16.72V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/robin-laux-478b32329/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-</div>
-<!-- Bottom row: 2 cards (Jonas + Rollo AI) -->
-<div class="team-grid bottom-row">
-<!-- Jonas Walch -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Jonas Walch" loading="lazy" src="/SVG%20Logos/Jonas_Walch.webp"/>
-</div>
-<div class="team-name">Jonas Walch</div>
-<div class="team-role" data-i18n="team.jonas.role">Onboarding y Atención a Partners</div>
-<p class="team-bio" data-i18n="team.jonas.bio">Jonas es nuestro punto de contacto para el onboarding, la integración de datos y el soporte personal de nuestros usuarios en el día a día. Con varios años de experiencia en el sector servicios, representa la comunicación clara y la escucha abierta, para que los nuevos usuarios se orienten rápido y ninguna pregunta quede sin respuesta.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:jonas.walch@kltechnologies.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/jonas-walch-a31003408/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Lipe Huamán -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Lipe Huamán" loading="lazy" src="/SVG%20Logos/Lipe_Huaman.webp"/>
-</div>
-<div class="team-name">Lipe Huamán</div>
-<div class="team-role" data-i18n="team.lipe.role">Marketing y Diseño</div>
-<p class="team-bio" data-i18n="team.lipe.bio">Lipe es responsable del marketing visual y la experiencia de marca de Paktum. Con 6 años de experiencia entre diseño gráfico, diseño web y branding, define cómo se ve y se siente Paktum en cada punto de contacto, desde la landing page hasta las campañas y la comunicación de producto.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:lipehuamant@gmail.com" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/lipehuaman/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Lucía Bernuy -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Lucía Bernuy" loading="lazy" src="/SVG%20Logos/Lucia_Bernuy.webp"/>
-</div>
-<div class="team-name">Lucía Bernuy</div>
-<div class="team-role" data-i18n="team.lucia.role">Business Development Manager</div>
-<p class="team-bio" data-i18n="team.lucia.bio">Lucía lidera el desarrollo de mercado de Paktum en España. Trabaja con organizaciones deportivas para entender cómo gestionan sus patrocinios y ayudarles a modernizar sus procesos. Su experiencia en marketing estratégico y comunicación aporta una visión centrada en el cliente y en el desarrollo de relaciones a largo plazo.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:lucia.bernuy@paktum.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="tel:+34692474729" title="Phone">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.51l.6 2.4a2 2 0 01-.5 1.92L8.09 10.34a11 11 0 005.57 5.57l1.51-1.23a2 2 0 011.92-.5l2.4.6A2 2 0 0121 16.72V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/luciabernuy/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-</div>
-<!-- Fila final: Alexandre + Maxim + Elias, Rollo (IA) centrado debajo -->
-<div class="team-grid ai-row">
-<!-- Alexandre De Freitas -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Alexandre De Freitas" loading="lazy" src="/SVG%20Logos/Alexandre_De_Freitas.webp"/>
-</div>
-<div class="team-name">Alexandre De Freitas</div>
-<div class="team-role" data-i18n="team.alexandre.role">Desarrollo de Software</div>
-<p class="team-bio" data-i18n="team.alexandre.bio">Alexandre forma parte del equipo de desarrollo de Paktum y acompaña las nuevas funcionalidades desde la primera idea hasta el producto terminado. Su formación le aporta una sólida base en bases de datos y se encarga de que Paktum siga siendo rápido y fiable a medida que crece el volumen de datos. Además, cuida las traducciones que mantienen nuestro software disponible en los cuatro idiomas.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:alexandre.defreitas@paktum.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-<a class="team-link" href="https://www.linkedin.com/in/alexandre-de-freitas-pereira/" rel="noopener" target="_blank" title="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Maxim Gaud -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Maxim Gaud" loading="lazy" src="/SVG%20Logos/Maxim_Gaud.webp"/>
-</div>
-<div class="team-name">Maxim Gaud</div>
-<div class="team-role" data-i18n="team.maxim.role">Desarrollo de Software</div>
-<p class="team-bio" data-i18n="team.maxim.bio">Maxim forma parte del equipo de desarrollo de Paktum y es responsable de la integración de datos del lado del cliente. Gracias a sus estudios, aporta una sólida formación en el ámbito de las bases de datos y se asegura de que las migraciones de datos y los cambios de sistema se realicen sin problemas para nuestros clientes. Además, se encarga de la integración de nuevas interfaces para que Paktum se conecte sin fisuras con los sistemas existentes de nuestros clientes.</p>
-<div class="team-links">
-<a class="team-link" href="mailto:maxim.gaud@paktum.ch" title="Email">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </a>
-</div>
-</div>
-<!-- Elias Dubler -->
-<div class="team-card">
-<div class="team-photo">
-<img alt="Elias Dubler" loading="lazy" src="/SVG%20Logos/Elias_Dubler.webp"/>
-</div>
-<div class="team-name">Elias Dubler</div>
-<div class="team-role" data-i18n="team.elias.role">Customer Success &amp; Sales</div>
-<p class="team-bio" data-i18n="team.elias.bio">Elias acompaña a nuestros partners en su trabajo diario con Paktum y apoya al equipo de ventas en la captación de nuevos clubes. Estudia Sport Management en la FH Graubünden. Tras casi cinco años en swisstopo, tiene buen ojo para los datos, algo que nuestros clubes notan sobre todo durante el onboarding.</p>
-</div>
-<!-- Rollo die Rolle (AI) -->
-<div class="team-card ai-card">
-<div class="team-photo rollo-photo">
-<img alt="Rollo die Rolle" loading="lazy" src="/SVG%20Logos/Rollo.webp"/>
-</div>
-<div class="team-name">Rollo die Rolle</div>
-<div class="team-role" data-i18n="team.rollo.role">Asistente de IA</div>
-<p class="team-bio" data-i18n="team.rollo.bio">Rollo es tu compañero inteligente en Paktum. Crea resúmenes, genera listas de leads y responde tus preguntas sobre la herramienta.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- ============ CONTACT ============ -->
-<section class="contact-section">
-<div class="contact-container">
-<div>
-<h2 class="contact-title" data-i18n-html="contact.title"><span class="accent">Hablemos</span>.</h2>
-<p class="contact-intro" data-i18n="contact.intro">Escríbenos para saber más sobre Paktum, solicitar una demo o ver cómo podemos apoyar tu gestión de patrocinios.</p>
-</div>
-<div class="contact-info">
-<div class="contact-item">
-<div class="contact-icon">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="18" height="18"><path d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+<a class="skip-link" href="#top">Ir al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wordmark" viewBox="0 0 845.23 172.39"><path fill="currentColor" d="M157.94,140.91l-5.47-1.18V11.92c0-6.51-5.22-11.79-11.7-11.91,0,0,.02,0,.03,0-.04,0-.1,0-.18,0-.02,0-.05,0-.07,0H16.15C7.23,0,0,7.23,0,16.15h0c0,6.96,4.46,13.14,11.06,15.33l5.16,1.11v127.88c0,6.59,5.34,11.92,11.92,11.92h124.71c8.92,0,16.15-7.23,16.15-16.15h0c0-6.96-4.46-13.14-11.06-15.33ZM31.75,35.94l80,17.26s-1.97-39.74,16.96-39.74c5.74,0,11.83,6.61,11.83,17.19v102.82c0,1.9-1.75,3.31-3.61,2.91l-79.69-17.19s4.35,39.83-16.92,39.83c-5.83,0-12.18-6.53-12.18-17.28V38.85c0-1.9,1.75-3.31,3.61-2.91Z"/><path fill="currentColor" d="M250.3,105.68h-27.55l.42,51.34c0,.83-.83,1.67-1.67,1.67h-22.75c-.83,0-1.67-.83-1.67-1.67l.63-72.2-.63-70.53c0-.83.83-1.67,1.67-1.67h51.54c33.6,0,53.63,15.44,53.63,45.91s-20.66,47.16-53.63,47.16ZM222.55,85.44v.63h29.42c15.65,0,27.13-7.72,27.13-27.13,0-18.15-10.02-26.71-27.96-26.71h-28.17l-.42,53.21Z"/><path fill="currentColor" d="M383.85,158.69c-.83,0-1.67-.83-1.67-1.67l.42-13.15c-7.3,10.64-18.57,16.9-32.97,16.9-29.84,0-45.49-24.21-45.49-55.51s17.11-56.13,45.91-56.13c14.19,0,25.25,5.43,32.55,15.86l-.63-12.1c0-.83.83-1.67,1.67-1.67h22.12c.83,0,1.67.83,1.67,1.67l-.63,51.75.63,52.38c0,.83-.83,1.67-1.67,1.67h-21.91ZM356.31,143.04c16.9,0,26.71-12.52,26.92-37.35.21-24.83-9.39-38.61-26.29-38.81-18.36-.21-27.34,13.77-27.34,36.73,0,25.04,9.18,39.44,26.71,39.44Z"/><path fill="currentColor" d="M473.37,138.45l-17.95-30.05-11.89,14.19.21,34.43c0,.83-.83,1.67-1.67,1.67h-21.7c-.83,0-1.67-.83-1.67-1.67l.83-71.16-.83-71.58c0-.83.83-1.67,1.67-1.67h21.7c.83,0,1.67.83,1.67,1.67l-.63,71.16v8.76l36.1-41.74c.63-.83,1.67-1.25,2.71-1.25h24.62c.63,0,1.04.83.63,1.25l-34.22,37.77,39.23,66.99c.42.63,0,1.46-.83,1.46h-25.67c-1.04,0-2.09-.63-2.5-1.46l-9.81-18.78Z"/><path fill="currentColor" d="M575.83,155.35c0,1.04-.63,1.88-1.67,2.09-5.22,1.67-11.48,3.13-17.32,3.13-16.9,0-32.14-8.56-32.14-32.55l.21-58.01h-12.31c-.83,0-1.67-.83-1.67-1.67v-15.44c0-.83.83-1.67,1.67-1.67h12.31l-.21-25.25c0-.83.83-1.67,1.67-1.67h21.91c.83,0,1.67.83,1.67,1.67l-.21,25.25h24.42c.83,0,1.67.83,1.67,1.67v15.44c0,.83-.83,1.67-1.67,1.67h-24.42v57.39c0,10.85,4.59,14.19,12.52,14.19,4.8,0,8.76-.83,11.9-1.67.83-.21,1.67.42,1.67,1.25v14.19Z"/><path fill="currentColor" d="M619.65,161.19c-22.54,0-36.73-15.02-36.73-42.15v-22.12l-.42-44.03c0-.83.83-1.67,1.67-1.67h22.12c.83,0,1.67.83,1.67,1.67l-.42,44.03v21.49c0,15.23,8.14,23.16,19.41,23.16,12.73,0,24.42-10.64,26.5-32.97v-11.69l-.21-44.03c0-.83.83-1.67,1.67-1.67h22.33c.83,0,1.67.83,1.67,1.67l-.42,48.83.21,55.3c0,.83-.83,1.67-1.67,1.67h-21.08c-.83,0-1.67-.83-1.67-1.67l.63-13.98c-7.1,10.02-19.2,18.16-35.27,18.16Z"/><path fill="currentColor" d="M715.85,118.62l.63,38.4c0,.83-.83,1.67-1.67,1.67h-22.75c-.83,0-1.67-.83-1.67-1.67l.63-38.4-.21-65.73c0-.83.83-1.67,1.67-1.67h21.08c.83,0,1.67.83,1.67,1.67l-.63,13.98c7.09-10.85,17.11-18.15,32.14-18.15s25.88,6.68,30.88,21.29c8.56-15.44,19.2-21.29,33.18-21.29,21.29,0,33.81,13.15,33.81,42.15v27.75l.63,38.4c0,.83-.83,1.67-1.67,1.67h-22.33c-.83,0-1.67-.83-1.67-1.67l.42-38.4v-27.13c0-16.28-6.68-23.16-17.32-23.16-9.6,0-18.99,10.02-22.12,28.17v22.12l.42,38.4c0,.83-.83,1.67-1.67,1.67h-22.33c-.83,0-1.67-.83-1.67-1.67l.63-38.4v-27.13c0-16.28-6.68-23.16-17.32-23.16s-20.66,11.69-22.75,32.97v17.32Z"/></symbol><symbol id="mark" viewBox="0 0 169 173"><path d="M157.94,140.91l-5.47-1.18V11.92c0-6.51-5.22-11.790-11.7-11.91,0,0,.02,0,.03,0-.04,0-.1,0-.18,0-.02,0-.05,0-.07,0H16.15C7.23,0,0,7.23,0,16.15h0c0,6.96,4.46,13.14,11.06,15.33l5.16,1.11v127.88c0,6.59,5.34,11.92,11.92,11.92h124.71c8.92,0,16.15-7.23,16.15-16.15h0c0-6.96-4.46-13.14-11.06-15.33ZM31.75,35.94l80,17.26s-1.97-39.74,16.96-39.74c5.74,0,11.83,6.61,11.830,17.19v102.82c0,1.9-1.75,3.31-3.61,2.91l-79.69-17.19s4.35,39.830-16.92,39.83c-5.83,0-12.18-6.53-12.18-17.28V38.85c0-1.9,1.75-3.31,3.61-2.91Z" fill="currentColor"/></symbol>
+    <symbol id="burst" viewBox="0 0 100 100"><polygon points="50,2 60,22 82,12 76,35 98,42 79,56 92,76 69,76 66,98 50,84 34,98 31,76 8,76 21,56 2,42 24,35 18,12 40,22"/></symbol>
+    <!-- canto enrollado para ilustraciones: copia del propio color oscurecida y corrida hacia abajo -->
+    <filter id="roll" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="3" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="roll-s" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="1.6" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/es" aria-label="Paktum"><svg class="wordmark" viewBox="0 0 845.23 172.39" aria-hidden="true"><use href="#wordmark"/></svg></a>
+    <nav class="links" aria-label="Principal"><div class="dd"><a href="/es/features" aria-haspopup="true">Funciones<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a><div class="dd-panel"><div class="dd-grid"><a class="dd-item" href="/es/features#home"><span class="dd-n">01</span><span><b>Inicio</b><small>Indicadores, contratos y tareas de un vistazo.</small></span></a><a class="dd-item" href="/es/features#product-catalog"><span class="dd-n">02</span><span><b>Catálogo</b><small>Gestiona derechos, productos y cupos en un lugar.</small></span></a><a class="dd-item" href="/es/features#position-editor"><span class="dd-n">03</span><span><b>Editor de posiciones</b><small>Asigna espacios publicitarios en el plano del estadio.</small></span></a><a class="dd-item" href="/es/features#partner-crm"><span class="dd-n">04</span><span><b>CRM de partners</b><small>Conecta contactos, oportunidades y conversaciones.</small></span></a><a class="dd-item" href="/es/features#contracts"><span class="dd-n">05</span><span><b>Contratos</b><small>Crea documentos con tus propias plantillas.</small></span></a><a class="dd-item" href="/es/features#activation"><span class="dd-n">06</span><span><b>Activación</b><small>Controla los compromisos adquiridos y sus plazos.</small></span></a><a class="dd-item" href="/es/features#led-planner"><span class="dd-n">07</span><span><b>Planificación LED</b><small>Convierte las secuencias contratadas en listas de reproducción.</small></span></a><a class="dd-item" href="/es/features#invoicing"><span class="dd-n">08</span><span><b>Facturación</b><small>Genera facturas con los datos de tus contratos.</small></span></a><a class="dd-item" href="/es/features#analytics"><span class="dd-n">09</span><span><b>Analítica</b><small>Comprende los ingresos, la tesorería y la ocupación.</small></span></a><a class="dd-item" href="/es/features#ai"><span class="dd-n">10</span><span><b>IA y Rollo</b><small>Revisa la calidad de los datos, encuentra lo que falta y recibe sugerencias.</small></span></a></div><a class="more dd-all" href="/es/features">Ver todas las funciones ↗</a></div></div><a href="/es/references">Referencias</a><a href="/es/pricing">Precios</a><a href="https://www.paktum.ch/blog/es">Blog</a><a href="/es/about">Nosotros</a></nav>
+    <div class="nav-actions">
+      <details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg><span>ES</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="lang-list"><a class="lang-btn" data-lang="de" href="/about" hreflang="de" lang="de">Deutsch</a><a class="lang-btn" data-lang="en" href="/en/about" hreflang="en" lang="en">English</a><a class="lang-btn" data-lang="es" href="/es/about" hreflang="es" lang="es" aria-current="true">Español ✓</a></div></details>
+      <a class="social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum en LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a class="btn btn-pri btn-sm" href="/es/book-a-demo">Reserva una demo</a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mmenu"><svg class="b-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="b-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </div>
+  <div class="mmenu" id="mmenu" hidden>
+    <div class="wrap">
+      <details class="m-feat"><summary>Funciones</summary><ul><li><a href="/es/features#home"><span>01</span>Inicio</a></li><li><a href="/es/features#product-catalog"><span>02</span>Catálogo</a></li><li><a href="/es/features#position-editor"><span>03</span>Editor de posiciones</a></li><li><a href="/es/features#partner-crm"><span>04</span>CRM de partners</a></li><li><a href="/es/features#contracts"><span>05</span>Contratos</a></li><li><a href="/es/features#activation"><span>06</span>Activación</a></li><li><a href="/es/features#led-planner"><span>07</span>Planificación LED</a></li><li><a href="/es/features#invoicing"><span>08</span>Facturación</a></li><li><a href="/es/features#analytics"><span>09</span>Analítica</a></li><li><a href="/es/features#ai"><span>10</span>IA y Rollo</a></li></ul><a class="more" href="/es/features">Ver todas las funciones ↗</a></details>
+      <a class="m-link" href="/es/references">Referencias</a>
+      <a class="m-link" href="/es/pricing">Precios</a>
+      <a class="m-link" href="https://www.paktum.ch/blog/es">Blog</a>
+      <a class="m-link" href="/es/about">Nosotros</a>
+      <div class="m-row"><span class="m-langs"><a class="lang-btn" data-lang="de" href="/about" lang="de">DE</a><a class="lang-btn" data-lang="en" href="/en/about" lang="en">EN</a><a class="lang-btn" data-lang="es" href="/es/about" lang="es" aria-current="true">ES</a></span><a class="m-li" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      <a class="btn btn-pri m-cta" href="/es/book-a-demo">Reserva una demo</a>
+    </div>
+  </div>
+</header>
+<main id="top" class="xpage">
+  <section class="xhero">
+    <div class="wrap">
+      <h1>Conoce al<br><span class="stepped acc"><span class="sr">equipo Paktum.</span><span class="s1" aria-hidden="true">equipo Paktum.</span><span class="s2" aria-hidden="true">equipo Paktum.</span><span class="s3" aria-hidden="true">equipo Paktum.</span><span class="s4" aria-hidden="true">equipo Paktum.</span><span class="s5" aria-hidden="true">equipo Paktum.</span></span></h1>
+      <p class="lede">Experiencia en deporte y negocio, profundo conocimiento técnico y verdadera sensibilidad por las personas: somos más que software.</p>
+      <ul class="facts"><li><b>KLTechnologies GmbH</b><span>Lucerna, Suiza</span></li><li><b class="num">9</b><span>Personas en el equipo</span></li><li><b>Swiss made</b><span>Software</span></li></ul>
+    </div>
+  </section>
+  <section class="ateam" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head"><div><h2 class="sec-title" id="team-title">Las personas<br>detrás de Paktum.</h2></div></div>
+      <ul class="people"><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Patrick_Laux.webp" alt="" loading="lazy" width="480" height="463"></div>
+          <h3>Patrick Laux</h3><p class="role">Fundador y CEO</p>
+          <p class="bio">Patrick ha participado en diversos proyectos de consultoría en entornos deportivos y de agencias, y es ingeniero de formación. En Paktum combina esa experiencia con lo aprendido en su labor como directivo en finanzas, digitalización y administración en clubes y federaciones locales.</p>
+          <div class="acts"><a class="act" href="mailto:patrick.laux@kltechnologies.ch" aria-label="Escribir a Patrick Laux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="tel:+41767716617" aria-label="Llamar a Patrick Laux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></a><a class="act" href="https://www.linkedin.com/in/laux-patrick/" aria-label="Patrick Laux en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Jens_Kaeske.webp" alt="" loading="lazy" width="480" height="464"></div>
+          <h3>Dr. Jens Kaeske</h3><p class="role">Fundador y Desarrollo IT</p>
+          <p class="bio">Como fundador, ingeniero y miembro del consejo, Jens conecta los mundos de la tecnología y los negocios en Paktum. Tras su doctorado en el CERN, cofundó una empresa de software en el sector inmobiliario suizo y hoy impulsa la innovación digital en nuestro equipo.</p>
+          <div class="acts"><a class="act" href="mailto:jens.kaeske@kltechnologies.ch" aria-label="Escribir a Dr. Jens Kaeske"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="tel:+41774505913" aria-label="Llamar a Dr. Jens Kaeske"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></a><a class="act" href="https://www.linkedin.com/in/jens-kaeske/" aria-label="Dr. Jens Kaeske en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Robin_Laux.webp" alt="" loading="lazy" width="480" height="463"></div>
+          <h3>Robin Laux</h3><p class="role">Ventas y Atención a Partners</p>
+          <p class="bio">Robin es el punto de contacto para nuestros usuarios y para quienes quieren serlo. Con su experiencia en atención al cliente y ventas, detecta las necesidades a tiempo y ayuda a convertir el feedback en acciones.</p>
+          <div class="acts"><a class="act" href="mailto:robin.laux@kltechnologies.ch" aria-label="Escribir a Robin Laux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="tel:+494087406714" aria-label="Llamar a Robin Laux"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></a><a class="act" href="https://www.linkedin.com/in/robin-laux-478b32329/" aria-label="Robin Laux en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Jonas_Walch.webp" alt="" loading="lazy" width="480" height="462"></div>
+          <h3>Jonas Walch</h3><p class="role">Onboarding y Atención a Partners</p>
+          <p class="bio">Jonas es nuestro punto de contacto para el onboarding, la integración de datos y el soporte personal de nuestros usuarios en el día a día. Con varios años de experiencia en el sector servicios, representa la comunicación clara y la escucha abierta, para que los nuevos usuarios se orienten rápido y ninguna pregunta quede sin respuesta.</p>
+          <div class="acts"><a class="act" href="mailto:jonas.walch@kltechnologies.ch" aria-label="Escribir a Jonas Walch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="https://www.linkedin.com/in/jonas-walch-a31003408/" aria-label="Jonas Walch en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Lipe_Huaman.webp" alt="" loading="lazy" width="480" height="464"></div>
+          <h3>Lipe Huamán</h3><p class="role">Marketing y Diseño</p>
+          <p class="bio">Lipe es responsable del marketing visual y la experiencia de marca de Paktum. Con 6 años de experiencia entre diseño gráfico, diseño web y branding, define cómo se ve y se siente Paktum en cada punto de contacto, desde la landing page hasta las campañas y la comunicación de producto.</p>
+          <div class="acts"><a class="act" href="mailto:lipehuamant@gmail.com" aria-label="Escribir a Lipe Huamán"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="https://www.linkedin.com/in/lipehuaman/" aria-label="Lipe Huamán en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Lucia_Bernuy.webp" alt="" loading="lazy" width="480" height="464"></div>
+          <h3>Lucía Bernuy</h3><p class="role">Business Development Manager</p>
+          <p class="bio">Lucía lidera el desarrollo de mercado de Paktum en España. Trabaja con organizaciones deportivas para entender cómo gestionan sus patrocinios y ayudarles a modernizar sus procesos. Su experiencia en marketing estratégico y comunicación aporta una visión centrada en el cliente y en el desarrollo de relaciones a largo plazo.</p>
+          <div class="acts"><a class="act" href="mailto:lucia.bernuy@paktum.ch" aria-label="Escribir a Lucía Bernuy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="tel:+34692474729" aria-label="Llamar a Lucía Bernuy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></a><a class="act" href="https://www.linkedin.com/in/luciabernuy/" aria-label="Lucía Bernuy en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Alexandre_De_Freitas.webp" alt="" loading="lazy" width="452" height="480"></div>
+          <h3>Alexandre De Freitas</h3><p class="role">Desarrollo de Software</p>
+          <p class="bio">Alexandre forma parte del equipo de desarrollo de Paktum y acompaña las nuevas funcionalidades desde la primera idea hasta el producto terminado. Su formación le aporta una sólida base en bases de datos y se encarga de que Paktum siga siendo rápido y fiable a medida que crece el volumen de datos. Además, cuida las traducciones que mantienen nuestro software disponible en los cuatro idiomas.</p>
+          <div class="acts"><a class="act" href="mailto:alexandre.defreitas@paktum.ch" aria-label="Escribir a Alexandre De Freitas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a class="act" href="https://www.linkedin.com/in/alexandre-de-freitas-pereira/" aria-label="Alexandre De Freitas en LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.6v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6V16"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Maxim_Gaud.webp" alt="" loading="lazy" width="480" height="463"></div>
+          <h3>Maxim Gaud</h3><p class="role">Desarrollo de Software</p>
+          <p class="bio">Maxim forma parte del equipo de desarrollo de Paktum y es responsable de la integración de datos del lado del cliente. Gracias a sus estudios, aporta una sólida formación en el ámbito de las bases de datos y se asegura de que las migraciones de datos y los cambios de sistema se realicen sin problemas para nuestros clientes. Además, se encarga de la integración de nuevas interfaces para que Paktum se conecte sin fisuras con los sistemas existentes de nuestros clientes.</p>
+          <div class="acts"><a class="act" href="mailto:maxim.gaud@paktum.ch" aria-label="Escribir a Maxim Gaud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a></div>
+        </article></li><li><article class="panel person">
+          <div class="ph"><img src="/site/team/Elias_Dubler.webp" alt="" loading="lazy" width="480" height="463"></div>
+          <h3>Elias Dubler</h3><p class="role">Customer Success &amp; Sales</p>
+          <p class="bio">Elias acompaña a nuestros partners en su trabajo diario con Paktum y apoya al equipo de ventas en la captación de nuevos clubes. Estudia Sport Management en la FH Graubünden. Tras casi cinco años en swisstopo, tiene buen ojo para los datos, algo que nuestros clubes notan sobre todo durante el onboarding.</p>
+        </article></li><li><article class="panel person is-rollo">
+          <div class="ph"><img src="/site/team/Rollo.webp" alt="" loading="lazy" width="393" height="480"></div>
+          <h3>Rollo die Rolle</h3><p class="role">Asistente de IA</p>
+          <p class="bio">Rollo es tu compañero inteligente en Paktum. Crea resúmenes, genera listas de leads y responde tus preguntas sobre la herramienta.</p>
+        </article></li></ul>
+    </div>
+  </section>
+  <section class="xcta" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta contact">
+        <div>
+          <h2 id="contact-title">Ponte en <span class="stepped acc"><span class="sr">contacto.</span><span class="s1" aria-hidden="true">contacto.</span><span class="s2" aria-hidden="true">contacto.</span><span class="s3" aria-hidden="true">contacto.</span><span class="s4" aria-hidden="true">contacto.</span><span class="s5" aria-hidden="true">contacto.</span></span></h2>
+          <p>Escríbenos para saber más sobre Paktum, pedir una demo o ver cómo podemos apoyar la gestión de tu patrocinio.</p>
+          <ul class="cinfo">
+            <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span><small>Email</small><a href="mailto:info@paktum.ch">info@paktum.ch</a></span></li>
+            <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></span><span><small>Teléfono</small><a href="tel:+41767716617">+41 (0) 76 771 66 17</a></span></li>
+            <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Dirección</small>Waldweg 12, 6005 Lucerna, CH</span></li>
+          </ul>
+          <div class="ctas"><a class="btn btn-pri" href="/es/book-a-demo">Reserva una demo ↗</a></div>
         </div>
-<div>
-<div class="contact-label" data-i18n="contact.email">Email</div>
-<a class="contact-value" href="mailto:info@paktum.ch">info@paktum.ch</a>
-</div>
-</div>
-<div class="contact-item">
-<div class="contact-icon">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="18" height="18"><path d="M3 5a2 2 0 012-2h2.28a2 2 0 011.94 1.51l.6 2.4a2 2 0 01-.5 1.92L8.09 10.34a11 11 0 005.57 5.57l1.51-1.23a2 2 0 011.92-.5l2.4.6A2 2 0 0121 16.72V19a2 2 0 01-2 2A16 16 0 013 5z"/></svg>
-        </div>
-<div>
-<div class="contact-label" data-i18n="contact.phone">Teléfono</div>
-<a class="contact-value" href="tel:+41767716617">+41 (0) 76 771 66 17</a>
-</div>
-</div>
-<div class="contact-item">
-<div class="contact-icon">
-          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="18" height="18"><path d="M17.66 5.84A8 8 0 016.34 5.84a8 8 0 010 11.32L12 22.83l5.66-5.66a8 8 0 000-11.33zM12 13a3 3 0 100-6 3 3 0 000 6z"/></svg>
-        </div>
-<div>
-<div class="contact-label" data-i18n="contact.address">Dirección</div>
-<span class="contact-value">Waldweg 12<br/>6005 Luzern, CH</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- ============ FOOTER ============ -->
+        <img class="rollo" src="/site/rollo/welcome.webp" alt="Rollo saludando" width="200" height="200">
+      </div>
+    </div>
+  </section>
+</main>
 <footer>
-<div class="footer-container">
-<div class="footer-cols">
-<div class="footer-brand">
-<img alt="Paktum" src="/SVG%20Logos/Recurso%205.svg"/>
-<p data-i18n="footer.tagline">La navaja suiza para tu patrocinio. Un producto de KLTechnologies GmbH, con sede en Lucerna, Suiza.</p>
-</div>
-<div class="footer-col">
-<h5 data-i18n="footer.col1.title">Producto</h5>
-<ul>
-<li><a data-i18n="footer.col1.l1" href="/es/features">Funciones</a></li>
-<li><a data-i18n="footer.col1.l2" href="/es/pricing">Precios</a></li>
-<li><a data-i18n="footer.col1.l3" href="/blog/es">Blog</a></li>
-</ul>
-</div>
-<div class="footer-col">
-<h5 data-i18n="footer.col2.title">Legal</h5>
-<ul>
-<li><a data-i18n="footer.col2.l1" href="/es/impressum">Aviso legal</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<span>© 2026 KLTechnologies GmbH</span>
-<div class="swiss-made" title="Swiss Made">
-<img alt="Swiss Made" src="/SVG%20Logos/Swiss_Made.svg"/>
-</div>
-</div>
-</div>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="logo" href="#top" aria-label="Paktum"><svg class="wordmark" viewBox="0 0 845.23 172.39" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      <p>La navaja suiza para gestionar tus patrocinios. Un producto de KLTechnologies GmbH, en Lucerna, Suiza.</p>
+    </div>
+    <nav aria-label="Producto"><b>Producto</b><a href="/es/features">Funciones</a><a href="/es/references">Referencias</a><a href="/es/pricing">Precios</a></nav>
+    <nav aria-label="Recursos y contacto"><b>Recursos y contacto</b><a href="/es#faq">Preguntas frecuentes</a><a href="https://www.paktum.ch/blog/es">Blog</a><a href="/es/about">Nosotros</a><a href="/es/book-a-demo">Reserva una demo</a></nav>
+    <nav aria-label="Legal"><b>Legal</b><a href="/es/impressum">Aviso legal</a><a href="https://app.paktum.ch/datenschutz">Política de privacidad</a><a href="https://www.linkedin.com/company/paktum-software/">LinkedIn ↗</a></nav>
+  </div>
+  <div class="copy-band"><div class="wrap copy"><span>© 2026 KLTechnologies GmbH</span><img src="/site/crest/swiss.svg" width="54" height="46" alt="Software Swiss made" loading="lazy"></div></div>
 </footer>
 <script>
-// ============ i18n SYSTEM ============
-// Language dropdown open/close (text is baked per URL; switching language uses real links)
-document.querySelectorAll('.lang-trigger').forEach(function(trigger){
-  trigger.addEventListener('click', function(e){
-    e.preventDefault();
-    e.stopPropagation();
-    var container = trigger.closest('.nav-lang, .lang-floating');
-    var willOpen = !container.classList.contains('open');
-    document.querySelectorAll('.nav-lang, .lang-floating').forEach(function(c){ c.classList.remove('open'); });
-    document.querySelectorAll('.lang-trigger').forEach(function(t){ t.setAttribute('aria-expanded','false'); });
-    if (willOpen) { container.classList.add('open'); trigger.setAttribute('aria-expanded','true'); }
-  });
-});
-document.addEventListener('click', function(){
-  document.querySelectorAll('.nav-lang, .lang-floating').forEach(function(c){ c.classList.remove('open'); });
-  document.querySelectorAll('.lang-trigger').forEach(function(t){ t.setAttribute('aria-expanded','false'); });
-});
-
-// ============ MOBILE HAMBURGER MENU ============
-(function() {
-  const hamburger = document.querySelector('.hamburger-btn');
-  const mobileMenu = document.querySelector('.mobile-menu');
-  if (!hamburger || !mobileMenu) return;
-  
-  function toggleMenu() {
-    const isOpen = mobileMenu.classList.toggle('open');
-    hamburger.classList.toggle('open', isOpen);
-    document.body.classList.toggle('menu-open', isOpen);
-    hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  }
-  
-  hamburger.addEventListener('click', toggleMenu);
-  
-  // Close menu when clicking on a link
-  mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      if (mobileMenu.classList.contains('open')) {
-        toggleMenu();
-      }
-    });
-  });
-})();
-
+(function(){var b=document.getElementById("burger"),m=document.getElementById("mmenu");if(!b||!m)return;
+function set(o){b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú");m.hidden=!o;document.body.style.overflow=o?"hidden":"";}
+b.addEventListener("click",function(){set(m.hidden);});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){set(false);b.focus();}});
+matchMedia("(min-width:961px)").addEventListener("change",function(e){if(e.matches)set(false);});})();
 </script>
-<script src="/lang-preference.js" defer></script>
-<script src="/site-nav.js" defer></script>
 </body>
 </html>

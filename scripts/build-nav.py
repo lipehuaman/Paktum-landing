@@ -5,6 +5,10 @@ The first run replaces each page's own navbar, mobile menu and floating language
 replace the block between the site-nav markers. Also links site-nav.css/js and uses Forma DJR Text
 for headings. Safe to run repeatedly.
 """
+import sys
+
+sys.exit('Retired: this script writes the previous light design over the current pages. Edit the HTML and site/ directly (see README).')
+
 from site_nav import ROOT, START, END, site_nav
 
 PAGES = ['features', 'references', 'pricing', 'about', 'book-a-demo', 'impressum']

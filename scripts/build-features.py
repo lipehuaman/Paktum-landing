@@ -5,6 +5,10 @@ Follows the client brief: one text block per module scrolling on the left, a sti
 right whose video changes at the viewport midpoint, a 01–09 progress control with direct links, and a
 customer testimonial before the closing call to action. Safe to run repeatedly.
 """
+import sys
+
+sys.exit('Retired: this script writes the previous light design over the current pages. Edit the HTML and site/ directly (see README).')
+
 import html
 import json
 import re

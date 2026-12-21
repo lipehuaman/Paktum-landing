@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Generate the three static home pages from their shared content and layout."""
+import sys
+
+sys.exit('Retired: this script writes the previous light design over the current pages. Edit the HTML and site/ directly (see README).')
+
 import html
 import json
 from pathlib import Path

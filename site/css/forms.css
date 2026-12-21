@@ -1,0 +1,16 @@
+/* Demo and imprint pages */
+.formsec{padding:8px 0 96px!important}
+.sheet{max-width:760px;margin:0 auto;background:#fff;color:var(--neutral-ink);border-radius:var(--radius-xl);padding:40px;box-shadow:0 6px 0 var(--purple-700)}
+.sheet iframe{display:block;width:100%;border:0;min-height:420px}
+.sheet-cal{max-width:1040px;padding:24px 16px;background:var(--background-surface);box-shadow:0 6px 0 var(--purple-700)}
+.sheet-cal .cal-inline-embed{min-height:640px}
+.legalsec{padding:8px 0 96px!important}
+.legal{max-width:820px;margin:0 auto;padding:40px}
+.legal-section+.legal-section{margin-top:36px}
+.legal h2{font-size:24px;font-weight:900;margin:0 0 12px}
+.legal p{margin:0 0 12px;color:var(--text-secondary);font-size:16px;line-height:1.65;overflow-wrap:anywhere}
+.legal strong{color:var(--text-primary)}
+.legal-address p{margin:0}
+.legal a{color:var(--accent-fill)}
+.legal-divider{border:0;border-top:1px solid var(--border-subtle);margin:36px 0}
+@media (max-width:640px){.sheet,.legal{padding:24px 18px}.sheet-cal{padding:8px}}

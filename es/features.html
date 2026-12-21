@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-
-<html lang="es">
+<html lang="es" data-style="rolled">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Primary meta tags -->
 <title>Funciones: Del inventario de derechos a la facturación · Paktum</title>
 <meta content="Todos los módulos de la plataforma Paktum en detalle: derechos e inventario, CRM de partners, contratos, ejecución, planificación LED, facturación y analítica, todo en un solo lugar." name="description"/>
@@ -31,2464 +30,6 @@
 <!-- Webmetic analytics -->
 <script async="" src="https://t.webmetic.de/iav.js?id=z3f444"></script>
 <link href="https://use.typekit.net/apb2slf.css" rel="stylesheet"/>
-<style>
-:root {
-  --color-primary: #970EFB;
-  --color-primary-soft: rgba(151, 14, 251, 0.1);
-  --color-bg-base: #F4F2EE;
-  --color-bg-surface: #FFFFFF;
-  --color-ink: #0A0612;
-  --color-ink-soft: #1F0F3D;
-  --color-text-primary: #0A0612;
-  --color-text-secondary: #635A6F;
-  --color-text-muted: #908AA0;
-  --color-text-inverse: #F4F2EE;
-  --color-text-inverse-muted: #A89DB8;
-  --color-border: rgba(10, 6, 18, 0.1);
-  --color-border-dark: rgba(244, 242, 238, 0.12);
-  --gradient-dark: linear-gradient(180deg, #1F0F3D 0%, #0A0612 100%);
-  --gradient-glow: radial-gradient(ellipse at top, rgba(151, 14, 251, 0.25) 0%, transparent 55%);
-  --font-display: 'forma-djr-text', 'Inter', 'Helvetica Neue', 'Arial', system-ui, sans-serif;
-  --font-mono: 'forma-djr-text', 'Inter', 'Helvetica Neue', 'Arial', system-ui, sans-serif;
-  --container: 1320px;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: var(--font-mono);
-  background: var(--color-bg-base);
-  color: var(--color-text-primary);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  line-height: 1.4;
-  overflow-x: hidden;
-}
-
-.container { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
-
-/* ============ NAVBAR ============ */
-.navbar {
-  position: fixed;
-  top: 20px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% - 48px);
-  max-width: 1400px;
-  z-index: 100;
-  background: rgba(10, 6, 18, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-radius: 100px;
-  padding: 12px 16px 12px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color: white;
-  border: 1px solid var(--color-border-dark);
-}
-
-.nav-logo {
-  display: flex;
-  align-items: center;
-  text-decoration: none;
-}
-
-.nav-logo img { height: 28px; width: auto; display: block; }
-
-.nav-links {
-  display: flex;
-  gap: 32px;
-  list-style: none;
-}
-
-.nav-links a {
-  color: var(--color-text-inverse);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  opacity: 0.8;
-  transition: opacity 0.2s;
-}
-.nav-links a:hover { opacity: 1; }
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.nav-social {
-  display: inline-flex;
-  align-items: center;
-  color: rgba(244, 242, 238, 0.7);
-  transition: color 0.2s;
-}
-.nav-social:hover { color: #fff; }
-.nav-social svg { width: 18px; height: 18px; }
-
-.nav-lang {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.nav-lang .lang-btn {
-  color: rgba(244, 242, 238, 0.5);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.nav-lang .lang-btn:hover { color: white; }
-
-.nav-lang .lang-btn.active {
-  color: var(--color-primary);
-}
-
-.btn {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 15px;
-  padding: 14px 24px;
-  border-radius: 100px;
-  border: none;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  letter-spacing: 0;
-  text-decoration: none;
-}
-
-.btn-primary { background: var(--color-primary); color: white; }
-.btn-primary:hover { background: #AD2FFC; }
-.btn-ghost-dark { background: transparent; color: white; border: 1px solid rgba(255,255,255,0.2); }
-.btn-ghost-dark:hover { border-color: white; background: rgba(255,255,255,0.05); }
-.btn-arrow::after { content: '↗'; font-size: 16px; }
-.btn-lg { padding: 18px 32px; font-size: 16px; }
-
-/* ============ HERO ============ */
-.hero {
-  background: var(--color-ink);
-  color: white;
-  position: relative;
-  padding: 160px 16px 32px;
-  border-radius: 0 0 48px 48px;
-  overflow: hidden;
-  margin: 0 16px;
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  top: -100px; left: -100px;
-  width: 800px; height: 800px;
-  background: var(--gradient-glow);
-  pointer-events: none;
-}
-
-.hero-grid {
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 80px 16px 40px;
-  position: relative;
-  z-index: 1;
-}
-
-.hero h1 {
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1;
-  margin-bottom: 40px;
-}
-
-.hero h1 .accent {
-  color: var(--color-primary);
-  font-style: italic;
-  font-weight: 600;
-}
-
-.hero-trust {
-  font-family: var(--font-mono);
-  font-size: 16px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-text-inverse-muted);
-  margin-bottom: 56px;
-}
-
-.hero-bottom {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: end;
-  padding-top: 32px;
-  border-top: 1px solid var(--color-border-dark);
-}
-
-.hero-description {
-  font-size: 19px;
-  color: var(--color-text-inverse-muted);
-  max-width: 520px;
-  line-height: 1.5;
-  letter-spacing: 0;
-}
-
-.hero-description strong { color: white; font-weight: 500; }
-
-.hero-ctas { display: flex; gap: 12px; justify-content: flex-end; flex-wrap: wrap; }
-
-/* Marquee logos */
-.marquee {
-  background: var(--color-ink);
-  color: white;
-  margin: 16px 16px 0;
-  border-top: 1px solid var(--color-border-dark);
-  border-radius: 24px;
-  overflow: hidden;
-  padding: 32px 0;
-}
-
-.marquee-track {
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  width: max-content;
-  animation: marqueeScroll 218s linear infinite;
-  will-change: transform;
-}
-
-.marquee-track .logo-group {
-  display: inline-flex;
-  align-items: center;
-  gap: 120px;
-  padding-right: 120px;
-  flex-shrink: 0;
-}
-
-.marquee-logo {
-  height: 56px;
-  width: auto;
-  min-width: 80px;
-  max-width: 140px;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-  opacity: 0.7;
-  transition: opacity 0.3s;
-  flex-shrink: 0;
-  flex-grow: 0;
-}
-
-.marquee-logo:hover { opacity: 1; }
-
-/* Some logos need to keep their original colors */
-.marquee-logo.preserve-color {
-  filter: none;
-  opacity: 0.9;
-}
-
-@keyframes marqueeScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-.marquee:hover .marquee-track { animation-play-state: paused; }
-
-/* ============ PROBLEM ============ */
-.problem {
-  padding: 160px 16px;
-  position: relative;
-}
-
-.section-header {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 80px;
-  margin-bottom: 80px;
-  align-items: end;
-  max-width: var(--container);
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.section-tag {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--color-text-secondary);
-  display: flex;
-  align-items: center;
-}
-
-.section-title-xl {
-  font-size: clamp(40px, 5.5vw, 88px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1;
-  margin-top: 16px;
-}
-
-.section-title-xl .accent { color: var(--color-primary); font-style: italic; }
-.section-title-xl .strike {
-  text-decoration: line-through;
-  text-decoration-thickness: 6px;
-  text-decoration-color: var(--color-primary);
-  opacity: 0.55;
-}
-
-.problem-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 4px;
-  max-width: var(--container);
-  margin: 0 auto;
-  border-radius: 32px;
-  overflow: hidden;
-  background: var(--color-border);
-}
-
-.problem-card {
-  padding: 56px 40px;
-  background: var(--color-bg-base);
-  position: relative;
-  min-height: 320px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  transition: background 0.3s;
-}
-
-.problem-card:hover { background: white; }
-
-.problem-num {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--color-text-secondary);
-  letter-spacing: 0.15em;
-  margin-bottom: 8px;
-}
-
-.problem-card h3 {
-  font-size: 32px;
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: 0;
-  margin-bottom: 16px;
-}
-
-.problem-card p {
-  font-size: 16px;
-  color: var(--color-text-secondary);
-  line-height: 1.55;
-  letter-spacing: 0;
-}
-
-.problem-card .visual-mark {
-  position: absolute;
-  top: 32px; right: 32px;
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  background: var(--color-primary-soft);
-  color: var(--color-primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 22px;
-  font-weight: 700;
-}
-
-/* ============ BIG TYPE BRIDGE ============ */
-.bridge {
-  padding: 120px 16px;
-  text-align: center;
-}
-
-.bridge-text {
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1;
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.bridge-text .accent { color: var(--color-primary); }
-.bridge-text .underline {
-  text-decoration: underline;
-  text-decoration-thickness: 6px;
-  text-underline-offset: 8px;
-  text-decoration-color: var(--color-primary);
-}
-
-/* ============ FEATURES (ZIGZAG) ============ */
-.features {
-  background: var(--color-ink);
-  color: white;
-  margin: 0 16px;
-  border-radius: 48px;
-  padding: 120px 0 160px;
-  position: relative;
-  overflow: hidden;
-}
-
-.features::before {
-  content: '';
-  position: absolute;
-  top: -200px; right: -200px;
-  width: 700px; height: 700px;
-  background: var(--gradient-glow);
-  pointer-events: none;
-}
-
-.features .container { position: relative; z-index: 1; }
-
-.features .section-tag { color: var(--color-text-inverse-muted); }
-.features .section-title-xl { color: white; }
-
-/* Connecting path line */
-.features-path {
-  position: relative;
-  margin-top: 80px;
-  padding: 0;
-}
-
-.feature-block {
-  position: relative;
-  margin-bottom: 120px;
-  display: grid;
-  align-items: center;
-  gap: 64px;
-}
-
-.feature-block:last-child { margin-bottom: 0; }
-
-/* RIGHT alignment (first card) */
-.feature-block.right {
-  grid-template-columns: 1fr 1.2fr;
-  padding-left: 0;
-  padding-right: 8%;
-}
-
-/* LEFT alignment (second card) */
-.feature-block.left {
-  grid-template-columns: 1.2fr 1fr;
-  padding-left: 8%;
-  padding-right: 0;
-}
-.feature-block.left .feature-content { order: 2; }
-.feature-block.left .feature-visual { order: 1; }
-
-/* CENTER (third card, bigger emphasis) */
-.feature-block.right.last {
-  padding-right: 4%;
-}
-
-.feature-number-big {
-  font-family: var(--font-display);
-  font-size: 200px;
-  font-weight: 700;
-  font-style: italic;
-  color: var(--color-primary);
-  line-height: 0.8;
-  letter-spacing: 0;
-  opacity: 0.15;
-  position: absolute;
-  pointer-events: none;
-}
-
-.feature-block.right .feature-number-big { top: -60px; right: -40px; left: auto; }
-.feature-block.left .feature-number-big { top: -60px; left: -40px; right: auto; }
-
-.feature-content { position: relative; z-index: 2; }
-
-.feature-num {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--color-primary);
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  margin-bottom: 16px;
-  display: flex;
-  align-items: center;
-}
-
-.feature-content h3 {
-  font-size: clamp(34px, 4.5vw, 60px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1.05;
-  margin-bottom: 16px;
-}
-
-.feature-content h3 .accent {
-  color: var(--color-primary);
-  font-style: italic;
-}
-
-.feature-subtitle {
-  font-size: 14px;
-  font-family: var(--font-mono);
-  color: var(--color-text-inverse-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin-bottom: 24px;
-}
-
-.feature-content > p {
-  font-size: 18px;
-  color: var(--color-text-inverse-muted);
-  line-height: 1.6;
-  margin-bottom: 32px;
-  max-width: 480px;
-  letter-spacing: 0.01em;
-}
-
-.feature-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-
-.feature-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  color: white;
-  font-size: 16px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--color-border-dark);
-  letter-spacing: 0;
-}
-
-.feature-list li:first-child { border-top: 1px solid var(--color-border-dark); }
-
-.feature-list li::before {
-  content: '→';
-  color: var(--color-primary);
-  font-weight: 700;
-  flex-shrink: 0;
-}
-
-/* ============ MOCKUPS - ATTRACTIVE & ANIMATED ============ */
-.feature-visual {
-  position: relative;
-  z-index: 1;
-  aspect-ratio: 4/3;
-  background: linear-gradient(135deg, rgba(151, 14, 251, 0.1) 0%, rgba(31, 15, 61, 0.3) 100%);
-  border: 1px solid var(--color-border-dark);
-  border-radius: 24px;
-  overflow: hidden;
-  display: flex;
-  align-items: stretch;
-  justify-content: stretch;
-  padding: 28px;
-}
-
-.mockup-frame {
-  width: 100%;
-  background: white;
-  border-radius: 16px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  box-shadow: 0 20px 60px rgba(151, 14, 251, 0.25), 0 4px 12px rgba(10, 6, 18, 0.15);
-  color: var(--color-text-primary);
-}
-
-.mockup-body {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  position: relative;
-}
-
-.mockup-header {
-  padding: 18px 22px;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.06);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-shrink: 0;
-}
-
-.mockup-title {
-  font-size: 17px;
-  font-weight: 700;
-  color: #0A0612;
-  letter-spacing: 0;
-}
-
-.mockup-subtitle {
-  font-size: 12px;
-  color: #635A6F;
-  margin-top: 3px;
-}
-
-.mockup-controls {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.mockup-select {
-  background: white;
-  border: 1px solid rgba(10, 6, 18, 0.1);
-  border-radius: 8px;
-  padding: 7px 12px;
-  font-size: 12px;
-  color: #0A0612;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 500;
-}
-
-.mockup-btn {
-  background: var(--color-primary);
-  color: white;
-  font-size: 12px;
-  font-weight: 600;
-  padding: 8px 14px;
-  border-radius: 8px;
-  border: none;
-  font-family: var(--font-display);
-}
-
-.mockup-status-dot {
-  width: 7px; height: 7px;
-  border-radius: 50%;
-  display: inline-block;
-}
-
-/* ============ MOCKUP 1: STADIUM PLAN ============ */
-.mockup-stadium-container {
-  flex: 1;
-  padding: 20px 22px 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  background: #FCFBFD;
-  min-height: 0;
-}
-
-.stadium-svg-wrapper {
-  flex: 1;
-  position: relative;
-  border-radius: 12px;
-  background: linear-gradient(180deg, #FAFAFA 0%, #F4F2EE 100%);
-  border: 1px solid rgba(10, 6, 18, 0.05);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px;
-}
-
-.stadium-svg {
-  width: 100%;
-  height: 100%;
-  max-height: 100%;
-}
-
-.stadium-legend-bar {
-  display: flex;
-  gap: 20px;
-  font-size: 12px;
-  color: #0A0612;
-  align-items: center;
-  flex-wrap: wrap;
-  padding: 0 4px;
-  font-weight: 500;
-}
-
-.stadium-legend-bar span {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.stadium-legend-bar .count {
-  color: #635A6F;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 400;
-}
-
-/* ============ MOCKUP 2: PRODUCTS TABLE ============ */
-.mockup-table-container {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  overflow: hidden;
-}
-
-.mockup-table-header {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1.2fr;
-  padding: 12px 22px;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--color-text-muted);
-  background: #FAFAFA;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.06);
-  font-weight: 600;
-}
-
-.mockup-table-row {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1.2fr;
-  padding: 14px 22px;
-  font-size: 13px;
-  color: #0A0612;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.04);
-  align-items: center;
-}
-
-.mockup-table-row:last-child { border-bottom: none; }
-
-.mockup-table-row.highlighted { background: #FAF8FE; }
-
-/* ====== Animated alert popup for mockup 2 ====== */
-.mockup-alert {
-  position: absolute;
-  top: 50%;
-  right: 20px;
-  transform: translateY(-50%) translateX(20px);
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 16px 20px;
-  background: white;
-  border: 1px solid var(--color-border);
-  border-left: 4px solid #F59E0B;
-  border-radius: 12px;
-  box-shadow: 0 12px 32px rgba(10, 6, 18, 0.18);
-  max-width: 280px;
-  opacity: 0;
-  pointer-events: none;
-  z-index: 10;
-  transition: border-left-color 0.3s ease;
-}
-
-.mockup-alert.alert-warning { border-left-color: #F59E0B; }
-.mockup-alert.alert-warning .mockup-alert-icon { color: #F59E0B; }
-
-.mockup-alert.alert-critical { border-left-color: #ef4444; }
-.mockup-alert.alert-critical .mockup-alert-icon { color: #ef4444; }
-
-.mockup-alert.alert-success { border-left-color: #22c55e; }
-.mockup-alert.alert-success .mockup-alert-icon { color: #22c55e; }
-
-.mockup-alert.alert-visible {
-  animation: alertPopShow 4s ease-in-out forwards;
-}
-
-.mockup-alert-icon {
-  font-size: 18px;
-  color: #F59E0B;
-  flex-shrink: 0;
-  line-height: 1;
-  transition: color 0.3s ease;
-}
-
-.mockup-alert-content {
-  flex: 1;
-  min-width: 0;
-}
-
-.mockup-alert-title {
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--color-text-primary);
-  margin-bottom: 4px;
-  letter-spacing: 0.01em;
-}
-
-.mockup-alert-text {
-  font-size: 11px;
-  color: var(--color-text-secondary);
-  line-height: 1.4;
-  letter-spacing: 0.01em;
-}
-
-.mockup-alert-close {
-  font-size: 18px;
-  color: var(--color-text-muted);
-  cursor: pointer;
-  line-height: 1;
-  margin-top: -2px;
-}
-
-@keyframes alertPopShow {
-  0% {
-    opacity: 0;
-    transform: translateY(-50%) translateX(20px) scale(0.95);
-  }
-  15%, 85% {
-    opacity: 1;
-    transform: translateY(-50%) translateX(0) scale(1);
-  }
-  100% {
-    opacity: 0;
-    transform: translateY(-50%) translateX(20px) scale(0.95);
-  }
-}
-
-.mockup-product-name {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 600;
-  letter-spacing: 0;
-}
-
-.mockup-pin {
-  color: var(--color-primary);
-  font-size: 12px;
-}
-
-.mockup-progress-cell {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.mockup-progress-top {
-  display: flex;
-  justify-content: space-between;
-  font-size: 12px;
-  align-items: center;
-}
-
-.mockup-progress-percent {
-  color: #0A0612;
-  font-weight: 700;
-  font-size: 14px;
-  letter-spacing: 0;
-  font-variant-numeric: tabular-nums;
-}
-.mockup-progress-count {
-  color: #635A6F;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-variant-numeric: tabular-nums;
-}
-
-.mockup-progress-bar {
-  width: 100%;
-  height: 5px;
-  background: rgba(10, 6, 18, 0.06);
-  border-radius: 100px;
-  overflow: hidden;
-}
-
-.mockup-progress-fill {
-  height: 100%;
-  border-radius: 100px;
-  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.mockup-progress-fill.green { background: linear-gradient(90deg, #16a34a, #22c55e); }
-.mockup-progress-fill.amber { background: linear-gradient(90deg, #d97706, #f59e0b); }
-.mockup-progress-fill.red { background: linear-gradient(90deg, #dc2626, #ef4444); }
-
-.mockup-group-tag {
-  font-size: 12px;
-  color: #635A6F;
-  font-weight: 500;
-}
-
-/* ============ MOCKUP 3: INVOICE DASHBOARD ============ */
-.mockup-dashboard {
-  flex: 1;
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  min-height: 0;
-  background: #FCFBFD;
-}
-
-.mockup-stat-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-.mockup-stat-card {
-  background: white;
-  border: 1px solid rgba(10, 6, 18, 0.06);
-  border-radius: 12px;
-  padding: 16px 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  position: relative;
-  overflow: hidden;
-}
-
-.mockup-stat-card.featured {
-  background: linear-gradient(135deg, #1F0F3D 0%, #0A0612 100%);
-  color: white;
-  border: none;
-}
-
-.mockup-stat-card.featured::before {
-  content: '';
-  position: absolute;
-  top: -50px; right: -50px;
-  width: 150px; height: 150px;
-  background: radial-gradient(circle, rgba(151, 14, 251, 0.4) 0%, transparent 70%);
-  pointer-events: none;
-}
-
-.mockup-stat-label {
-  font-size: 11px;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-family: var(--font-mono);
-  font-weight: 600;
-}
-
-.mockup-stat-card.featured .mockup-stat-label { color: #A89DB8; }
-
-.mockup-stat-value {
-  font-size: 32px;
-  font-weight: 700;
-  color: var(--color-primary);
-  letter-spacing: 0;
-  font-style: italic;
-  line-height: 1;
-  margin-top: 4px;
-}
-
-.mockup-stat-card.featured .mockup-stat-value { color: white; }
-
-.mockup-stat-meta {
-  font-size: 11px;
-  color: #22c55e;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  margin-top: 4px;
-  font-weight: 600;
-}
-
-.mockup-stat-card.featured .mockup-stat-meta { color: #4ADE80; }
-
-.mockup-invoice-table {
-  background: white;
-  border: 1px solid rgba(10, 6, 18, 0.06);
-  border-radius: 12px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  overflow: hidden;
-}
-
-.mockup-invoice-header {
-  padding: 12px 16px;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.06);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.mockup-invoice-header-title {
-  font-size: 13px;
-  font-weight: 700;
-  color: #0A0612;
-  letter-spacing: 0;
-}
-
-.mockup-invoice-list {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  overflow: hidden;
-}
-
-.mockup-invoice-item {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 0.7fr;
-  align-items: center;
-  padding: 11px 16px;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.04);
-  font-size: 12px;
-  gap: 8px;
-}
-
-.mockup-invoice-item:last-child { border-bottom: none; }
-
-.mockup-invoice-item:hover { background: #FAF8FE; }
-
-.mockup-invoice-id {
-  color: #0A0612;
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.mockup-invoice-id .mono {
-  font-family: var(--font-mono);
-  color: #635A6F;
-  font-size: 10px;
-  font-weight: 400;
-  margin-right: 6px;
-}
-
-.mockup-invoice-amount {
-  font-weight: 700;
-  color: #0A0612;
-  font-size: 14px;
-  letter-spacing: 0;
-  text-align: right;
-}
-
-.mockup-invoice-status {
-  padding: 4px 10px;
-  border-radius: 100px;
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  text-align: center;
-  justify-self: end;
-}
-
-.mockup-invoice-status.paid {
-  background: rgba(34, 197, 94, 0.14);
-  color: #15803d;
-}
-
-.mockup-invoice-status.sent {
-  background: rgba(151, 14, 251, 0.12);
-  color: #6B0AB8;
-}
-
-/* ====== Animated payment flow for mockup 3 ====== */
-.mockup-payment-flow {
-  display: inline-flex;
-  align-items: center;
-  position: relative;
-  min-width: 110px;
-  justify-content: flex-end;
-}
-
-.mockup-payment-flow .mockup-invoice-status,
-.mockup-payment-flow .mockup-pay-btn {
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  opacity: 0;
-  animation-duration: 7s;
-  animation-iteration-count: infinite;
-  animation-timing-function: ease-in-out;
-}
-
-.mockup-payment-flow .payment-due {
-  background: rgba(245, 158, 11, 0.15);
-  color: #d97706;
-  animation-name: payDueAnim;
-}
-
-.mockup-payment-flow .mockup-pay-btn {
-  background: var(--color-primary);
-  color: white;
-  border: none;
-  border-radius: 100px;
-  padding: 6px 14px;
-  font-family: var(--font-display);
-  font-size: 11px;
-  font-weight: 600;
-  cursor: pointer;
-  letter-spacing: 0.04em;
-  animation-name: payBtnAnim;
-  box-shadow: 0 2px 8px rgba(151, 14, 251, 0.3);
-}
-
-.mockup-payment-flow .payment-paid {
-  animation-name: payPaidAnim;
-}
-
-@keyframes payDueAnim {
-  0%, 30% { opacity: 1; transform: translateY(-50%) scale(1); }
-  35%, 100% { opacity: 0; transform: translateY(-50%) scale(0.9); }
-}
-
-@keyframes payBtnAnim {
-  0%, 30% { opacity: 0; transform: translateY(-50%) scale(0.9); }
-  35%, 55% { opacity: 1; transform: translateY(-50%) scale(1); }
-  58% { opacity: 1; transform: translateY(-50%) scale(0.92); }
-  62%, 100% { opacity: 0; transform: translateY(-50%) scale(0.9); }
-}
-
-@keyframes payPaidAnim {
-  0%, 62% { opacity: 0; transform: translateY(-50%) scale(0.9); }
-  68%, 95% { opacity: 1; transform: translateY(-50%) scale(1); }
-  100% { opacity: 0; transform: translateY(-50%) scale(0.9); }
-}
-
-.live-counter {
-  position: relative;
-  display: inline-block;
-}
-
-.live-counter::after {
-  content: '↑';
-  position: absolute;
-  top: -2px;
-  right: -16px;
-  font-size: 14px;
-  color: #22c55e;
-  animation: arrowBounce 1.5s ease-in-out infinite;
-}
-
-@keyframes arrowBounce {
-  0%, 100% { transform: translateY(0); opacity: 1; }
-  50% { transform: translateY(-4px); opacity: 0.7; }
-}
-
-/* ============ MOCKUP 4: LED PLAYLIST PLANNER ============ */
-.mockup-led-planner {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-  background: #FCFBFD;
-  position: relative;
-}
-
-.led-summary-bar {
-  padding: 10px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  border-bottom: 1px solid rgba(10, 6, 18, 0.06);
-  font-size: 10px;
-  color: #635A6F;
-}
-
-.led-summary-title {
-  color: #0A0612;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.led-summary-meta {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  white-space: nowrap;
-}
-
-.led-summary-live {
-  color: #15803d;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.led-summary-live::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #22c55e;
-  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.12);
-}
-
-.led-workspace {
-  flex: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 124px;
-  gap: 10px;
-  padding: 12px 14px 8px;
-  min-height: 0;
-}
-
-.led-timeline {
-  display: grid;
-  grid-template-columns: 26px repeat(3, minmax(0, 1fr));
-  gap: 5px;
-  min-width: 0;
-  min-height: 0;
-}
-
-.led-time-axis {
-  padding-top: 25px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
-  color: #8B8295;
-  font-family: var(--font-mono);
-  font-size: 7px;
-  text-align: right;
-}
-
-.led-lane {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-  min-height: 0;
-}
-
-.led-lane-title {
-  height: 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-bottom: 2px solid rgba(151, 14, 251, 0.42);
-  color: #6B0AB8;
-  font-family: var(--font-mono);
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-align: center;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  flex: 0 0 auto;
-}
-
-.led-slot {
-  position: relative;
-  flex: 1 1 auto;
-  min-height: 22px;
-  padding: 4px 6px;
-  border-radius: 4px;
-  color: white;
-  font-size: 7px;
-  font-weight: 600;
-  line-height: 1.15;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.13);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
-  white-space: nowrap;
-  overflow: hidden;
-}
-
-.led-slot span,
-.led-slot small {
-  position: relative;
-  z-index: 1;
-  transition: opacity 0.3s ease;
-}
-
-.led-slot span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.led-slot small {
-  font-family: var(--font-mono);
-  font-size: 6px;
-  opacity: 0.75;
-  flex-shrink: 0;
-}
-
-.led-slot.orange { background: linear-gradient(135deg, #B85CFF, #D99BFF); }
-.led-slot.blue { background: linear-gradient(135deg, #3B0764, #6B0AB8); }
-
-/* empty state sits on top of the finished slot and cross-fades away on drop */
-.led-slot::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: #FCFBFD;
-  border: 1px dashed rgba(151, 14, 251, 0.45);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.4s ease, background 0.25s ease, border-color 0.25s ease;
-}
-
-.led-slot::after {
-  content: '+';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #970EFB;
-  font-size: 12px;
-  font-weight: 500;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
-}
-
-.led-slot.is-empty::before,
-.led-slot.is-empty::after { opacity: 1; }
-
-.led-slot.is-empty span,
-.led-slot.is-empty small { opacity: 0; }
-
-.led-slot.is-empty.is-target::before {
-  background: rgba(151, 14, 251, 0.1);
-  border-style: solid;
-  border-color: #970EFB;
-}
-
-.led-drag-card {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 19;
-  height: 22px;
-  padding: 4px 6px;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
-  color: white;
-  background: linear-gradient(135deg, #B85CFF, #D99BFF);
-  box-shadow: 0 4px 10px rgba(151, 14, 251, 0.26);
-  font-size: 7px;
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  opacity: 0;
-  pointer-events: none;
-  transition: transform var(--led-move, 700ms) cubic-bezier(0.4, 0, 0.2, 1),
-              width var(--led-move, 700ms) cubic-bezier(0.4, 0, 0.2, 1),
-              box-shadow 0.2s ease,
-              opacity 0.18s ease;
-}
-
-.led-drag-card.blue { background: linear-gradient(135deg, #3B0764, #6B0AB8); }
-
-.led-drag-card span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.led-drag-card small {
-  font-family: var(--font-mono);
-  font-size: 6px;
-  opacity: 0.78;
-}
-
-.led-drag-card.is-visible { opacity: 1; }
-.led-drag-card.is-lifted { box-shadow: 0 10px 22px rgba(151, 14, 251, 0.42); }
-
-.led-slot.is-target {
-  transform: translateY(-2px);
-  box-shadow: 0 0 0 2px #970EFB, 0 5px 12px rgba(151, 14, 251, 0.25);
-}
-
-.led-slot.is-placed {
-  animation: ledPlaced 0.55s ease both;
-}
-
-@keyframes ledPlaced {
-  0% { transform: scale(0.92); opacity: 0.55; }
-  60% { transform: scale(1.04); opacity: 1; }
-  100% { transform: scale(1); opacity: 1; }
-}
-
-.led-phase {
-  flex: 0 0 auto;
-  min-height: 18px;
-  border: 1px dashed rgba(151, 14, 251, 0.32);
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #6B0AB8;
-  font-family: var(--font-mono);
-  font-size: 6px;
-  font-weight: 700;
-  background: rgba(151, 14, 251, 0.04);
-}
-
-.led-bookings {
-  border-left: 1px solid rgba(10, 6, 18, 0.06);
-  padding-left: 10px;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  min-width: 0;
-}
-
-.led-bookings-title {
-  font-size: 9px;
-  font-weight: 700;
-  color: #0A0612;
-  margin-bottom: 1px;
-}
-
-.led-booking-card {
-  padding: 6px 7px;
-  background: white;
-  border: 1px solid rgba(10, 6, 18, 0.09);
-  border-radius: 7px;
-  transition: border-color 0.25s ease, transform 0.18s ease, box-shadow 0.25s ease, opacity 0.25s ease;
-}
-
-.led-booking-card.is-active {
-  border-color: #970EFB;
-  transform: translateX(-2px);
-  box-shadow: 0 5px 12px rgba(151, 14, 251, 0.14);
-}
-
-/* the moment the pointer presses down on a booking */
-.led-booking-card.is-grabbed {
-  transform: scale(0.96);
-  border-color: #970EFB;
-  box-shadow: inset 0 1px 3px rgba(151, 14, 251, 0.2);
-}
-
-/* the booking has been picked up - what stays behind is just a gap */
-.led-booking-card.is-dragging {
-  opacity: 0.4;
-  transform: none;
-  border-style: dashed;
-  box-shadow: none;
-}
-
-.led-booking-name {
-  font-size: 7px;
-  line-height: 1.2;
-  color: #0A0612;
-  font-weight: 700;
-  margin-bottom: 4px;
-}
-
-.led-booking-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px;
-  color: #8B8295;
-  font-family: var(--font-mono);
-  font-size: 6px;
-}
-
-.led-booking-status {
-  color: #15803d;
-  background: rgba(34, 197, 94, 0.1);
-  border-radius: 100px;
-  padding: 2px 4px;
-  font-weight: 700;
-}
-
-.led-progress {
-  height: 22px;
-  margin: 0 14px 10px 40px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #635A6F;
-  font-size: 7px;
-}
-
-.led-progress-track {
-  flex: 1;
-  height: 4px;
-  border-radius: 100px;
-  background: rgba(10, 6, 18, 0.07);
-  overflow: hidden;
-}
-
-.led-progress-fill {
-  width: 86%;
-  height: 100%;
-  border-radius: inherit;
-  background: linear-gradient(90deg, #970EFB, #C65CFF);
-  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.led-cursor {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 20;
-  width: 16px;
-  height: 20px;
-  opacity: 0;
-  pointer-events: none;
-  transform-origin: 2px 2px;
-  transition: transform var(--led-move, 700ms) cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
-  filter: drop-shadow(0 2px 2px rgba(10, 6, 18, 0.2));
-}
-
-.led-cursor.is-visible { opacity: 1; }
-.led-click-ring {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 18;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 2px solid #970EFB;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.led-click-ring.is-on { animation: ledClickRing 0.5s ease-out; }
-
-@keyframes ledClickRing {
-  0% { opacity: 0.7; transform: scale(0.35); }
-  100% { opacity: 0; transform: scale(1.5); }
-}
-
-/* the "Bereit" badge only shows up once the plan is complete (JS-driven runs only) */
-.mockup-led-planner.is-animated .led-summary-live {
-  opacity: 0;
-  transition: opacity 0.45s ease;
-}
-
-.mockup-led-planner.is-animated .led-summary-live.is-on { opacity: 1; }
-
-@media (max-width: 640px) {
-  .led-workspace {
-    grid-template-columns: 1fr;
-    padding: 8px 10px 4px;
-    overflow: hidden;
-  }
-  .led-bookings { display: none; }
-  .led-summary-bar { padding: 8px 10px; }
-  .led-summary-meta > span:first-child { display: none; }
-  .led-progress { height: 18px; margin: 0 10px 6px 34px; }
-  .led-timeline { gap: 4px; min-height: 0; }
-  .led-lane { gap: 2px; }
-  .led-lane-title { height: 16px; }
-  .led-phase { min-height: 13px; }
-  .led-slot { min-height: 15px; padding: 2px 4px; font-size: 6px; }
-  .led-slot small { display: none; }
-  .led-slot::after { font-size: 10px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .led-cursor, .led-drag-card, .led-click-ring { display: none; }
-  .led-slot, .led-booking-card { transition: none; animation: none; }
-}
-
-/* ============ STATS — BIG BOLD ============ */
-.stats {
-  padding: 160px 16px;
-}
-
-.stats-container {
-  max-width: var(--container);
-  margin: 0 auto;
-}
-
-.stats-intro {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: end;
-  margin-bottom: 80px;
-}
-
-.stats-intro p {
-  font-size: 18px;
-  color: var(--color-text-secondary);
-  line-height: 1.5;
-  letter-spacing: 0;
-  max-width: 480px;
-}
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 4px;
-  background: var(--color-border);
-  border-radius: 32px;
-  overflow: hidden;
-}
-
-.stat-card {
-  background: var(--color-bg-base);
-  padding: 64px 48px;
-  position: relative;
-  min-height: 360px;
-  display: flex;
-  flex-direction: column;
-}
-
-.stat-card .stat-num {
-  font-size: clamp(80px, 12vw, 180px);
-  font-weight: 700;
-  line-height: 0.85;
-  letter-spacing: 0;
-  color: var(--color-primary);
-  font-style: italic;
-  margin-bottom: 56px;
-}
-
-.stat-card .stat-num .unit {
-  font-size: 0.35em;
-  font-style: normal;
-  color: var(--color-text-primary);
-  margin-left: 4px;
-  vertical-align: 0.4em;
-  font-weight: 600;
-}
-
-.stat-card .stat-content {
-  margin-top: auto;
-}
-
-.stat-card .stat-label {
-  font-size: 18px;
-  color: var(--color-text-primary);
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: 0;
-  max-width: 280px;
-  margin-bottom: 24px;
-}
-
-.stat-card .stat-meta {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-/* ============ FAQ ============ */
-.faq {
-  padding: 160px 16px;
-  background: var(--color-bg-surface);
-  margin: 0 16px;
-  border-radius: 48px;
-}
-
-.faq-container {
-  max-width: var(--container);
-  margin: 0 auto;
-}
-
-.faq-list {
-  margin-top: 64px;
-  border-top: 1px solid var(--color-border);
-}
-
-.faq-item {
-  border-bottom: 1px solid var(--color-border);
-}
-
-.faq-question {
-  padding: 32px 0;
-  font-size: 28px;
-  font-weight: 600;
-  cursor: pointer;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  letter-spacing: 0;
-  line-height: 1.2;
-}
-
-.faq-question::after {
-  content: '+';
-  font-size: 32px;
-  color: var(--color-primary);
-  font-weight: 400;
-  transition: transform 0.3s;
-  width: 48px; height: 48px;
-  border-radius: 50%;
-  background: var(--color-primary-soft);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.faq-item.open .faq-question::after { transform: rotate(45deg); }
-
-.faq-answer {
-  padding: 0 0 32px;
-  color: var(--color-text-secondary);
-  font-size: 17px;
-  line-height: 1.6;
-  display: none;
-  max-width: 720px;
-}
-
-.faq-item.open .faq-answer { display: block; }
-
-/* ============ FINAL CTA ============ */
-.final-cta {
-  margin: 0 16px 16px;
-  background: var(--color-ink);
-  color: white;
-  border-radius: 48px;
-  padding: 120px 64px;
-  position: relative;
-  overflow: hidden;
-}
-
-.final-cta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at top, rgba(151, 14, 251, 0.3) 0%, transparent 60%);
-  pointer-events: none;
-}
-
-.final-cta-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 80px;
-  align-items: end;
-  max-width: var(--container);
-  margin: 0 auto;
-  position: relative;
-}
-
-.final-cta h2 {
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1;
-}
-
-.final-cta h2 .accent { color: var(--color-primary); font-style: italic; }
-
-.final-cta .ctas {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  align-items: flex-start;
-}
-
-.final-cta p {
-  font-size: 17px;
-  color: var(--color-text-inverse-muted);
-  line-height: 1.5;
-  margin-bottom: 16px;
-  max-width: 380px;
-}
-
-/* ============ FOOTER ============ */
-footer {
-  background: var(--color-bg-base);
-  padding: 64px 16px 32px;
-}
-
-.footer-container {
-  max-width: var(--container);
-  margin: 0 auto;
-}
-
-.footer-cols {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 64px;
-  padding-top: 48px;
-  border-top: 1px solid var(--color-border);
-  margin-bottom: 48px;
-}
-
-.footer-col h5 {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  font-weight: 600;
-  color: var(--color-text-muted);
-  margin-bottom: 24px;
-}
-
-.footer-col ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.footer-col a {
-  color: var(--color-text-primary);
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: 0;
-  transition: color 0.2s;
-}
-
-.footer-col a:hover { color: var(--color-primary); }
-
-.footer-brand img { height: 32px; width: auto; margin-bottom: 16px; }
-
-.footer-brand p {
-  font-size: 15px;
-  color: var(--color-text-secondary);
-  line-height: 1.5;
-  max-width: 320px;
-}
-
-.footer-bottom {
-  padding-top: 32px;
-  border-top: 1px solid var(--color-border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-.swiss-made {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.swiss-made img {
-  height: 54px;
-  width: auto;
-  display: block;
-  opacity: 0.85;
-  transition: opacity 0.2s;
-}
-
-.swiss-made:hover img { opacity: 1; }
-
-/* ============ RESPONSIVE ============ */
-@media (max-width: 1100px) {
-  .feature-block.right, .feature-block.left {
-    grid-template-columns: 1fr;
-    padding-left: 0;
-    padding-right: 0;
-    gap: 32px;
-  }
-  .feature-block.left .feature-content,
-  .feature-block.left .feature-visual { order: initial; }
-  .feature-block { margin-bottom: 80px; padding-top: 40px; }
-  .feature-block.right .feature-number-big,
-  .feature-block.left .feature-number-big {
-    top: 0;
-    left: -10px;
-    right: auto;
-    font-size: 140px;
-  }
-}
-
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .hero-bottom, .stats-intro, .section-header, .final-cta-grid { grid-template-columns: 1fr; gap: 32px; }
-  .hero-ctas { justify-content: flex-start; }
-  .problem-grid, .stats-grid, .footer-cols { grid-template-columns: 1fr; }
-  .final-cta, .faq { padding: 64px 32px; }
-  .feature-block.right .feature-number-big,
-  .feature-block.left .feature-number-big {
-    font-size: 110px;
-  }
-}
-
-/* ============ MOBILE ============ */
-@media (max-width: 640px) {
-  /* Container & spacing */
-  .container { padding: 0 12px; }
-  
-  /* Navbar - more compact */
-  .navbar {
-    top: 12px;
-    width: calc(100% - 24px);
-    padding: 8px 8px 8px 16px;
-  }
-  .navbar .btn-primary {
-    font-size: 13px;
-    padding: 10px 16px;
-  }
-  .nav-actions {
-    gap: 12px;
-  }
-  .nav-lang {
-    font-size: 11px;
-    gap: 4px;
-  }
-  
-  /* Hero */
-  .hero {
-    margin: 0;
-    padding: 120px 16px 24px;
-    border-radius: 0 0 32px 32px;
-  }
-  .hero-grid {
-    padding: 24px 0 16px;
-  }
-  .hero-trust {
-    font-size: 13px;
-    margin-bottom: 32px;
-  }
-  .hero-bottom {
-    padding-top: 24px;
-    gap: 24px;
-  }
-  .hero-description {
-    font-size: 16px;
-  }
-  .hero-ctas {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-  }
-  .hero-ctas .btn {
-    justify-content: center;
-    width: 100%;
-  }
-  .btn-lg {
-    padding: 16px 24px;
-    font-size: 15px;
-  }
-  
-  /* Marquee */
-  .marquee { margin: 12px 12px 0; padding: 24px 0; border-radius: 16px; }
-  .marquee-logo { height: 36px; max-width: 100px; }
-  .marquee-track .logo-group { gap: 48px; padding-right: 48px; }
-  
-  /* Section header (problem, stats, etc) */
-  .section-header {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin-bottom: 48px;
-  }
-  
-  /* Problem section */
-  .problem { padding: 80px 12px; }
-  .problem-grid {
-    grid-template-columns: 1fr;
-    border-radius: 24px;
-  }
-  .problem-card {
-    padding: 32px 24px;
-    min-height: auto;
-  }
-  .problem-card h3 { font-size: 28px; }
-  .problem-card .visual-mark {
-    width: 40px;
-    height: 40px;
-    top: 24px;
-    right: 24px;
-    font-size: 18px;
-  }
-  
-  /* Bridge */
-  .bridge { padding: 64px 12px; }
-  
-  /* Features - the big one */
-  .features {
-    margin: 0 12px;
-    border-radius: 32px;
-    padding: 80px 0 100px;
-  }
-  .features-path {
-    margin-top: 56px;
-  }
-  .feature-block {
-    margin-bottom: 64px;
-    gap: 28px;
-  }
-  .feature-number-big {
-    display: none;
-  }
-  .feature-content h3 {
-    font-size: 36px;
-  }
-  .feature-content > p {
-    font-size: 15px;
-  }
-  .feature-subtitle {
-    font-size: 12px;
-  }
-  
-  /* Mockups - mobile sizing */
-  .feature-visual {
-    aspect-ratio: 4/3.5;
-    padding: 16px;
-    border-radius: 16px;
-  }
-  .mockup-frame {
-    border-radius: 12px;
-  }
-  .mockup-header {
-    padding: 12px 14px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-  .mockup-title { font-size: 14px; }
-  .mockup-subtitle { font-size: 10px; }
-  .mockup-controls {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .mockup-select, .mockup-btn {
-    font-size: 10px;
-    padding: 6px 10px;
-  }
-  
-  /* Stadium mockup - more visible on mobile */
-  .mockup-stadium-container {
-    padding: 12px;
-    gap: 10px;
-  }
-  .stadium-svg-wrapper { padding: 8px; }
-  .stadium-legend-bar {
-    font-size: 10px;
-    gap: 10px;
-  }
-  
-  /* Products table mockup */
-  .mockup-table-header,
-  .mockup-table-row {
-    grid-template-columns: 1.4fr 1.2fr;
-    padding: 10px 14px;
-    font-size: 11px;
-  }
-  .mockup-table-header > div:nth-child(2),
-  .mockup-table-row > div:nth-child(2) {
-    display: none;
-  }
-  .mockup-progress-percent { font-size: 12px; }
-  .mockup-progress-count { font-size: 9px; }
-  
-  /* Invoice dashboard */
-  .mockup-dashboard {
-    padding: 14px;
-    gap: 10px;
-  }
-  .mockup-stat-card {
-    padding: 12px 14px;
-  }
-  .mockup-stat-value {
-    font-size: 24px;
-  }
-  .mockup-stat-label { font-size: 9px; }
-  .mockup-invoice-item {
-    grid-template-columns: 1.2fr 0.8fr 0.7fr;
-    padding: 9px 12px;
-    font-size: 11px;
-    gap: 6px;
-  }
-  .mockup-invoice-amount { font-size: 12px; }
-  .mockup-invoice-status {
-    font-size: 8px;
-    padding: 3px 7px;
-  }
-  
-  /* Stats */
-  .stats { padding: 80px 12px; }
-  .stats-grid {
-    grid-template-columns: 1fr;
-    border-radius: 24px;
-  }
-  .stat-card {
-    padding: 40px 24px;
-    min-height: auto;
-  }
-  
-  /* FAQ */
-  .faq {
-    margin: 0 12px;
-    border-radius: 32px;
-    padding: 64px 0;
-  }
-  .faq .container { padding: 0 24px; }
-  .faq-question {
-    font-size: 18px;
-    padding: 20px 0;
-    gap: 16px;
-  }
-  .faq-question::after {
-    width: 36px;
-    height: 36px;
-    font-size: 24px;
-  }
-  .faq-answer { font-size: 14px; padding-bottom: 24px; }
-  
-  /* Final CTA */
-  .final-cta {
-    margin: 0 12px 12px;
-    padding: 64px 24px;
-    border-radius: 32px;
-  }
-  .final-cta .ctas {
-    width: 100%;
-  }
-  .final-cta .ctas .btn {
-    width: 100%;
-    justify-content: center;
-  }
-  
-  /* Footer */
-  footer { padding: 48px 12px 100px; }
-  .footer-cols {
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
-  }
-  .footer-brand { grid-column: 1 / -1; }
-  .footer-bottom {
-    flex-direction: column;
-    gap: 12px;
-    align-items: flex-start;
-  }
-}
-
-/* ============ GLOBAL READABILITY: paragraphs and descriptive text ============ */
-.hero-description,
-.hero-trust,
-.problem-card p,
-.feature-content > p,
-.feature-list li,
-.feature-subtitle,
-.stat-card .stat-label,
-.stat-card .stat-meta,
-.stats-intro p,
-.faq-question,
-.faq-answer,
-.final-cta p,
-.footer-brand p,
-.footer-col a,
-.problem-num,
-.feature-num,
-.section-tag,
-.section-title-xl,
-.hero h1,
-.bridge-text,
-.final-cta h2 {
-  letter-spacing: 0.01em;
-}
-
-/* Slightly more spacing for ALL CAPS small text (more legible) */
-.section-tag,
-.problem-num,
-.feature-num,
-.feature-subtitle,
-.stat-card .stat-meta,
-.hero-trust {
-  letter-spacing: 0.12em;
-}
-
-/* German long-word handling - only on small screens */
-.hero-description,
-.problem-card p,
-.feature-content > p,
-.feature-list li,
-.tier-volume,
-.stat-card .stat-label {
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-}
-
-@media (max-width: 768px) {
-  .hero h1,
-  .section-title-xl,
-  .bridge-text,
-  .final-cta h2,
-  .feature-content h3,
-  .problem-card h3 {
-    overflow-wrap: break-word;
-    word-wrap: break-word;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-  }
-}
-
-/* ============ MOBILE HAMBURGER MENU + FLOATING LANG TOGGLE ============ */
-.hamburger-btn {
-  display: none;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 8px;
-  width: 40px;
-  height: 40px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  margin-left: 4px;
-}
-.hamburger-btn span {
-  width: 22px;
-  height: 2px;
-  background: white;
-  border-radius: 2px;
-  transition: all 0.3s ease;
-  display: block;
-}
-.hamburger-btn.open span:nth-child(1) {
-  transform: translateY(7px) rotate(45deg);
-}
-.hamburger-btn.open span:nth-child(2) {
-  opacity: 0;
-}
-.hamburger-btn.open span:nth-child(3) {
-  transform: translateY(-7px) rotate(-45deg);
-}
-
-/* Mobile menu overlay */
-.mobile-menu {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(10, 6, 18, 0.97);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  z-index: 99;
-  padding: 100px 32px 40px;
-  flex-direction: column;
-  overflow-y: auto;
-}
-.mobile-menu.open {
-  display: flex;
-}
-.mobile-menu ul {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  padding: 0;
-  margin: 0;
-}
-.mobile-menu li {
-  border-bottom: 1px solid rgba(244, 242, 238, 0.1);
-}
-.mobile-menu li:last-child {
-  border-bottom: none;
-}
-.mobile-menu a {
-  display: block;
-  color: white;
-  text-decoration: none;
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  padding: 24px 0;
-  transition: color 0.2s;
-}
-.mobile-menu a:hover,
-.mobile-menu a.active {
-  color: var(--color-primary);
-}
-.mobile-menu-cta {
-  margin-top: 40px;
-}
-.mobile-menu-cta .btn {
-  width: 100%;
-  justify-content: center;
-  padding: 18px 24px;
-  font-size: 16px;
-}
-
-/* Floating lang toggle - mobile only */
-.lang-floating {
-  display: none;
-  position: fixed;
-  bottom: 16px;
-  right: 16px;
-  z-index: 101;
-  background: rgba(10, 6, 18, 0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(244, 242, 238, 0.15);
-  border-radius: 100px;
-  padding: 8px 14px;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  box-shadow: 0 8px 24px rgba(10, 6, 18, 0.25);
-}
-.lang-floating .lang-btn {
-  color: rgba(244, 242, 238, 0.5);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.lang-floating .lang-btn:hover {
-  color: white;
-}
-.lang-floating .lang-btn.active {
-  color: var(--color-primary);
-}
-
-@media (max-width: 900px) {
-  .nav-links {
-    display: none;
-  }
-  .nav-actions .nav-lang {
-    display: none !important;
-  }
-  .nav-actions .btn-primary {
-    display: none;
-  }
-  .hamburger-btn {
-    display: flex;
-  }
-  .lang-floating {
-    display: flex;
-  }
-  /* Cuando el menú está abierto, ocultar el toggle flotante */
-  body.menu-open .lang-floating {
-    display: none;
-  }
-  body.menu-open {
-    overflow: hidden;
-  }
-}
-
-      /* Hibrido: titulares en Display, cuerpo y navbar en Text */
-      h1, h2, h3, .section-title-xl, .bridge-text, .stat-card .stat-num, .faq-question { font-family: var(--font-display); }
-/* ===== Features dropdown (navbar) + features sub-list (mobile menu) ===== */
-.nav-links .nav-dropdown { position: relative; }
-.nav-links .nav-dropdown > a { display: inline-flex; align-items: center; gap: 6px; }
-.nav-caret { width: 10px; height: 10px; opacity: 0.6; transition: transform 0.2s, color 0.2s, opacity 0.2s; }
-.nav-dropdown:hover .nav-caret, .nav-dropdown:focus-within .nav-caret { transform: rotate(180deg); color: var(--color-primary); opacity: 1; }
-/* padding-top bridges the gap between link and panel so hover isn't lost on the way down */
-.nav-dropdown-menu { position: absolute; top: 100%; left: 50%; padding-top: 22px; transform: translate(-50%, 6px); opacity: 0; visibility: hidden; transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s; z-index: 200; }
-.nav-dropdown:hover .nav-dropdown-menu, .nav-dropdown:focus-within .nav-dropdown-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
-.nav-dropdown-panel { width: 600px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #15101F; border: 1px solid rgba(244,242,238,0.12); border-radius: 16px; padding: 8px; box-shadow: 0 16px 40px rgba(10,6,18,0.45); }
-.nav-links .nav-dropdown-panel a { opacity: 1; letter-spacing: 0; }
-.nav-dropdown-item { display: flex; align-items: flex-start; gap: 12px; padding: 10px 12px; border-radius: 10px; transition: background 0.15s; }
-.nav-dropdown-item:hover, .nav-dropdown-item:focus-visible { background: rgba(255,255,255,0.06); }
-.nav-dropdown-item .num { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--color-primary); padding-top: 2px; }
-.nav-dropdown-item b { display: block; font-size: 14px; font-weight: 600; color: #fff; }
-.nav-dropdown-item small { display: block; margin-top: 2px; font-size: 12px; font-weight: 400; line-height: 1.35; color: rgba(244,242,238,0.55); }
-.nav-links .nav-dropdown-all { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; margin-top: 4px; padding: 12px; border-top: 1px solid rgba(244,242,238,0.08); border-radius: 0 0 10px 10px; font-size: 13px; color: var(--color-primary); transition: background 0.15s; }
-.nav-dropdown-all:hover, .nav-dropdown-all:focus-visible { background: rgba(151,14,251,0.12); }
-.mobile-menu .mobile-submenu { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; margin: -12px 0 20px; }
-.mobile-menu .mobile-submenu li { border-bottom: none; }
-.mobile-menu .mobile-submenu a { font-size: 15px; font-weight: 500; padding: 9px 0; color: rgba(244,242,238,0.7); }
-.mobile-menu .mobile-submenu .num { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--color-primary); margin-right: 6px; }
-@media (max-width: 340px) { .mobile-menu .mobile-submenu { grid-template-columns: 1fr; } }
-
-/* ===== Language dropdown selector ===== */
-.nav-lang { position: relative; display: flex; align-items: center; }
-.lang-trigger { display: inline-flex; align-items: center; gap: 6px; background: transparent; border: none; cursor: pointer; color: rgba(244,242,238,0.7); font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 8px; border-radius: 100px; transition: color 0.2s; }
-.lang-trigger:hover { color: #fff; }
-.lang-trigger .lang-globe { width: 15px; height: 15px; opacity: 0.7; flex-shrink: 0; }
-.lang-trigger .lang-caret { width: 9px; height: 9px; opacity: 0.6; flex-shrink: 0; transition: transform 0.2s, color 0.2s; }
-.nav-lang.open .lang-trigger .lang-caret, .lang-floating.open .lang-trigger .lang-caret { transform: rotate(180deg); color: var(--color-primary); opacity: 1; }
-.lang-menu { position: absolute; top: calc(100% + 8px); right: 0; min-width: 140px; background: #15101F; border: 1px solid rgba(244,242,238,0.12); border-radius: 12px; padding: 4px; display: none; flex-direction: column; box-shadow: 0 12px 32px rgba(10,6,18,0.4); z-index: 200; }
-.nav-lang.open .lang-menu, .lang-floating.open .lang-menu { display: flex; }
-.lang-menu .lang-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 8px; color: rgba(244,242,238,0.7); text-decoration: none; font-family: inherit; font-size: 13px; font-weight: 400; letter-spacing: 0; text-transform: none; transition: background 0.15s, color 0.15s; }
-.lang-menu .lang-btn:hover { background: rgba(255,255,255,0.06); color: #fff; }
-.lang-menu .lang-btn.active { color: var(--color-primary); font-weight: 500; background: rgba(151,14,251,0.12); }
-.lang-menu .lang-check { width: 14px; height: 14px; opacity: 0; flex-shrink: 0; }
-.lang-menu .lang-btn.active .lang-check { opacity: 1; }
-.lang-floating { position: fixed; bottom: 16px; right: 16px; z-index: 101; display: none; padding: 0; background: transparent; border: none; box-shadow: none; }
-.lang-floating .lang-trigger { background: rgba(10,6,18,0.92); border: 1px solid rgba(244,242,238,0.15); box-shadow: 0 8px 24px rgba(10,6,18,0.25); padding: 8px 14px; }
-.lang-floating .lang-menu { top: auto; bottom: calc(100% + 8px); right: 0; }
-@media (max-width: 900px) { .lang-floating { display: flex; } }
-body.menu-open .lang-floating { display: none; }
-/* Tablets / small laptops: the full navbar doesn't fit below ~1100px in any
-   language (the CTA wrapped onto 2-3 lines), so switch to the hamburger menu. */
-@media (max-width: 1280px) { .nav-links { gap: 24px; } }
-@media (max-width: 1100px) {
-  .nav-links { display: none; }
-  .nav-actions .nav-lang { display: none !important; }
-  .nav-actions .btn-primary { display: none; }
-  .hamburger-btn { display: flex; }
-  .lang-floating { display: flex; }
-  body.menu-open .lang-floating { display: none; }
-  body.menu-open { overflow: hidden; }
-}
-
-/* ============================================================
-   FEATURES PAGE — page-specific additions (v2, scrollytelling)
-   (base design system + shared components above are copied
-   verbatim from index.html for full visual consistency)
-   ============================================================ */
-
-/* ---- Hero (same scale as other page heroes: pricing/home) ---- */
-.features-hero {
-  padding: 200px 16px 96px;
-  text-align: center;
-  position: relative;
-  background:
-    radial-gradient(ellipse at top, var(--color-primary-soft) 0%, transparent 55%),
-    var(--color-bg-base);
-}
-.features-hero-inner { max-width: 900px; margin: 0 auto; position: relative; }
-.features-hero .section-tag { justify-content: center; margin-bottom: 20px; }
-.features-hero h1 {
-  font-family: var(--font-display);
-  font-size: clamp(40px, 6vw, 92px);
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0;
-  margin-bottom: 28px;
-}
-.features-hero h1 .accent { color: var(--color-primary); font-style: italic; }
-.features-hero p {
-  font-size: 19px;
-  line-height: 1.5;
-  color: var(--color-text-secondary);
-  max-width: 54ch;
-  margin: 0 auto;
-}
-
-/* ---- Module story section ----
-   No overflow:hidden here on purpose: sticky children need an
-   ancestor chain without clipped overflow. The glow is a plain
-   background gradient (which respects border-radius on its own),
-   not an absolutely-positioned pseudo-element that would need
-   overflow:hidden to be clipped. */
-.module-story {
-  background:
-    radial-gradient(900px 600px at 85% -10%, rgba(151, 14, 251, 0.25), transparent 60%),
-    var(--color-ink);
-  color: white;
-  margin: 0 16px;
-  border-radius: 48px;
-  padding: 120px 0 140px;
-  position: relative;
-}
-.module-story .section-tag { color: var(--color-text-inverse-muted); }
-.module-story .section-title-xl { color: white; }
-
-/* ---- Mobile: collapse scrollytelling to a simple stacked read ---- */
-@media (max-width: 640px) {
-  .features-hero { padding: 140px 16px 56px; }
-  .module-story { margin: 0 12px; border-radius: 32px; padding: 80px 0 100px; }
-}
-</style>
 <link rel="alternate" hreflang="de" href="https://www.paktum.ch/features">
 <link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/features">
 <link rel="alternate" hreflang="es" href="https://www.paktum.ch/es/features">
@@ -2571,239 +112,321 @@ body.menu-open .lang-floating { display: none; }
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Paktum", "item": "https://www.paktum.ch"}, {"@type": "ListItem", "position": 2, "name": "Funciones", "item": "https://www.paktum.ch/es/features"}]}
 </script>
-<link rel="stylesheet" href="/site-nav.css">
-<link rel="stylesheet" href="/features-story.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light')localStorage.setItem('paktum-theme',q);if(localStorage.getItem('paktum-theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();</script>
-<link rel="stylesheet" href="/theme.css">
-<script defer src="/theme.js"></script>
+<link rel="stylesheet" href="/site/css/base.css">
+<link rel="stylesheet" href="/site/css/features.css">
+<meta name="theme-color" content="#0A0612">
+<script defer src="/lang-preference.js"></script>
 </head>
 <body>
-<!-- ============ NAVBAR ============ -->
-<!-- site-nav:start -->
-<nav class="site-nav" aria-label="Navegación principal">
-<a class="sn-logo" href="/es/" aria-label="Paktum"><img src="/SVG%20Logos/Recurso%206.svg" width="139" height="30" alt="Paktum"></a>
-<ul class="sn-links"><li class="sn-dropdown"><a href="/es/features" aria-current="page">Funciones<svg class="sn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a><div class="sn-panel"><div class="sn-panel-grid"><a class="sn-item" href="/es/features#home"><span class="sn-num">01</span><span><b>Inicio</b><small>Indicadores, contratos y tareas de un vistazo.</small></span></a><a class="sn-item" href="/es/features#product-catalog"><span class="sn-num">02</span><span><b>Catálogo</b><small>Gestiona derechos, productos y cupos en un lugar.</small></span></a><a class="sn-item" href="/es/features#position-editor"><span class="sn-num">03</span><span><b>Editor de posiciones</b><small>Asigna espacios publicitarios en el plano del estadio.</small></span></a><a class="sn-item" href="/es/features#partner-crm"><span class="sn-num">04</span><span><b>CRM de partners</b><small>Conecta contactos, oportunidades y conversaciones.</small></span></a><a class="sn-item" href="/es/features#contracts"><span class="sn-num">05</span><span><b>Contratos</b><small>Crea documentos con tus propias plantillas.</small></span></a><a class="sn-item" href="/es/features#activation"><span class="sn-num">06</span><span><b>Activación</b><small>Controla los compromisos adquiridos y sus plazos.</small></span></a><a class="sn-item" href="/es/features#led-planner"><span class="sn-num">07</span><span><b>Planificación LED</b><small>Convierte las secuencias contratadas en listas de reproducción.</small></span></a><a class="sn-item" href="/es/features#invoicing"><span class="sn-num">08</span><span><b>Facturación</b><small>Genera facturas con los datos de tus contratos.</small></span></a><a class="sn-item" href="/es/features#analytics"><span class="sn-num">09</span><span><b>Analítica</b><small>Comprende los ingresos, la tesorería y la ocupación.</small></span></a></div><a class="sn-all" href="/es/features">Ver todas las funciones<span class="sn-arrow" aria-hidden="true">↗</span></a></div></li><li><a href="/es/references">Referencias</a></li><li><a href="/es/pricing">Precios</a></li><li><a href="https://www.paktum.ch/blog/es">Blog</a></li><li><a href="/es/about">Nosotros</a></li></ul>
-<div class="sn-actions">
-<div class="sn-tools">
-<details class="sn-lang"><summary aria-label="Elegir idioma"><svg class="sn-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg><span>ES</span><svg class="sn-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="sn-lang-list"><a href="/features" class="lang-btn" data-lang="de" hreflang="de" lang="de"><span>Deutsch</span></a><a href="/en/features" class="lang-btn" data-lang="en" hreflang="en" lang="en"><span>English</span></a><a href="/es/features" class="lang-btn" data-lang="es" aria-current=true hreflang="es" lang="es"><span>Español</span>✓</a></div></details>
-<span class="sn-sep" aria-hidden="true"></span>
-<button class="sn-theme" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro"><svg class="sn-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><svg class="sn-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
-<span class="sn-sep" aria-hidden="true"></span>
-<a class="sn-social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum · LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
-</div>
-<a class="sn-cta" href="/es/book-a-demo">Reserva una demo</a>
-<button class="sn-menu-btn" type="button" data-open-label="Abrir menú" data-close-label="Cerrar menú" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav-menu"><svg class="sn-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="sn-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
-</div>
-</nav>
-<div class="sn-mobile" id="site-nav-menu" hidden>
-<a class="sn-cta" href="/es/book-a-demo">Reserva una demo<span class="sn-arrow" aria-hidden="true">↗</span></a>
-<ul class="sn-mobile-links"><li><a href="/es/features" aria-current=page>Funciones</a></li><li><a href="/es/references">Referencias</a></li><li><a href="/es/pricing">Precios</a></li><li><a href="https://www.paktum.ch/blog/es">Blog</a></li><li><a href="/es/about">Nosotros</a></li></ul>
-<details class="sn-mobile-modules"><summary>Explorar los módulos</summary><ul><li><a href="/es/features#home"><span>01</span>Inicio</a></li><li><a href="/es/features#product-catalog"><span>02</span>Catálogo</a></li><li><a href="/es/features#position-editor"><span>03</span>Editor de posiciones</a></li><li><a href="/es/features#partner-crm"><span>04</span>CRM de partners</a></li><li><a href="/es/features#contracts"><span>05</span>Contratos</a></li><li><a href="/es/features#activation"><span>06</span>Activación</a></li><li><a href="/es/features#led-planner"><span>07</span>Planificación LED</a></li><li><a href="/es/features#invoicing"><span>08</span>Facturación</a></li><li><a href="/es/features#analytics"><span>09</span>Analítica</a></li></ul></details>
-<div class="sn-mobile-tools"><div class="sn-mlang" role="group" aria-label="Idioma"><a href="/features" data-lang="de" hreflang="de" lang="de">DE</a><a href="/en/features" data-lang="en" hreflang="en" lang="en">EN</a><a href="/es/features" data-lang="es" hreflang="es" lang="es" aria-current=true>ES</a></div><a class="sn-social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum · LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><div class="sn-seg" role="group" aria-label="Apariencia"><button type="button" data-theme-set="light" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><span>Claro</span></button><button type="button" data-theme-set="dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><span>Oscuro</span></button></div></div>
-</div>
-<!-- site-nav:end -->
-<!-- ============ FEATURES HERO ============ -->
-<section class="features-hero">
-<div class="features-hero-inner">
-<div class="section-tag">Tour del producto</div>
-<h1>Una herramienta para <span class="accent">cada paso</span><br/>de vuestro patrocinio.</h1>
-<p>Desde el primer producto en el catálogo hasta la factura cobrada: nueve módulos que cubren cada parte de la gestión de vuestro patrocinio, para cada rol del equipo.</p>
-</div>
-</section>
-<!-- features-story:start -->
-<section class="module-story fx" id="module-tour" aria-labelledby="fx-title">
-<div class="container">
-<div class="section-header">
-<div class="section-tag">Los módulos en detalle</div>
-<h2 class="section-title-xl" id="fx-title">Nueve módulos. <span class="accent">Una plataforma.</span></h2>
-</div>
-<div class="fx-layout" data-fx>
-<nav class="fx-progress" aria-label="Módulos" data-fx-progress><ol><li><a href="#home" data-fx-jump="0" aria-label="01 Home"><span class="fx-pnum">01</span><span class="fx-pname">Home</span></a></li><li><a href="#product-catalog" data-fx-jump="1" aria-label="02 Catálogo"><span class="fx-pnum">02</span><span class="fx-pname">Catálogo</span></a></li><li><a href="#position-editor" data-fx-jump="2" aria-label="03 Position Editor"><span class="fx-pnum">03</span><span class="fx-pname">Position Editor</span></a></li><li><a href="#partner-crm" data-fx-jump="3" aria-label="04 CRM de partners"><span class="fx-pnum">04</span><span class="fx-pname">CRM de partners</span></a></li><li><a href="#contracts" data-fx-jump="4" aria-label="05 Contratos"><span class="fx-pnum">05</span><span class="fx-pname">Contratos</span></a></li><li><a href="#activation" data-fx-jump="5" aria-label="06 Ejecución"><span class="fx-pnum">06</span><span class="fx-pname">Ejecución</span></a></li><li><a href="#led-planner" data-fx-jump="6" aria-label="07 Planificación LED"><span class="fx-pnum">07</span><span class="fx-pname">Planificación LED</span></a></li><li><a href="#invoicing" data-fx-jump="7" aria-label="08 Facturación"><span class="fx-pnum">08</span><span class="fx-pname">Facturación</span></a></li><li><a href="#analytics" data-fx-jump="8" aria-label="09 Analítica"><span class="fx-pnum">09</span><span class="fx-pname">Analítica</span></a></li></ol><span class="fx-track" aria-hidden="true"><i data-fx-fill></i></span></nav>
-<div class="fx-copy">
-<article class="fx-block is-active" id="home" data-fx-block aria-labelledby="fx-h-home">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">01</span>Home y asistente de IA Rollo</p>
-<h3 id="fx-h-home">Todo lo importante.<br/>De un <span class="accent">vistazo</span>.</h3>
-<p class="fx-intro">La vista Home te muestra al instante dónde está vuestro patrocinio: patrocinio total, previsión de deals, partners e inventario agotado. Justo debajo aparecen los contratos nuevos, con precio, progreso de facturación y fecha de fin. Y Rollo, tu asistente de IA, revisa la calidad de los datos en segundo plano y te muestra exactamente qué falta.</p>
-<ul class="feature-list fx-list"><li>KPIs de temporada: patrocinio, previsión e inventario</li><li>Contratos nuevos con progreso de facturación y fecha de fin</li><li>Rollo detecta datos incompletos y sugiere la solución</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Home" muted playsinline preload="none" poster="/videos/features/01-home-es-ui.jpg" aria-label="Vídeo del producto: Home"><source src="/videos/features/01-home-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="product-catalog" data-fx-block aria-labelledby="fx-h-product-catalog">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">02</span>Gestión de derechos e inventario</p>
-<h3 id="fx-h-product-catalog">Cada espacio,<br/>un <span class="accent">producto</span>.</h3>
-<p class="fx-intro">Cada derecho comercializable vive en un catálogo de productos centralizado, desde la valla publicitaria de una cara hasta el espacio de naming rights. En lugar de hojas de cálculo y planos dispersos, ves de un vistazo qué está libre, reservado o vendido. Los grupos de productos reúnen derechos similares y los cupos por partido van ligados al calendario.</p>
-<ul class="feature-list fx-list"><li>Cupos por temporada o bajo demanda, con cantidad, unidad y precio</li><li>Grupos de productos con ocupación por temporada y partido</li><li>Cupos por partido ligados al calendario de partidos</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Catálogo" muted playsinline preload="none" poster="/videos/features/02-catalog-es-ui.jpg" aria-label="Vídeo del producto: Catálogo"><source src="/videos/features/02-catalog-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="position-editor" data-fx-block aria-labelledby="fx-h-position-editor">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">03</span>Position Editor</p>
-<h3 id="fx-h-position-editor">Cada posición,<br/>sobre el <span class="accent">plano</span>.</h3>
-<p class="fx-intro">El plano del estadio muestra cada posición publicitaria, por producto o por estado de reserva, para cualquier fecha y partido. Los nuevos espacios se crean directamente en el editor: plano del estadio, camiseta o zona de hospitality, dibujados, asignados a un producto y listos para vender al instante.</p>
-<ul class="feature-list fx-list"><li>Plano del estadio por producto o estado de reserva</li><li>Editores visuales para estadio, camiseta y hospitality</li><li>Dibuja nuevas posiciones y asígnalas a un producto</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Position Editor" muted playsinline preload="none" poster="/videos/features/03-editor-es-ui.jpg" aria-label="Vídeo del producto: Position Editor"><source src="/videos/features/03-editor-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="partner-crm" data-fx-block aria-labelledby="fx-h-partner-crm">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">04</span>CRM de partners</p>
-<h3 id="fx-h-partner-crm">Todos los partners.<br/>Un solo <span class="accent">historial</span>.</h3>
-<p class="fx-intro">Los partners viven en el CRM integrado, o se sincronizan mediante una interfaz con vuestro sistema actual. Personas de contacto, comunicación y documentos quedan vinculados directamente a la cuenta del partner. Así todo el equipo ve al instante el historial completo, sin tener que rebuscar en el correo de un compañero.</p>
-<ul class="feature-list fx-list"><li>CRM nativo o conexión con vuestro sistema actual</li><li>Personas de contacto con cuenta de correo vinculada</li><li>Archivo de documentos por partner</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="CRM de partners" muted playsinline preload="none" poster="/videos/features/04-partners-es-ui.jpg" aria-label="Vídeo del producto: CRM de partners"><source src="/videos/features/04-partners-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="contracts" data-fx-block aria-labelledby="fx-h-contracts">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">05</span>Gestión de contratos y documentos</p>
-<h3 id="fx-h-contracts">Contratos y documentos<br/>en <span class="accent">segundos</span>.</h3>
-<p class="fx-intro">Un contrato agrupa las condiciones de la liga, las tareas de ejecución y los derechos contratados, incluidas las posiciones del estadio. A partir de vuestras propias plantillas, Paktum genera el documento contractual de forma automática, incluidos los barter deals y las contraprestaciones en especie que normalmente se escapan.</p>
-<ul class="feature-list fx-list"><li>Generación automática de documentos a partir de vuestras plantillas</li><li>Condiciones de liga y forecasts por contrato</li><li>Vínculo directo con las tareas de ejecución</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Contratos" muted playsinline preload="none" poster="/videos/features/05-contracts-es-ui.jpg" aria-label="Vídeo del producto: Contratos"><source src="/videos/features/05-contracts-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="activation" data-fx-block aria-labelledby="fx-h-activation">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">06</span>Ejecución y calendario</p>
-<h3 id="fx-h-activation">Cada tarea.<br/>Una <span class="accent">fecha límite</span>.</h3>
-<p class="fx-intro">Cada tarea de ejecución tiene una fecha límite, una persona responsable y una referencia clara: a un contrato, un partner o un día de partido. Nada se pierde ya en una hoja de cálculo, y nadie tiene que preguntar dos veces quién es responsable de qué.</p>
-<ul class="feature-list fx-list"><li>Tareas con plazo, responsable y referencia</li><li>Vista de lista y de calendario en paralelo</li><li>Suscripción de calendario para Outlook, Google y Apple</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Ejecución" muted playsinline preload="none" poster="/videos/features/06-activation-es-ui.jpg" aria-label="Vídeo del producto: Ejecución"><source src="/videos/features/06-activation-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="led-planner" data-fx-block aria-labelledby="fx-h-led-planner">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">07</span>Planificación LED · Configuración del recinto</p>
-<h3 id="fx-h-led-planner">Cada superficie LED,<br/>perfectamente <span class="accent">sincronizada</span>.</h3>
-<p class="fx-intro">Configura superficies LED, secciones y fases del partido una sola vez – Paktum monta playlists precisas y sin conflictos para cada jornada a partir de eso. Rotación completa o secuencias individuales: las dobles reservas simplemente no pueden ocurrir.</p>
-<ul class="feature-list fx-list"><li>Superficies y disposiciones LED propias por recinto</li><li>Playlists al segundo para cada fase del partido</li><li>Asigna directamente los partners patrocinadores contratados</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Planificación LED" muted playsinline preload="none" poster="/videos/features/07-led-es-ui.jpg" aria-label="Vídeo del producto: Planificación LED"><source src="/videos/features/07-led-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="invoicing" data-fx-block aria-labelledby="fx-h-invoicing">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">08</span>Módulo de facturación y controlling</p>
-<h3 id="fx-h-invoicing">Facturación,<br/>completamente <span class="accent">automática</span>.</h3>
-<p class="fx-intro">Las facturas se generan automáticamente al vencimiento, directamente desde Paktum o mediante una interfaz con vuestro software de contabilidad. El controlling y los forecasts corren en tiempo real en paralelo, sin que nadie tenga que calcular nada a mano.</p>
-<ul class="feature-list fx-list"><li>Facturación automática al vencimiento</li><li>Interfaz con el software de contabilidad habitual</li><li>Controlling y forecasts en tiempo real</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Facturación" muted playsinline preload="none" poster="/videos/features/08-invoices-es-ui.jpg" aria-label="Vídeo del producto: Facturación"><source src="/videos/features/08-invoices-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-<article class="fx-block" id="analytics" data-fx-block aria-labelledby="fx-h-analytics">
-<div class="fx-text">
-<p class="fx-eyebrow"><span class="fx-num">09</span>Analítica e informes</p>
-<h3 id="fx-h-analytics">Cifras que<br/>hablan por <span class="accent">sí solas</span>.</h3>
-<p class="fx-intro">Una visión general de las finanzas, el flujo de caja y la ocupación de producto, tanto para la dirección como para la organización del día de partido. Cada rol ve exactamente los datos que le importan, en lugar de un export que al final nadie lee.</p>
-<ul class="feature-list fx-list"><li>Forecasts de ingresos y visión del flujo de caja</li><li>Ocupación por producto y temporada</li><li>Acceso a los indicadores según el rol de cada usuario</li></ul>
-</div>
-<div class="fx-media"><video data-fx-video data-title="Analítica" muted playsinline preload="none" poster="/videos/features/09-analytics-es-ui.jpg" aria-label="Vídeo del producto: Analítica"><source src="/videos/features/09-analytics-es.mp4#t=2.8" type="video/mp4"></video></div>
-</article>
-</div>
-<div class="fx-stage-col"><div class="fx-stage" data-fx-stage><div class="fx-window"><div class="fx-bar" aria-hidden="true"><span class="fx-dots"><i></i><i></i><i></i></span><span class="fx-title" data-fx-title>Home</span><span class="fx-count" data-fx-count>01 / 09</span></div><div class="fx-screen" data-fx-screen></div></div></div></div>
-</div>
-</div>
-</section>
-<section class="fx-voice" aria-label="Voz de cliente">
-<figure class="fx-voice-card">
-<div class="fx-voice-club"><img src="/SVG%20Logos/SSV_Ulm_1846_Fussball.svg.webp" width="44" height="44" alt="" loading="lazy"><span><b>SSV Ulm 1846</b><small>Fútbol</small></span></div>
-<blockquote><p>“Con Paktum creamos una base central y transparente para gestionar nuestras actividades de comercialización y nuestras alianzas. Reducimos procesos manuales, evitamos duplicar trabajo y descargamos a nuestra administración gracias a la facturación automatizada con conexión directa a la contabilidad. Al mismo tiempo, mejoramos la coordinación con nuestra agencia de comercialización externa, definimos responsabilidades claras y ganamos <em>más eficiencia, transparencia y control</em> sobre nuestros ingresos de comercialización.”</p></blockquote>
-<figcaption><img src="/SVG%20Logos/Thomas_Rohmer.webp" width="52" height="52" alt="" loading="lazy"><span><b>Thomas Rohmer</b><small>Jefe de la oficina administrativa</small></span><a class="fx-voice-link" href="/es/references#voices">Más historias de clientes<span aria-hidden="true">↗</span></a></figcaption>
-</figure>
-</section>
-<!-- features-story:end -->
-<!-- ============ FINAL CTA ============ -->
-<section class="final-cta" id="demo">
-<div class="final-cta-grid">
-<h2>¿Listos para ver<br/><span class="accent">todo</span>?</h2>
-<div class="ctas">
-<p>Reserva una demo de 30 minutos y os mostramos cada módulo en vivo con vuestros propios datos.</p>
-<a class="btn btn-primary btn-lg btn-arrow" href="/es/book-a-demo">Reservar demo</a>
-<a class="btn btn-ghost-dark btn-lg" href="/es/pricing">Ver precios</a>
-</div>
-</div>
-</section>
-<!-- ============ FOOTER ============ -->
+<a class="skip-link" href="#top">Ir al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wordmark" viewBox="0 0 845.23 172.39"><path fill="currentColor" d="M157.94,140.91l-5.47-1.18V11.92c0-6.51-5.22-11.79-11.7-11.91,0,0,.02,0,.03,0-.04,0-.1,0-.18,0-.02,0-.05,0-.07,0H16.15C7.23,0,0,7.23,0,16.15h0c0,6.96,4.46,13.14,11.06,15.33l5.16,1.11v127.88c0,6.59,5.34,11.92,11.92,11.92h124.71c8.92,0,16.15-7.23,16.15-16.15h0c0-6.96-4.46-13.14-11.06-15.33ZM31.75,35.94l80,17.26s-1.97-39.74,16.96-39.74c5.74,0,11.83,6.61,11.83,17.19v102.82c0,1.9-1.75,3.31-3.61,2.91l-79.69-17.19s4.35,39.83-16.92,39.83c-5.83,0-12.18-6.53-12.18-17.28V38.85c0-1.9,1.75-3.31,3.61-2.91Z"/><path fill="currentColor" d="M250.3,105.68h-27.55l.42,51.34c0,.83-.83,1.67-1.67,1.67h-22.75c-.83,0-1.67-.83-1.67-1.67l.63-72.2-.63-70.53c0-.83.83-1.67,1.67-1.67h51.54c33.6,0,53.63,15.44,53.63,45.91s-20.66,47.16-53.63,47.16ZM222.55,85.44v.63h29.42c15.65,0,27.13-7.72,27.13-27.13,0-18.15-10.02-26.71-27.96-26.71h-28.17l-.42,53.21Z"/><path fill="currentColor" d="M383.85,158.69c-.83,0-1.67-.83-1.67-1.67l.42-13.15c-7.3,10.64-18.57,16.9-32.97,16.9-29.84,0-45.49-24.21-45.49-55.51s17.11-56.13,45.91-56.13c14.19,0,25.25,5.43,32.55,15.86l-.63-12.1c0-.83.83-1.67,1.67-1.67h22.12c.83,0,1.67.83,1.67,1.67l-.63,51.75.63,52.38c0,.83-.83,1.67-1.67,1.67h-21.91ZM356.31,143.04c16.9,0,26.71-12.52,26.92-37.35.21-24.83-9.39-38.61-26.29-38.81-18.36-.21-27.34,13.77-27.34,36.73,0,25.04,9.18,39.44,26.71,39.44Z"/><path fill="currentColor" d="M473.37,138.45l-17.95-30.05-11.89,14.19.21,34.43c0,.83-.83,1.67-1.67,1.67h-21.7c-.83,0-1.67-.83-1.67-1.67l.83-71.16-.83-71.58c0-.83.83-1.67,1.67-1.67h21.7c.83,0,1.67.83,1.67,1.67l-.63,71.16v8.76l36.1-41.74c.63-.83,1.67-1.25,2.71-1.25h24.62c.63,0,1.04.83.63,1.25l-34.22,37.77,39.23,66.99c.42.63,0,1.46-.83,1.46h-25.67c-1.04,0-2.09-.63-2.5-1.46l-9.81-18.78Z"/><path fill="currentColor" d="M575.83,155.35c0,1.04-.63,1.88-1.67,2.09-5.22,1.67-11.48,3.13-17.32,3.13-16.9,0-32.14-8.56-32.14-32.55l.21-58.01h-12.31c-.83,0-1.67-.83-1.67-1.67v-15.44c0-.83.83-1.67,1.67-1.67h12.31l-.21-25.25c0-.83.83-1.67,1.67-1.67h21.91c.83,0,1.67.83,1.67,1.67l-.21,25.25h24.42c.83,0,1.67.83,1.67,1.67v15.44c0,.83-.83,1.67-1.67,1.67h-24.42v57.39c0,10.85,4.59,14.19,12.52,14.19,4.8,0,8.76-.83,11.9-1.67.83-.21,1.67.42,1.67,1.25v14.19Z"/><path fill="currentColor" d="M619.65,161.19c-22.54,0-36.73-15.02-36.73-42.15v-22.12l-.42-44.03c0-.83.83-1.67,1.67-1.67h22.12c.83,0,1.67.83,1.67,1.67l-.42,44.03v21.49c0,15.23,8.14,23.16,19.41,23.16,12.73,0,24.42-10.64,26.5-32.97v-11.69l-.21-44.03c0-.83.83-1.67,1.67-1.67h22.33c.83,0,1.67.83,1.67,1.67l-.42,48.83.21,55.3c0,.83-.83,1.67-1.67,1.67h-21.08c-.83,0-1.67-.83-1.67-1.67l.63-13.98c-7.1,10.02-19.2,18.16-35.27,18.16Z"/><path fill="currentColor" d="M715.85,118.62l.63,38.4c0,.83-.83,1.67-1.67,1.67h-22.75c-.83,0-1.67-.83-1.67-1.67l.63-38.4-.21-65.73c0-.83.83-1.67,1.67-1.67h21.08c.83,0,1.67.83,1.67,1.67l-.63,13.98c7.09-10.85,17.11-18.15,32.14-18.15s25.88,6.68,30.88,21.29c8.56-15.44,19.2-21.29,33.18-21.29,21.29,0,33.81,13.15,33.81,42.15v27.75l.63,38.4c0,.83-.83,1.67-1.67,1.67h-22.33c-.83,0-1.67-.83-1.67-1.67l.42-38.4v-27.13c0-16.28-6.68-23.16-17.32-23.16-9.6,0-18.99,10.02-22.12,28.17v22.12l.42,38.4c0,.83-.83,1.67-1.67,1.67h-22.33c-.83,0-1.67-.83-1.67-1.67l.63-38.4v-27.13c0-16.28-6.68-23.16-17.32-23.16s-20.66,11.69-22.75,32.97v17.32Z"/></symbol><symbol id="mark" viewBox="0 0 169 173"><path d="M157.94,140.91l-5.47-1.18V11.92c0-6.51-5.22-11.790-11.7-11.91,0,0,.02,0,.03,0-.04,0-.1,0-.18,0-.02,0-.05,0-.07,0H16.15C7.23,0,0,7.23,0,16.15h0c0,6.96,4.46,13.14,11.06,15.33l5.16,1.11v127.88c0,6.59,5.34,11.92,11.92,11.92h124.71c8.92,0,16.15-7.23,16.15-16.15h0c0-6.96-4.46-13.14-11.06-15.33ZM31.75,35.94l80,17.26s-1.97-39.74,16.96-39.74c5.74,0,11.83,6.61,11.830,17.19v102.82c0,1.9-1.75,3.31-3.61,2.91l-79.69-17.19s4.35,39.830-16.92,39.83c-5.83,0-12.18-6.53-12.18-17.28V38.85c0-1.9,1.75-3.31,3.61-2.91Z" fill="currentColor"/></symbol>
+    <symbol id="burst" viewBox="0 0 100 100"><polygon points="50,2 60,22 82,12 76,35 98,42 79,56 92,76 69,76 66,98 50,84 34,98 31,76 8,76 21,56 2,42 24,35 18,12 40,22"/></symbol>
+    <!-- canto enrollado para ilustraciones: copia del propio color oscurecida y corrida hacia abajo -->
+    <filter id="roll" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="3" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="roll-s" x="-10%" y="-10%" width="120%" height="150%" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="0.76 0 0 0 0  0 0.76 0 0 0  0 0 0.76 0 0  0 0 0 1 0" result="dark"/>
+      <feOffset in="dark" dy="1.6" result="edge"/>
+      <feMerge><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/es" aria-label="Paktum"><svg class="wordmark" viewBox="0 0 845.23 172.39" aria-hidden="true"><use href="#wordmark"/></svg></a>
+    <nav class="links" aria-label="Principal"><div class="dd"><a href="/es/features" aria-haspopup="true">Funciones<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a><div class="dd-panel"><div class="dd-grid"><a class="dd-item" href="/es/features#home"><span class="dd-n">01</span><span><b>Inicio</b><small>Indicadores, contratos y tareas de un vistazo.</small></span></a><a class="dd-item" href="/es/features#product-catalog"><span class="dd-n">02</span><span><b>Catálogo</b><small>Gestiona derechos, productos y cupos en un lugar.</small></span></a><a class="dd-item" href="/es/features#position-editor"><span class="dd-n">03</span><span><b>Editor de posiciones</b><small>Asigna espacios publicitarios en el plano del estadio.</small></span></a><a class="dd-item" href="/es/features#partner-crm"><span class="dd-n">04</span><span><b>CRM de partners</b><small>Conecta contactos, oportunidades y conversaciones.</small></span></a><a class="dd-item" href="/es/features#contracts"><span class="dd-n">05</span><span><b>Contratos</b><small>Crea documentos con tus propias plantillas.</small></span></a><a class="dd-item" href="/es/features#activation"><span class="dd-n">06</span><span><b>Activación</b><small>Controla los compromisos adquiridos y sus plazos.</small></span></a><a class="dd-item" href="/es/features#led-planner"><span class="dd-n">07</span><span><b>Planificación LED</b><small>Convierte las secuencias contratadas en listas de reproducción.</small></span></a><a class="dd-item" href="/es/features#invoicing"><span class="dd-n">08</span><span><b>Facturación</b><small>Genera facturas con los datos de tus contratos.</small></span></a><a class="dd-item" href="/es/features#analytics"><span class="dd-n">09</span><span><b>Analítica</b><small>Comprende los ingresos, la tesorería y la ocupación.</small></span></a><a class="dd-item" href="/es/features#ai"><span class="dd-n">10</span><span><b>IA y Rollo</b><small>Revisa la calidad de los datos, encuentra lo que falta y recibe sugerencias.</small></span></a></div><a class="more dd-all" href="/es/features">Ver todas las funciones ↗</a></div></div><a href="/es/references">Referencias</a><a href="/es/pricing">Precios</a><a href="https://www.paktum.ch/blog/es">Blog</a><a href="/es/about">Nosotros</a></nav>
+    <div class="nav-actions">
+      <details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg><span>ES</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="lang-list"><a class="lang-btn" data-lang="de" href="/features" hreflang="de" lang="de">Deutsch</a><a class="lang-btn" data-lang="en" href="/en/features" hreflang="en" lang="en">English</a><a class="lang-btn" data-lang="es" href="/es/features" hreflang="es" lang="es" aria-current="true">Español ✓</a></div></details>
+      <a class="social" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer" aria-label="Paktum en LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04s-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a class="btn btn-pri btn-sm" href="/es/book-a-demo">Reserva una demo</a>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mmenu"><svg class="b-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="b-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </div>
+  <div class="mmenu" id="mmenu" hidden>
+    <div class="wrap">
+      <details class="m-feat"><summary>Funciones</summary><ul><li><a href="/es/features#home"><span>01</span>Inicio</a></li><li><a href="/es/features#product-catalog"><span>02</span>Catálogo</a></li><li><a href="/es/features#position-editor"><span>03</span>Editor de posiciones</a></li><li><a href="/es/features#partner-crm"><span>04</span>CRM de partners</a></li><li><a href="/es/features#contracts"><span>05</span>Contratos</a></li><li><a href="/es/features#activation"><span>06</span>Activación</a></li><li><a href="/es/features#led-planner"><span>07</span>Planificación LED</a></li><li><a href="/es/features#invoicing"><span>08</span>Facturación</a></li><li><a href="/es/features#analytics"><span>09</span>Analítica</a></li><li><a href="/es/features#ai"><span>10</span>IA y Rollo</a></li></ul><a class="more" href="/es/features">Ver todas las funciones ↗</a></details>
+      <a class="m-link" href="/es/references">Referencias</a>
+      <a class="m-link" href="/es/pricing">Precios</a>
+      <a class="m-link" href="https://www.paktum.ch/blog/es">Blog</a>
+      <a class="m-link" href="/es/about">Nosotros</a>
+      <div class="m-row"><span class="m-langs"><a class="lang-btn" data-lang="de" href="/features" lang="de">DE</a><a class="lang-btn" data-lang="en" href="/en/features" lang="en">EN</a><a class="lang-btn" data-lang="es" href="/es/features" lang="es" aria-current="true">ES</a></span><a class="m-li" href="https://www.linkedin.com/company/paktum-software/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      <a class="btn btn-pri m-cta" href="/es/book-a-demo">Reserva una demo</a>
+    </div>
+  </div>
+</header>
+<main id="top" class="fpage">
+  <section class="fhero">
+    <div class="wrap">
+      <h1>Diez módulos.<br><span class="stepped acc"><span class="sr">Un sistema.</span><span class="s1" aria-hidden="true">Un sistema.</span><span class="s2" aria-hidden="true">Un sistema.</span><span class="s3" aria-hidden="true">Un sistema.</span><span class="s4" aria-hidden="true">Un sistema.</span><span class="s5" aria-hidden="true">Un sistema.</span></span></h1>
+      <p class="lede">De la primera alianza a la última factura: todas las herramientas que necesita tu equipo de patrocinio, conectadas en un solo lugar.</p>
+      <div class="ctas"><a class="btn btn-pri btn-lg" href="/es/book-a-demo">Reserva una demo</a><a class="btn btn-ghost" href="#home">Explorar los módulos ↓</a></div>
+    </div>
+  </section>
+  <div class="fwrap">
+  <nav class="fnav" aria-label="Módulos"><div class="wrap"><div class="fnav-in"><a href="#home" data-k="home"><span class="n num">01</span>Inicio</a><a href="#product-catalog" data-k="product-catalog"><span class="n num">02</span>Catálogo</a><a href="#position-editor" data-k="position-editor"><span class="n num">03</span>Editor de posiciones</a><a href="#partner-crm" data-k="partner-crm"><span class="n num">04</span>CRM de partners</a><a href="#contracts" data-k="contracts"><span class="n num">05</span>Contratos</a><a href="#activation" data-k="activation"><span class="n num">06</span>Activación</a><a href="#led-planner" data-k="led-planner"><span class="n num">07</span>Planificación LED</a><a href="#invoicing" data-k="invoicing"><span class="n num">08</span>Facturación</a><a href="#analytics" data-k="analytics"><span class="n num">09</span>Analítica</a><a href="#ai" data-k="ai"><span class="n num">10</span>IA y Rollo</a></div></div></nav>
+  <section class="fmods">
+    <div class="wrap">
+      <article class="panel feature fmod" id="home" aria-labelledby="h-home">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span><b>Inicio</b><small>Home y asistente de IA Rollo</small></span></div>
+            <h2 id="h-home">Todo lo importante.<br>De un <em>vistazo</em>.</h2>
+            <p>La vista Home te muestra al instante dónde está vuestro patrocinio: patrocinio total, previsión de deals, partners e inventario agotado. Justo debajo aparecen los contratos nuevos, con precio, progreso de facturación y fecha de fin. Y Rollo, tu asistente de IA, revisa la calidad de los datos en segundo plano y te muestra exactamente qué falta.</p>
+            <ul class="checks"><li>KPIs de temporada: patrocinio, previsión e inventario</li><li>Contratos nuevos con progreso de facturación y fecha de fin</li><li>Rollo detecta datos incompletos y sugiere la solución</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Inicio</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/01-home-es.mp4" poster="/videos/features/01-home-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Inicio"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="product-catalog" aria-labelledby="h-product-catalog">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4.5A1.5 1.5 0 0 1 4.5 3H12l9 9-9 9-9-9z"/><circle cx="8" cy="8" r="1.6"/></svg></span><span><b>Catálogo</b><small>Gestión de derechos e inventario</small></span></div>
+            <h2 id="h-product-catalog">Cada espacio,<br>un <em>producto</em>.</h2>
+            <p>Cada derecho comercializable vive en un catálogo de productos centralizado, desde la valla publicitaria de una cara hasta el espacio de naming rights. En lugar de hojas de cálculo y planos dispersos, ves de un vistazo qué está libre, reservado o vendido. Los grupos de productos reúnen derechos similares y los cupos por partido van ligados al calendario.</p>
+            <ul class="checks"><li>Cupos por temporada o bajo demanda, con cantidad, unidad y precio</li><li>Grupos de productos con ocupación por temporada y partido</li><li>Cupos por partido ligados al calendario de partidos</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Catálogo de productos</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/02-catalog-es.mp4" poster="/videos/features/02-catalog-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Catálogo de productos"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="position-editor" aria-labelledby="h-position-editor">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><rect x="6.5" y="8.5" width="11" height="7" rx="1"/><path d="M12 8.5v7"/><path d="M5 3v2M9 3v2M15 3v2M19 3v2"/></svg></span><span><b>Editor de posiciones</b><small>Editor de posiciones</small></span></div>
+            <h2 id="h-position-editor">Cada posición,<br>sobre el <em>plano</em>.</h2>
+            <p>El plano del estadio muestra cada posición publicitaria, por producto o por estado de reserva, para cualquier fecha y partido. Los nuevos espacios se crean directamente en el editor: plano del estadio, camiseta o zona de hospitality, dibujados, asignados a un producto y listos para vender al instante.</p>
+            <ul class="checks"><li>Plano del estadio por producto o estado de reserva</li><li>Editores visuales para estadio, camiseta y hospitality</li><li>Dibuja nuevas posiciones y asígnalas a un producto</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Editor de posiciones</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/03-editor-es.mp4" poster="/videos/features/03-editor-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Editor de posiciones"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="partner-crm" aria-labelledby="h-partner-crm">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 6.4M18 14.3c1.8.8 3 2.8 3 5.7"/></svg></span><span><b>CRM de partners</b><small>CRM de partners</small></span></div>
+            <h2 id="h-partner-crm">Todos los partners.<br>Un solo <em>historial</em>.</h2>
+            <p>Los partners viven en el CRM integrado, o se sincronizan mediante una interfaz con vuestro sistema actual. Personas de contacto, comunicación y documentos quedan vinculados directamente a la cuenta del partner. Así todo el equipo ve al instante el historial completo, sin tener que rebuscar en el correo de un compañero.</p>
+            <ul class="checks"><li>CRM nativo o conexión con vuestro sistema actual</li><li>Personas de contacto con cuenta de correo vinculada</li><li>Archivo de documentos por partner</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · CRM de partners</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/04-partners-es.mp4" poster="/videos/features/04-partners-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: CRM de partners"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="contracts" aria-labelledby="h-contracts">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7M8.5 16.5h4"/></svg></span><span><b>Contratos</b><small>Gestión de contratos y documentos</small></span></div>
+            <h2 id="h-contracts">Contratos y documentos<br>en <em>segundos</em>.</h2>
+            <p>Un contrato agrupa las condiciones de la liga, las tareas de ejecución y los derechos contratados, incluidas las posiciones del estadio. A partir de vuestras propias plantillas, Paktum genera el documento contractual de forma automática, incluidos los barter deals y las contraprestaciones en especie que normalmente se escapan.</p>
+            <ul class="checks"><li>Generación automática de documentos a partir de vuestras plantillas</li><li>Condiciones de liga y forecasts por contrato</li><li>Vínculo directo con las tareas de ejecución</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Contratos</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/05-contracts-es.mp4" poster="/videos/features/05-contracts-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Contratos"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <figure class="panel fvoice">
+          <img class="fv-logo" src="/site/crest/ulm.webp" alt="SSV Ulm 1846" loading="lazy" width="110" height="160">
+          <blockquote>“Con Paktum creamos una base central y transparente para gestionar nuestras actividades de comercialización y nuestras alianzas. Reducimos procesos manuales, evitamos duplicar trabajo y descargamos a nuestra administración gracias a la facturación automatizada con conexión directa a la contabilidad. Al mismo tiempo, mejoramos la coordinación con nuestra agencia de comercialización externa, definimos responsabilidades claras y ganamos <mark>más eficiencia, transparencia y control</mark> sobre nuestros ingresos de comercialización.”</blockquote>
+          <figcaption><img class="ava" src="/site/crest/rohmer.webp" alt="" loading="lazy" width="240" height="240"><span><b>Thomas Rohmer</b><span>Responsable de administración del club, SSV Ulm 1846</span></span><a class="more" href="/es/references#voices">Más historias de clientes ↗</a></figcaption>
+        </figure>
+      <article class="panel feature fmod rev" id="activation" aria-labelledby="h-activation">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2.5v3M16 2.5v3"/><path d="M8.5 14.5l2.3 2.3 4.7-4.6"/></svg></span><span><b>Activación</b><small>Ejecución y calendario</small></span></div>
+            <h2 id="h-activation">Cada tarea.<br>Un solo <em>fecha límite</em>.</h2>
+            <p>Cada tarea de ejecución tiene una fecha límite, una persona responsable y una referencia clara: a un contrato, un partner o un día de partido. Nada se pierde ya en una hoja de cálculo, y nadie tiene que preguntar dos veces quién es responsable de qué.</p>
+            <ul class="checks"><li>Tareas con plazo, responsable y referencia</li><li>Vista de lista y de calendario en paralelo</li><li>Suscripción de calendario para Outlook, Google y Apple</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Activación</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/06-activation-es.mp4" poster="/videos/features/06-activation-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Activación"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="led-planner" aria-labelledby="h-led-planner">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12" rx="2"/><path d="M10 7.8v4.4l3.8-2.2z"/><path d="M8 20h8M12 16v4"/></svg></span><span><b>Planificación LED</b><small>Planificación LED · Configuración del recinto</small></span></div>
+            <h2 id="h-led-planner">Cada superficie LED,<br>perfectamente <em>sincronizada</em>.</h2>
+            <p>Configura superficies LED, secciones y fases del partido una sola vez – Paktum monta playlists precisas y sin conflictos para cada jornada a partir de eso. Rotación completa o secuencias individuales: las dobles reservas simplemente no pueden ocurrir.</p>
+            <ul class="checks"><li>Superficies y disposiciones LED propias por recinto</li><li>Playlists al segundo para cada fase del partido</li><li>Asigna directamente los partners patrocinadores contratados</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Planificación LED</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/07-led-es.mp4" poster="/videos/features/07-led-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Planificación LED"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="invoicing" aria-labelledby="h-invoicing">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.8h12v18.4l-2.4-1.6-2.4 1.6-2.4-1.6-2.4 1.6L6 21.2z"/><path d="M9 7.5h6M9 11h6M9 14.5h3.5"/></svg></span><span><b>Facturación</b><small>Módulo de facturación y controlling</small></span></div>
+            <h2 id="h-invoicing">Facturación,<br>completamente <em>automática</em>.</h2>
+            <p>Las facturas se generan automáticamente al vencimiento, directamente desde Paktum o mediante una interfaz con vuestro software de contabilidad. El controlling y los forecasts corren en tiempo real en paralelo, sin que nadie tenga que calcular nada a mano.</p>
+            <ul class="checks"><li>Facturación automática al vencimiento</li><li>Interfaz con el software de contabilidad habitual</li><li>Controlling y forecasts en tiempo real</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Facturación</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/08-invoices-es.mp4" poster="/videos/features/08-invoices-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Facturación"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod" id="analytics" aria-labelledby="h-analytics">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5h17"/><rect x="5" y="12" width="3" height="6" rx=".8"/><rect x="10.5" y="7" width="3" height="11" rx=".8"/><rect x="16" y="3.5" width="3" height="14.5" rx=".8"/></svg></span><span><b>Analítica</b><small>Analítica e informes</small></span></div>
+            <h2 id="h-analytics">Cifras que<br>hablan por <em>sí solas</em>.</h2>
+            <p>Una visión general de las finanzas, el flujo de caja y la ocupación de producto, tanto para la dirección como para la organización del día de partido. Cada rol ve exactamente los datos que le importan, en lugar de un export que al final nadie lee.</p>
+            <ul class="checks"><li>Forecasts de ingresos y visión del flujo de caja</li><li>Ocupación por producto y temporada</li><li>Acceso a los indicadores según el rol de cada usuario</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Paktum · Analítica</span></div>
+              <div class="win-body vid"><video data-src="/videos/features/09-analytics-es.mp4" poster="/videos/features/09-analytics-es-ui.webp" muted loop playsinline preload="none" aria-label="Vídeo del producto: Analítica"></video>
+                <button class="vplay" type="button" aria-label="Pausar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="i-pause" d="M9 5v14M15 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      <article class="panel feature fmod rev" id="ai" aria-labelledby="h-ai">
+          <div class="f-copy">
+            <div class="fm-name"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M18.5 15.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg></span><span><b>IA y Rollo</b><small>Asistente de IA</small></span></div>
+            <h2 id="h-ai">Tus datos,<br>siempre <em>completos</em>.</h2>
+            <p>Rollo es el asistente de IA de Paktum. Detecta incoherencias en tus datos, como ciclos de facturación que faltan, contratos sin firmar o contraprestaciones aún no entregadas, y propone la solución. Además responde preguntas sobre cómo funciona Paktum y muestra dónde hay inventario sin vender y potencial de ingresos.</p>
+            <ul class="checks"><li>Encuentra huecos e incoherencias en tus datos</li><li>Propone la solución justo donde trabajas</li><li>Ayudó a extraer de PDFs los datos de contratos de un cliente</li></ul>
+          </div>
+          <div class="f-art">
+            <div class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>Rollo · Revisión de datos</span></div>
+              <div class="win-body rchat">
+                <div class="rmsg"><img src="/site/rollo/happy.webp" alt="" width="200" height="200"><div><b>Rollo</b><p>He revisado 148 contratos de la temporada 26/27. 3 cosas necesitan tu atención:</p></div></div>
+                <ul class="rlist">
+                  <li><span class="pill p-warn">Falta</span>Ciclo de facturación de <b>Muster Energie AG</b></li>
+                  <li><span class="pill p-info">Sin firmar</span>Contrato <b>#4712</b> desde hace 14 días</li>
+                  <li><span class="pill p-warn">Pendiente</span>2 contraprestaciones aún sin entregar</li>
+                </ul>
+                <button class="mini-btn" type="button">Corregir con Rollo</button>
+              </div>
+            </div>
+            <img class="rollo-peek" src="/site/rollo/show.webp" alt="" aria-hidden="true" width="200" height="200">
+          </div>
+        </article>
+    </div>
+  </section>
+  </div>
+  <section id="demo">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Más tiempo para lo que <span class="stepped"><span class="sr">hace crecer tus alianzas.</span><span class="s1" aria-hidden="true">hace crecer tus alianzas.</span><span class="s2" aria-hidden="true">hace crecer tus alianzas.</span><span class="s3" aria-hidden="true">hace crecer tus alianzas.</span><span class="s4" aria-hidden="true">hace crecer tus alianzas.</span><span class="s5" aria-hidden="true">hace crecer tus alianzas.</span></span></h2>
+          <p>Descubre en una demo de 30 minutos cómo Paktum puede simplificar la gestión de patrocinios de tu equipo.</p>
+          <div class="ctas"><a class="btn btn-pri" href="/es/book-a-demo">Reserva una demo ↗</a><a class="btn btn-ghost" href="/es/about">Contáctanos ↗</a></div>
+        </div>
+        <img class="rollo" src="/site/rollo/welcome.webp" alt="Rollo saludando" width="200" height="200">
+      </div>
+    </div>
+  </section>
+</main>
 <footer>
-<div class="footer-container">
-<div class="footer-cols">
-<div class="footer-brand">
-<img alt="Paktum" src="/SVG%20Logos/Recurso%205.svg"/>
-<p data-i18n="footer.tagline">La navaja suiza para tu patrocinio. Un producto de KLTechnologies GmbH, con sede en Lucerna, Suiza.</p>
-</div>
-<div class="footer-col">
-<h5 data-i18n="footer.col1.title">Producto</h5>
-<ul>
-<li><a data-i18n="footer.col1.l1" href="/es/features">Funciones</a></li>
-<li><a data-i18n="footer.col1.l2" href="/es/pricing">Precios</a></li>
-<li><a data-i18n="footer.col1.l3" href="/blog/es">Blog</a></li>
-</ul>
-</div>
-<div class="footer-col">
-<h5 data-i18n="footer.col2.title">Legal</h5>
-<ul>
-<li><a data-i18n="footer.col2.l1" href="/es/impressum">Aviso legal</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<span>© 2026 KLTechnologies GmbH</span>
-<div class="swiss-made" title="Swiss Made">
-<img alt="Swiss Made" src="/SVG%20Logos/Swiss_Made.svg"/>
-</div>
-</div>
-</div>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a class="logo" href="#top" aria-label="Paktum"><svg class="wordmark" viewBox="0 0 845.23 172.39" aria-hidden="true"><use href="#wordmark"/></svg></a>
+      <p>La navaja suiza para gestionar tus patrocinios. Un producto de KLTechnologies GmbH, en Lucerna, Suiza.</p>
+    </div>
+    <nav aria-label="Producto"><b>Producto</b><a href="/es/features">Funciones</a><a href="/es/references">Referencias</a><a href="/es/pricing">Precios</a></nav>
+    <nav aria-label="Recursos y contacto"><b>Recursos y contacto</b><a href="/es#faq">Preguntas frecuentes</a><a href="https://www.paktum.ch/blog/es">Blog</a><a href="/es/about">Nosotros</a><a href="/es/book-a-demo">Reserva una demo</a></nav>
+    <nav aria-label="Legal"><b>Legal</b><a href="/es/impressum">Aviso legal</a><a href="https://app.paktum.ch/datenschutz">Política de privacidad</a><a href="https://www.linkedin.com/company/paktum-software/">LinkedIn ↗</a></nav>
+  </div>
+  <div class="copy-band"><div class="wrap copy"><span>© 2026 KLTechnologies GmbH</span><img src="/site/crest/swiss.svg" width="54" height="46" alt="Software Swiss made" loading="lazy"></div></div>
 </footer>
 <script>
-// ============ i18n SYSTEM ============
-// Language dropdown open/close (text is baked per URL; switching language uses real links)
-document.querySelectorAll('.lang-trigger').forEach(function(trigger){
-  trigger.addEventListener('click', function(e){
-    e.preventDefault();
-    e.stopPropagation();
-    var container = trigger.closest('.nav-lang, .lang-floating');
-    var willOpen = !container.classList.contains('open');
-    document.querySelectorAll('.nav-lang, .lang-floating').forEach(function(c){ c.classList.remove('open'); });
-    document.querySelectorAll('.lang-trigger').forEach(function(t){ t.setAttribute('aria-expanded','false'); });
-    if (willOpen) { container.classList.add('open'); trigger.setAttribute('aria-expanded','true'); }
-  });
-});
-document.addEventListener('click', function(){
-  document.querySelectorAll('.nav-lang, .lang-floating').forEach(function(c){ c.classList.remove('open'); });
-  document.querySelectorAll('.lang-trigger').forEach(function(t){ t.setAttribute('aria-expanded','false'); });
-});
-
-// ============ MOBILE HAMBURGER MENU ============
-(function() {
-  const hamburger = document.querySelector('.hamburger-btn');
-  const mobileMenu = document.querySelector('.mobile-menu');
-  if (!hamburger || !mobileMenu) return;
-  
-  function toggleMenu() {
-    const isOpen = mobileMenu.classList.toggle('open');
-    hamburger.classList.toggle('open', isOpen);
-    document.body.classList.toggle('menu-open', isOpen);
-    hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  }
-  
-  hamburger.addEventListener('click', toggleMenu);
-  
-  // Close menu when clicking on a link
-  mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      if (mobileMenu.classList.contains('open')) {
-        toggleMenu();
-      }
-    });
-  });
-})();
-
-
+(function(){var b=document.getElementById("burger"),m=document.getElementById("mmenu");if(!b||!m)return;
+function set(o){b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú");m.hidden=!o;document.body.style.overflow=o?"hidden":"";}
+b.addEventListener("click",function(){set(m.hidden);});
+m.addEventListener("click",function(e){if(e.target.closest("a"))set(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){set(false);b.focus();}});
+matchMedia("(min-width:961px)").addEventListener("change",function(e){if(e.matches)set(false);});})();
 </script>
-<script src="/lang-preference.js" defer></script>
-<script src="/site-nav.js" defer></script>
-<script src="/features-story.js" defer></script>
+<script>
+(function(){
+  var nav=document.querySelector('header.nav');
+  function navH(){if(nav)document.documentElement.style.setProperty('--nav-h',nav.offsetHeight+'px');}
+  navH();addEventListener('resize',navH);
+  /* barra de módulos: marca el módulo visible */
+  var links=[].slice.call(document.querySelectorAll('.fnav a')),bar=document.querySelector('.fnav-in');
+  var arts=links.map(function(a){return document.getElementById(a.dataset.k);});
+  var cur=null;
+  function setCur(k){
+    if(k===cur)return;cur=k;
+    links.forEach(function(a){
+      if(a.dataset.k===k){a.setAttribute('aria-current','true');
+        var l=a.offsetLeft-bar.offsetLeft, r=l+a.offsetWidth;
+        if(l<bar.scrollLeft||r>bar.scrollLeft+bar.clientWidth)bar.scrollTo({left:l-16,behavior:'smooth'});
+      }else a.removeAttribute('aria-current');
+    });
+  }
+  function spy(){
+    var y=innerHeight*0.4,k=null;
+    arts.forEach(function(el){if(el&&el.getBoundingClientRect().top<y)k=el.id;});
+    setCur(k);
+  }
+  addEventListener('scroll',spy,{passive:true});spy();
+  /* videos: cargan y se reproducen sólo cuando se ven */
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var vids=[].slice.call(document.querySelectorAll('video[data-src]'));
+  function load(v){if(!v.src){v.src=v.dataset.src;}}
+  function btn(v){return v.parentNode.querySelector('.vplay');}
+  function mark(v){var b=btn(v);if(!b)return;var p=v.paused;b.classList.toggle('paused',p);b.setAttribute('aria-label',p?'Reproducir vídeo':'Pausar vídeo');}
+  vids.forEach(function(v){
+    v.addEventListener('play',function(){mark(v);});v.addEventListener('pause',function(){mark(v);});
+    var b=btn(v);
+    if(b)b.addEventListener('click',function(){
+      load(v);
+      if(v.paused){v.__user=0;v.play().catch(function(){});}else{v.__user=1;v.pause();}
+    });
+    if(reduce)mark(v);
+  });
+  if(reduce||!('IntersectionObserver' in window)){vids.forEach(function(v){v.preload='metadata';load(v);mark(v);});return;}
+  var io=new IntersectionObserver(function(en){
+    en.forEach(function(x){var v=x.target;
+      if(x.isIntersecting){load(v);if(!v.__user)v.play().catch(function(){mark(v);});}
+      else if(!v.paused)v.pause();
+    });
+  },{threshold:.35,rootMargin:'200px 0px 0px 0px'});
+  vids.forEach(function(v){io.observe(v);});
+})();
+</script>
 </body>
 </html>
