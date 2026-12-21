@@ -252,3 +252,6 @@ html:has(.voice-modal[open]){overflow:hidden}
 
 /* Mobile: keep the stepped line clear of the line above */
 @media (max-width:640px){.xhero h1,.rhero h1{line-height:1}.xhero h1 .stepped,.rhero h1 .stepped{margin-top:.2em}}
+@media (max-width:1180px){.voice-more{min-height:44px;margin-block:-10px 14px}}
+.ref-badge-actions button{flex:none}
+@media (max-width:380px){.ref-reset{font-size:12px}}

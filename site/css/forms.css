@@ -14,3 +14,4 @@
 .legal a{color:var(--accent-fill)}
 .legal-divider{border:0;border-top:1px solid var(--border-subtle);margin:36px 0}
 @media (max-width:640px){.sheet,.legal{padding:24px 18px}.sheet-cal{padding:8px}}
+@media (max-width:420px){.legal h2{font-size:21px;hyphens:auto;overflow-wrap:anywhere}}

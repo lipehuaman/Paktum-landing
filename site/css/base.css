@@ -522,3 +522,81 @@ h3,.mod b,.post b{letter-spacing:0!important}
 .stat .n{letter-spacing:-.01em!important;-webkit-text-stroke:0!important}
 .xhero .lede,.rhero .lede,.fhero .lede,.stage .lede{line-height:1.5}
 .stage h1 .l4{letter-spacing:-.01em}
+
+/* ===== Small screens and touch: reading, reflow and 44px targets ===== */
+.f-copy h3 em{color:var(--purple-300)}
+.f-copy p{max-width:66ch}
+.win-bar{font-size:12px}
+a.mini-btn{display:inline-block;text-decoration:none;position:relative}
+.cta h2,.sec-title{text-wrap:balance}
+.led-cap{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;font-size:13px;font-weight:700;color:var(--neutral-ink)}
+.prob .art svg{width:auto;height:134px;max-width:92%}
+.stat .n{white-space:nowrap}
+.post .cover i{opacity:.85}
+.duo-x{color:#5F5870}
+@media (min-width:961px) and (max-width:1240px){.dd-panel{left:0;translate:-100px 0}}
+.tour-dialog-footer .btn{justify-content:center}
+@media (min-width:641px){.scene .stadium .win-bar span{margin-left:70px}}
+@media (min-width:641px) and (max-width:1100px){.modules>li:last-child{grid-column:1/-1}}
+@media (min-width:961px){.stat .n{font-size:66px}}
+@media (min-width:961px) and (max-width:1320px){.stat .n{font-size:clamp(40px,4.4vw,58px)}}
+@media (max-width:960px){
+  .scene-grid,.feature,.feature.rev,.band .wrap,.cta{grid-template-columns:minmax(0,1fr)}
+  .f-art{padding-inline:0}
+  .scene>.tag{left:auto!important;right:30px;top:14px!important}
+}
+/* Touch targets. Text links keep their look and get a larger hit area */
+@media (max-width:1180px){
+  .nav .logo,.foot-brand .logo{min-height:44px}
+  .nav-actions .burger,.nav-actions .social,.acts .act{width:44px;height:44px}
+  .nav .btn{min-height:44px}
+  .links a:not(.dd-item):not(.dd-all),.lang summary,.lang-list a,.m-langs a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+  .m-langs a{min-width:44px;justify-content:center}
+  .chip,.btn-sm{min-height:44px}
+  .chip{display:inline-flex;align-items:center}
+  .fnav a,.seg button{min-height:44px;box-sizing:border-box}
+  .calc input[type=range]{min-height:44px}
+  .foot nav{gap:0;align-content:start}
+  .foot nav b{margin-bottom:6px}
+  .foot nav a{display:flex;align-items:center;min-height:44px}
+  .links a:not(.dd-item):not(.dd-all){min-width:44px;justify-content:center}
+  .faq summary{min-height:44px;align-items:center}
+  .ask input{min-height:44px;box-sizing:border-box}
+  .more,a.mini-btn{position:relative}
+  .more::after,a.mini-btn::after{content:"";position:absolute;inset:-12px -6px}
+}
+@media (max-width:640px){
+  .foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:24px 16px!important}
+  .foot-brand{grid-column:1/-1}
+  .cta h2{font-size:clamp(28px,9.2vw,36px)}
+  .cta .stepped>span{white-space:normal}
+  .led-ill text{font-size:15px}
+  .inv-row{grid-template-columns:1fr auto;gap:8px 12px}
+  .inv-row>span:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+  .stage.stage.asked{height:auto;min-height:600px}
+  .stage.asked .stage-copy{position:relative;inset:auto;min-height:600px;box-sizing:border-box}
+  .stage .ask-answer{max-height:none}
+}
+@media (max-width:420px){
+  .mod{padding:16px 14px}
+  .mod b{font-size:16px;hyphens:auto;overflow-wrap:anywhere}
+}
+@media (max-width:380px){
+  .sec-title{font-size:clamp(26px,8.4vw,32px)}
+  .sec-links .btn{white-space:normal;line-height:1.25}
+  .feature,.cta{padding-inline:20px}
+  .post .cover{font-size:23px}
+  .f-art .burst{width:76px;height:76px}
+  .refs .logos li{padding:6px}
+  .mod-ai img{display:none}
+  .mod-ai span:last-of-type{padding-right:0}
+  .scene .bubble{white-space:normal;max-width:140px;font-size:13px}
+}
+@media (min-width:641px){.cta h2{max-width:22ch}}
+
+/* Hero: once the camera is inside the stadium, floodlights and seats sit right behind the text. Keep a soft shade there. */
+.stage.landed .stadium-3d:not(.nogl)~.stage-scrim::after{opacity:1;background:radial-gradient(ellipse 78% 46% at 50% 38%,rgba(10,6,18,.62) 0%,rgba(10,6,18,.45) 55%,rgba(10,6,18,0) 100%)}
+.stage h1 .w,.stage .lede{text-shadow:0 1px 3px rgba(10,6,18,.7),0 0 18px rgba(10,6,18,.7)}
+@media (max-width:760px){.stage.landed .stadium-3d:not(.nogl)~.stage-scrim::after{background:linear-gradient(180deg,rgba(10,6,18,.45) 0%,rgba(10,6,18,.66) 22%,rgba(10,6,18,.66) 58%,rgba(10,6,18,.2) 100%)}}
