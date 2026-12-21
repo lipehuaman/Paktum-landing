@@ -66,6 +66,7 @@ https://www.paktum.ch/blog/en/rechnungsstellung-automatisieren
 - Home: https://www.paktum.ch/en
 - Features: https://www.paktum.ch/en/features
 - Pricing: https://www.paktum.ch/en/pricing
+- Sponsorship software for football clubs: https://www.paktum.ch/en/sponsorship-software-football (German: https://www.paktum.ch/sponsoring-software-fussball)
 - References: https://www.paktum.ch/en/references
 - About and team: https://www.paktum.ch/en/about
 - Blog: https://www.paktum.ch/blog/en
