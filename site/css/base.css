@@ -512,14 +512,13 @@ footer{padding-bottom:28px!important}
 .skip-link{position:fixed;left:16px;top:-80px;z-index:100;padding:12px 18px;border-radius:var(--radius-button);background:var(--accent-fill);color:var(--accent-on);font-weight:800;text-decoration:none}
 .skip-link:focus{top:12px}
 
-/* Web type: headings in Forma DJR Display, text and navigation in Forma DJR Text.
-   The Typekit kit has weights 400 and 700 only, so large headings get a hairline
-   stroke in their own colour and looser tracking to stay heavy without touching. */
+/* Web type: headings in Forma DJR Display Black, text and navigation in Forma DJR Text.
+   Weights come from the Typekit kit apb2slf (Display 400, 700, 900; Text 400, 700). */
 body{font-family:var(--font-ui);letter-spacing:.01em}
 h1,h2,h3,.stepped,.stat .n,.mod b,.post b,.post .cover,.tag,.logo{font-family:var(--font-display)}
-h1,h2{letter-spacing:-.012em!important;-webkit-text-stroke:.018em currentColor}
+h1,h2{letter-spacing:-.012em!important}
 h3,.mod b,.post b{letter-spacing:0!important}
 .stepped{letter-spacing:-.005em}
-.stat .n{letter-spacing:-.01em!important;-webkit-text-stroke:.018em currentColor!important}
+.stat .n{letter-spacing:-.01em!important;-webkit-text-stroke:0!important}
 .xhero .lede,.rhero .lede,.fhero .lede,.stage .lede{line-height:1.5}
 .stage h1 .l4{letter-spacing:-.01em}
