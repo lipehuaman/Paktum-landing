@@ -70,11 +70,11 @@
 .calc output{white-space:nowrap;font-size:28px;font-weight:900;color:var(--accent-fill)}
 .calc input{width:100%;accent-color:var(--accent-fill);height:28px;cursor:pointer}
 .calc-hint{margin:0;color:var(--text-secondary)}.calc-hint b{color:var(--text-primary)}
-.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
-.tier{display:flex;flex-direction:column;gap:14px;padding:26px 22px;background:#1F0F3D;border:2px solid rgba(244,242,238,.08);transition:border-color .2s,transform .2s,box-shadow .2s}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;margin-top:34px}
+.tier{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 22px;background:#1F0F3D;border:2px solid rgba(244,242,238,.08);transition:border-color .2s,transform .2s,box-shadow .2s}
 .tier h3{font-size:22px;font-weight:900;margin:0}
 .tier.rec{border-color:var(--accent-fill);transform:translateY(-6px);box-shadow:0 10px 0 rgba(10,6,18,.25)}
-.tier.rec h3::after{content:"Fits your volume";margin-left:10px;vertical-align:3px;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--accent-fill);color:var(--neutral-ink)}
+.tier.rec h3::after{content:"Fits your volume";position:absolute;top:-14px;left:20px;white-space:nowrap;font-size:12px;line-height:18px;letter-spacing:0;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--accent-fill);color:var(--neutral-ink)}
 .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;margin:0}
 .price .cur{font-size:22px;font-weight:800;color:var(--text-secondary)}
 .price .amt{font-size:52px;font-weight:900;line-height:1;letter-spacing:-.03em}
@@ -121,7 +121,7 @@
 .cinfo span{font-weight:800}
 @media (max-width:1100px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.xhero{padding:96px 0 48px!important}.ctrl{justify-items:start}}
-@media (max-width:600px){.tiers,.people{grid-template-columns:1fr}.tier.rec{transform:none}.xhero h1{font-size:9vw}.calc{padding:18px}}
+@media (max-width:600px){.tiers,.people{grid-template-columns:1fr}.tiers{row-gap:24px}.tier.rec{transform:none}.xhero h1{font-size:9vw}.calc{padding:18px}}
 @media (prefers-reduced-motion:reduce){.tier,.act{transition:none}.tier.rec{transform:none}}
 
 @media (max-width:600px){.calc output{font-size:22px}.calc label{align-items:center}}

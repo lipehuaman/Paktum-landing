@@ -212,7 +212,7 @@
       <div class="calc panel">
         <label for="vol"><span>Your yearly sponsoring volume</span><output id="vol-out" class="num" for="vol">€ 600k</output></label>
         <input id="vol" type="range" min="50" max="4000" step="50" value="600" aria-describedby="vol-hint">
-        <p id="vol-hint" class="calc-hint">Recommended tier: <b id="vol-tier">Rookie</b></p>
+        <p id="vol-hint" class="calc-hint">Your plan: <b id="vol-tier">Rookie</b></p>
       </div>
       <div class="tiers">
         <article class="panel tier tier-lite" data-k="lite" aria-labelledby="t-lite">
@@ -293,7 +293,7 @@ matchMedia("(min-width:961px)").addEventListener("change",function(e){if(e.match
     var k=+vol.value;out.textContent=sym()+fmt(k)+(k>=4000?'+':'');
     var p=pick(k);
     tiers.forEach(function(t){var on=t.dataset.k===p;t.classList.toggle('rec',on);if(on)tn.textContent=t.querySelector('h3').textContent;});
-    vol.setAttribute('aria-valuetext',out.textContent+', recommended tier '+tn.textContent);
+    vol.setAttribute('aria-valuetext',out.textContent+', your plan '+tn.textContent);
   }
   vol.addEventListener('input',upd);
   [].forEach.call(document.querySelectorAll('.seg button'),function(b){b.addEventListener('click',function(){

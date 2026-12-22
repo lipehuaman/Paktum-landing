@@ -418,7 +418,8 @@ footer a{color:var(--text-secondary);text-decoration:none}
 .copy img{width:54px;height:46px}
 footer{padding-bottom:28px!important}
 .copy-band{margin-top:40px;padding-inline:max(16px,env(safe-area-inset-left,0px))}
-.copy-band .copy{max-width:1148px;background:#F4F2EE;border:2px solid #D6CDE2!important;border-radius:16px;box-shadow:0 4px 0 #B9AFC6;padding:14px 20px!important;color:#5F5870;font-size:12px}
+.copy-band .copy{max-width:1148px;border-top:1px solid var(--border-subtle);padding:20px 0 0!important;color:var(--text-muted);font-size:13px}
+.copy-band .copy img{box-sizing:content-box;padding:8px 12px;border-radius:12px;background:#fff}
 .logos{display:grid!important;grid-template-columns:repeat(8,1fr);align-items:center}
 .logos li{width:auto!important}
 @media (max-width:900px){.logos{grid-template-columns:repeat(4,1fr)}}

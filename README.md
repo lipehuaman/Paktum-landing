@@ -12,7 +12,7 @@ The site is plain HTML: German at the root, English in `en/`, Spanish in `es/`. 
 - `site/css/base.css`: design tokens (purple with yellow as the accent), fonts, navbar, hero, buttons and footer. Every page loads it.
 - `site/css/{home,about,features,pricing,references,forms}.css`: styles of one page. `forms.css` covers the demo and imprint pages, which also load `about.css`.
 - `site/js/stadium.js`: the 3D stadium in the home hero (uses `site/vendor/three.min.js`). Its text comes from `STAGE` in each home page.
-- `site/js/references.js`: map, badges and voices on the references page. `site/js/tour.js`: product tour video dialog.
+- `site/js/references.js`: map, badges and voices on the references page. `site/js/tour.js`: product tour video dialog. `site/js/videos.js`: feature clips (sound, pause and full-screen buttons); the German and English `-voice-` clips have a voice-over, the Spanish ones are silent.
 
 The navbar and footer are repeated in every page; change them in all 21 files. Do not use the word "coach" in any copy.
 
