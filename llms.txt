@@ -52,7 +52,7 @@ Current prices: https://www.paktum.ch/en/pricing
 
 ## Onboarding and integrations
 
-- Paktum's team migrates existing data from Excel and the tools a club uses today. The described onboarding takes up to three to four weeks.
+- Paktum's team migrates existing data from Excel and the tools a club uses today. Onboarding takes one to four weeks at most. The effort for the club is low: lists are imported, and Rollo, the AI assistant, reads the data out of contract documents.
 - Paktum has interfaces to accounting and CRM systems. The data exchange is set up per customer.
 - The software is available in four languages.
 
@@ -67,6 +67,8 @@ https://www.paktum.ch/blog/en/rechnungsstellung-automatisieren
 - Features: https://www.paktum.ch/en/features
 - Pricing: https://www.paktum.ch/en/pricing
 - Sponsorship software for football clubs: https://www.paktum.ch/en/sponsorship-software-football (German: https://www.paktum.ch/sponsoring-software-fussball)
+- Sponsorship software for handball clubs: https://www.paktum.ch/en/sponsorship-software-handball (German: https://www.paktum.ch/sponsoring-software-handball)
+- Sponsorship software for ice hockey clubs: https://www.paktum.ch/en/sponsorship-software-ice-hockey (German: https://www.paktum.ch/sponsoring-software-eishockey)
 - References: https://www.paktum.ch/en/references
 - About and team: https://www.paktum.ch/en/about
 - Blog: https://www.paktum.ch/blog/en

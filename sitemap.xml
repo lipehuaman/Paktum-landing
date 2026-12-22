@@ -228,4 +228,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.paktum.ch/sponsoring-software-handball</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.paktum.ch/sponsoring-software-handball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/sponsorship-software-handball"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paktum.ch/en/sponsorship-software-handball"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.paktum.ch/en/sponsorship-software-handball</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.paktum.ch/sponsoring-software-handball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/sponsorship-software-handball"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paktum.ch/en/sponsorship-software-handball"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.paktum.ch/sponsoring-software-eishockey</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.paktum.ch/sponsoring-software-eishockey"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/sponsorship-software-ice-hockey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paktum.ch/en/sponsorship-software-ice-hockey"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.paktum.ch/en/sponsorship-software-ice-hockey</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.paktum.ch/sponsoring-software-eishockey"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.paktum.ch/en/sponsorship-software-ice-hockey"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.paktum.ch/en/sponsorship-software-ice-hockey"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
