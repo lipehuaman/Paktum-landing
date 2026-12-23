@@ -106,7 +106,7 @@ window.__arena=function(){
   };};
   var glassTex=ctex(512,128,glassDraw(false),{repeat:true});
   var glassEmis=ctex(512,128,glassDraw(true),{repeat:true});
-  var netTex=ctex(64,64,function(x,w,h){x.clearRect(0,0,w,h);x.strokeStyle="rgba(255,255,255,.9)";x.lineWidth=3;x.strokeRect(0,0,w,h);},{repeat:true});
+  var netTex=ctex(128,128,function(x,w,h){x.clearRect(0,0,w,h);x.fillStyle="rgba(255,255,255,.012)";x.fillRect(0,0,w,h);x.strokeStyle="#fff";x.lineWidth=7;for(var i=0;i<=2;i++){x.beginPath();x.moveTo(i*64,0);x.lineTo(i*64,h);x.moveTo(0,i*64);x.lineTo(w,i*64);x.stroke();}},{repeat:true});
 
   /* ---------- escena, cielo ---------- */
   var scene=new THREE.Scene();
@@ -313,15 +313,20 @@ window.__arena=function(){
 
   /* ---------- porterías con red y banderines ---------- */
   var postMat=new THREE.MeshStandardMaterial({color:lin("#F4F2EE"),roughness:.35,metalness:.2});
-  var netMat=new THREE.MeshStandardMaterial({map:netTex,transparent:true,alphaTest:.35,side:THREE.DoubleSide,roughness:.9,color:lin("#EEE9F4")});
-  function netPlane(w,h,rx,ry,pos){var t=netTex.clone(); t.needsUpdate=true; t.repeat.set(w/0.14,h/0.14); var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),netMat.clone()); m.material.map=t; m.rotation.set(rx,ry,0); m.position.copy(pos); scene.add(m);}
+  var netMat=new THREE.MeshStandardMaterial({map:netTex,transparent:true,depthWrite:false,side:THREE.DoubleSide,roughness:.9,color:lin("#FFFFFF"),emissive:lin("#FFFFFF"),emissiveIntensity:.38});
+  var nets={};
+  function netPlane(w,h,rx,ry,pos){var t=netTex.clone(); t.needsUpdate=true; t.repeat.set(w/0.3,h/0.3); var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),netMat.clone()); m.material.map=t; m.rotation.set(rx,ry,0); m.position.copy(pos); scene.add(m); return m;}
   [-1,1].forEach(function(s){
     var gx=s*52.5, cyl=function(len,pos,rot){var m=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,len,12),postMat); m.position.copy(pos); if(rot) m.rotation.set(rot[0],rot[1],rot[2]); m.castShadow=SHADOWS; scene.add(m);};
     cyl(2.44,new THREE.Vector3(gx,1.22,-3.66)); cyl(2.44,new THREE.Vector3(gx,1.22,3.66));
     cyl(7.44,new THREE.Vector3(gx,2.44,0),[Math.PI/2,0,0]);
-    netPlane(7.32,2.44,0,Math.PI/2,new THREE.Vector3(gx+s*2,1.22,0));
-    netPlane(2,2.44,0,0,new THREE.Vector3(gx+s*1,1.22,-3.66)); netPlane(2,2.44,0,0,new THREE.Vector3(gx+s*1,1.22,3.66));
-    netPlane(2,7.32,-Math.PI/2,0,new THREE.Vector3(gx+s*1,2.44,0));
+    nets[s]=[netPlane(7.32,2.44,0,Math.PI/2,new THREE.Vector3(gx+s*2,1.22,0))];
+    nets[s].push(netPlane(2,2.44,0,0,new THREE.Vector3(gx+s*1,1.22,-3.66)),netPlane(2,2.44,0,0,new THREE.Vector3(gx+s*1,1.22,3.66)),
+      netPlane(2,7.32,-Math.PI/2,0,new THREE.Vector3(gx+s*1,2.44,0)));
+    /* bastidor trasero */
+    var bar=function(len,x,y,z,rot){var m=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,len,8),postMat); m.position.set(x,y,z); if(rot) m.rotation.set(rot[0],rot[1],rot[2]); scene.add(m);};
+    [-3.66,3.66].forEach(function(z){bar(2.44,gx+s*2,1.22,z); bar(2,gx+s,2.44,z,[0,0,Math.PI/2]); bar(2,gx+s,.06,z,[0,0,Math.PI/2]);});
+    bar(7.32,gx+s*2,2.44,0,[Math.PI/2,0,0]); bar(7.32,gx+s*2,.06,0,[Math.PI/2,0,0]);
   });
   var flagMat=new THREE.MeshStandardMaterial({color:lin(accent),side:THREE.DoubleSide,roughness:.7});
   var flags=[];
@@ -369,19 +374,22 @@ window.__arena=function(){
     var s={redraw:function(){var x=c.getContext("2d"); draw(x,c.width,c.height);  t.needsUpdate=true;}};
     s.redraw(); return s;
   }
-  var kickoff=Date.now()+12*60000+34000;
+  /* el partido (site/js/match.js) empieza cuando el marcador llega a cero */
+  var WAIT=3.5*60000, COUNT=10, kickoff=Date.now()+WAIT, match=null, board=null, matchAsked=false, matchDone=false;
   function mmss(ms){ms=Math.max(0,ms);var m=Math.floor(ms/60000),s=Math.floor(ms/1000)%60;return (m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
   var scoreScr=screen(26,10.5,new THREE.Vector3(-74,32,0),Math.PI/2,function(x,W,H){
+    if(board) return board(x,W,H);
     x.fillStyle="#0A0612"; x.fillRect(0,0,W,H);
     x.fillStyle="#9810FA"; x.fillRect(0,0,W,H*0.16);
     x.fillStyle="#fff"; x.font="700 34px Figtree, sans-serif"; x.textAlign="center"; x.textBaseline="middle"; 
     x.font="900 86px Figtree, Arial, sans-serif"; x.fillText("PAKTUM",W*0.24,H*0.47); x.fillText("EXCEL",W*0.76,H*0.47);
     x.fillStyle=accent; x.font="900 60px Figtree, Arial, sans-serif"; x.fillText("vs",W*0.5,H*0.47);
-    x.fillStyle="#B9AFC6"; x.font="600 30px Figtree, sans-serif"; x.fillText(STAGE.kickoff,W*0.5,H*0.74);
-    x.fillStyle="#fff"; x.font="700 58px Figtree, sans-serif"; x.fillText(mmss(kickoff-Date.now()),W*0.5,H*0.88);
+    x.fillStyle="#B9AFC6"; x.font="600 30px Figtree, sans-serif"; if(!matchDone) x.fillText(STAGE.kickoff,W*0.5,H*0.74);
+    x.fillStyle="#fff"; x.font="700 58px Figtree, sans-serif"; x.fillText(matchDone?"4 : 0":mmss(kickoff-Date.now()),W*0.5,H*0.88);
   });
   var rolloImg=new Image();
   var rolloScr=screen(26,10.5,new THREE.Vector3(74,32,0),-Math.PI/2,function(x,W,H){
+    if(board) return board(x,W,H,true);
     x.fillStyle="#9810FA"; x.fillRect(0,0,W,H);
     x.fillStyle="#790ED8"; for(var i=-H;i<W;i+=70){x.beginPath();x.moveTo(i,0);x.lineTo(i+35,0);x.lineTo(i+35+H,H);x.lineTo(i+H,H);x.fill();}
     if(rolloImg.complete&&rolloImg.naturalWidth) x.drawImage(rolloImg,W*0.03,H*0.04,H*0.92,H*0.92);
@@ -460,12 +468,57 @@ window.__arena=function(){
   window.addEventListener("paktum-accent",function(){accent=css("--accent-fill")||accent; flagMat.color.copy(lin(accent)); refreshText();});
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(refreshText);
 
-  var last=performance.now(), t=0, running=true, secT=0, qN=0, qAcc=0;
+  /* ---------- sorpresa: Paktum contra Excel ---------- */
+  function loadMatch(cb){
+    if(window.__arenaMatch){if(cb) cb(); return;}
+    if(matchAsked&&!cb) return; matchAsked=true;
+    var s=document.createElement("script"); s.src="/site/js/match.js"; if(cb) s.onload=cb; document.body.appendChild(s);
+  }
+  /* el partido se prepara poco a poco, un trozo por imagen, mientras el estadio sigue girando */
+  var prep=null, opts=null, prepOk=false, soon=0;
+  function prepare(){
+    if(match||!window.__arenaMatch||!landed) return;
+    if(!prep){
+      opts={scene:scene,camera:camera,stage:stage,host:host,mobile:mobile,lin:lin,accent:accent,MARK:MARK,seat:SEAT,baseFov:function(){return BASE_FOV;},pitch:BASE_PITCH,
+        seats:seatsArr,nets:nets,ctex:ctex,setLights:setLights,flash:function(){flash=1;},
+        board:function(f){board=f; scoreScr.redraw(); rolloScr.redraw();},
+        done:function(){match=null; matchDone=true; board=null; setLights(1); scoreScr.redraw(); rolloScr.redraw(); yaw=tYaw=0; pitchA=tPitch=BASE_PITCH;}};
+      prep=window.__arenaMatch(opts);
+    }
+    var t0=performance.now(); do{prepOk=prep.next().value==="listo";}while(!prepOk&&soon&&performance.now()-t0<6);
+  }
+  function startMatch(wait){
+    if(match||!prepOk||!landed) return;
+    opts.wait=wait; opts.yaw=yaw; soon=0; match=prep.next().value; prep=null; prepOk=false; host.__match=match;
+  }
+  /* solo empieza si la persona está mirando el estadio y no usa el buscador; si no, el reloj espera en 00:10 */
+  function watching(){return landed&&scrollP<0.25&&!document.hidden&&!stage.classList.contains("asked")&&!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest("#ask"));}
+  /* con ahorro de datos, poca memoria o un equipo que ya va justo, el partido no empieza solo */
+  var net=navigator.connection||{}, weak=!!net.saveData||/2g/.test(net.effectiveType||"")||(navigator.deviceMemory||8)<=2;
+  function tick(){
+    if((soon||matchAsked&&!matchDone&&!weak)&&!prepOk) prepare();
+    if(soon&&prepOk){startMatch(soon); return;}
+    if(match||matchDone||reduce||weak) return;
+    var left=(kickoff-Date.now())/1000;
+    if(left<40) loadMatch();
+    if(left<=COUNT){ if(watching()&&prepOk) startMatch(COUNT); else kickoff=Date.now()+COUNT*1000; }
+  }
+  /* atajo: cinco clics seguidos en el estadio */
+  var taps=[];
+  stage.addEventListener("click",function(e){
+    if(reduce||match||e.target.closest("a,button,input,form,.ask-answer")) return;
+    var n=performance.now(); taps=taps.filter(function(q){return n-q<2500;}); taps.push(n);
+    if(taps.length>=5){taps=[]; soon=3; loadMatch(function(){});}
+  });
+
+  var last=performance.now(), t=0, running=true, secT=0, qN=0, qAcc=0, mN=0, mAcc=0, mQ=0, mSkip=1;
   function frame(now){
     if(!running) return;
-    var dt=Math.min(0.05,(now-last)/1000); last=now; t+=dt;
+    var raw=Math.min(.25,(now-last)/1000), dt=Math.min(0.05,raw); last=now; t+=dt;
     if(!landed){introT+=dt; var u=Math.min(1,introT/INTRO); introPose(u); if(u>=0.72) ready(); if(u>=1) land();}
+    else if(match){match.step(dt);}
     else{
+      tick();
       if(!reduce&&!dragging&&now-lastMove>4500){tYaw=Math.sin(t*0.14)*0.5; tLean=-tYaw*0.6; tPitch=BASE_PITCH+Math.sin(t*0.09)*0.03;}
       var k=Math.min(1,dt*3);
       yaw+=(tYaw-yaw)*k; pitchA+=(tPitch-pitchA)*k; lean+=(tLean-lean)*k;
@@ -479,11 +532,14 @@ window.__arena=function(){
       for(var i=0;i<texes.length;i++) texes[i].offset.x+=dt*(i<2?0.004:0.03);
       facadeMat.emissiveIntensity=1.15+Math.sin(t*0.7)*0.25;
       flags.forEach(function(f,j){f.rotation.y=Math.sin(t*2.2+j)*0.35;});
-      secT+=dt; if(secT>1){secT=0; scoreScr.redraw();}
+      secT+=dt; if(secT>1){secT=0; if(!match) scoreScr.redraw();}
     }
     renderer.render(scene,camera); if(!host.__live){host.__live=1;host.classList.add("gl-on");}
     /* calidad adaptativa: si el equipo no llega a ~40 fps, baja la densidad de píxeles */
-    if(qN<90){qN++; if(qN>30){qAcc+=dt; if(qN===90&&qAcc/60>0.025&&DPR>1){DPR=1; renderer.setPixelRatio(1); resize();}}}
+    if(qN<90){qN++; if(qN>30){qAcc+=dt; if(qN===90&&qAcc/60>0.025){weak=weak||qAcc/60>.045; if(DPR>1){DPR=1; renderer.setPixelRatio(1); resize();}}}}
+    /* durante el partido: si baja de ~30 fps reduce la nitidez por pasos; si ni así llega a ~15 fps, termina */
+    if(match){mN++; mAcc+=raw; if(mAcc>1.5){var av=mAcc/mN; mN=0; mAcc=0; if(mSkip>0) mSkip--; else if(av>.033&&mQ<2){mQ=DPR>1?mQ+1:2; renderer.setPixelRatio(mQ===1?1:.7); resize();} else if(av>.066){weak=true; match.stop();}}}
+    else if(mQ||mN){mN=mAcc=0; mSkip=1; if(mQ){mQ=0; renderer.setPixelRatio(DPR); resize();}}
     requestAnimationFrame(frame);
   }
   if(window.IntersectionObserver){
